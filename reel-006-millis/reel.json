@@ -1,0 +1,41 @@
+{
+ "title": "millis() instead of delay()",
+ "youtube": {
+  "title": "delay() is freezing your Arduino 🥶 #Shorts",
+  "description": "delay() blocks your whole sketch. While it waits, buttons and sensors are ignored. Use millis() to blink without freezing.\n\n1. delay(1000) stops everything for a second\n2. millis() counts milliseconds since power on\n3. If now minus last is at least 500, set last = now and toggle the LED\nBonus: use unsigned long, the subtraction survives the ~49 day rollover\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #microcontroller #electronics #coding #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "delay() is freezing your Arduino 🥶 Use millis() to check if enough time has passed, then toggle your LED. Nothing blocks. #arduino #esp32 #electronics #coding #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 6 },
+ "phrases": [
+  { "say": "Delay freezes your whole Arduino.", "caption": "delay() freezes your whole Arduino." },
+  { "say": "While it waits, nothing else runs. No buttons, no sensors.", "caption": "While it waits, nothing else runs. No buttons, no sensors." },
+  { "say": "Use millis instead. It counts milliseconds since power on.", "caption": "Use millis() instead. It counts milliseconds since power on." },
+  { "say": "Check if enough time has passed, then toggle the LED.", "caption": "Check if enough time has passed, then toggle the LED." },
+  { "say": "Bonus: use unsigned long. The math survives the forty nine day rollover.", "caption": "Bonus: use unsigned long. The math survives the 49-day rollover." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[delay]](1000);", "codeAt": "delay", "strikeAt": "freezes" },
+  { "type": "code", "chip": "THE PROBLEM",
+    "lines": [ { "t": "digitalWrite(13, HIGH);", "at": "while" }, { "t": "[[delay]](1000);", "at": "waits" } ],
+    "output": { "at": "buttons", "lines": [ { "t": "{{buttons: ignored}}", "at": "buttons" }, { "t": "{{sensors: ignored}}", "at": "sensors" } ] },
+    "size": 80 },
+  { "type": "code", "chip": "THE FIX",
+    "lines": [ { "t": "now = [[millis]]();", "at": "use" }, { "t": "{{// ms since power on}}", "at": "counts" } ],
+    "output": { "at": "since", "lines": [ { "t": "{{now: 52310}}", "at": "since" } ] },
+    "size": 92 },
+  { "type": "code", "chip": "THE PATTERN",
+    "lines": [ { "t": "if (now - last >= 500) {", "at": "check" }, { "t": "  last = now;", "at": "time" }, { "t": "  led = !led;", "at": "toggle" } ],
+    "output": { "at": "passed", "lines": [ { "t": "{{LED blinks, loop runs}}", "at": "passed" } ] },
+    "size": 80 },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[unsigned long]] last;", "at": "unsigned" } ],
+    "text": "49 DAYS", "at": "49",
+    "tags": [ "unsigned long", "now - last", "rollover safe" ], "tagsAt": "math" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": [ "1 DEV TIP", "A DAY" ], "bottomAt": "one" }
+ ],
+ "end": { "chips": [ "millis()", "no delay()", "unsigned long", "now - last" ] }
+}
