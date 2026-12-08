@@ -25,18 +25,14 @@ Exactly as `pipeline/RUNBOOK.md` steps 1-5. Notes for the cloud:
    branch `drops`.
 2. `COMPOSIO_REMOTE_WORKBENCH`, one cell (GitHub toolkit, account is the default GitHub connection):
    ```python
-   import base64, json
-   R = "/repos/Dewey-byte/youtube-automation"
-   meta, err = proxy_execute("GET", f"{R}/contents/upload.mp4", "github", query_params={"ref": "drops"})
+   import requests
+   meta, err = proxy_execute("GET", "/repos/Dewey-byte/youtube-automation/contents/upload.mp4",
+                             "github", query_params={"ref": "drops"})
    assert not err, err
-   meta = meta.get("data", meta) if isinstance(meta, dict) else meta
-   blob, err = proxy_execute("GET", f"{R}/git/blobs/{meta['sha']}", "github")
-   assert not err, err
-   blob = blob.get("data", blob)
-   raw = base64.b64decode(blob["content"])
-   open("/tmp/upload.mp4", "wb").write(raw)
+   r = requests.get(meta["download_url"], timeout=120); r.raise_for_status()   # tokenized raw URL
+   open("/tmp/upload.mp4", "wb").write(r.content)
    up, err = upload_local_file("/tmp/upload.mp4"); assert not err, err
-   print(len(raw), json.dumps(up.get("data", up))[:400])
+   print(len(r.content), up["s3key"])
    ```
    Check the byte count matches the local file. Note the `s3key`.
 3. In the same workbench (or `COMPOSIO_MULTI_EXECUTE_TOOL`): `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with
