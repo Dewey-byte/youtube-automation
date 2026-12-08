@@ -39,6 +39,8 @@ Exactly as `pipeline/RUNBOOK.md` steps 1-5. Notes for the cloud:
    `title` = `youtube.title`, `description` = `youtube.description`, `tags` (5-8 from the topic),
    `categoryId` "28" (Science & Technology), `privacyStatus` "public",
    `videoFile` {name "upload.mp4", mimetype "video/mp4", s3key}.
+   YouTube rejects descriptions containing `<` or `>` (so no `>=`, `->`, `<br>`): write those in
+   words before uploading, and keep `reel.json` in sync.
    If it fails, retry once with `YOUTUBE_UPLOAD_VIDEO` (`videoFilePath`, same fields).
 4. Confirm with `YOUTUBE_LIST_CHANNEL_VIDEOS` (mine true, maxResults 1) that the newest video has
    the title; note its `videoId`. Never upload twice: if the first call timed out, list first.

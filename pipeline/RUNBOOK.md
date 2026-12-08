@@ -58,6 +58,7 @@ Scenes, one per phrase, in the same order. Types:
   (`"reset"`, `"90"`), `"word#2"` for its second occurrence, or a number of seconds after the
   phrase starts. A missing cue falls back to a default time and logs an error.
 - `music`: vary `tonic` (A, D, E, F, G, C) and `seed` per reel. `end.chips`: 4 short recaps.
+- `youtube.description`: no `<` or `>` anywhere (YouTube's API rejects them); write `>=` as "at least".
 - `youtube.title` ≤ 70 characters, ends in `#Shorts`; `youtube.description` lists the tips + hashtags.
 
 ## 3. Voice

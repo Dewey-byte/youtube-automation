@@ -17,6 +17,9 @@ const reel = JSON.parse(fs.readFileSync(path.join(dir, 'reel.json'), 'utf8'));
 const BUNDLED = path.join(__dirname, 'motion-reel');   // copy of the skill's scripts, so cloud runs work
 const SKILL = process.env.MOTION_REEL_SKILL || (fs.existsSync(path.join(BUNDLED, 'scripts', 'render.mjs')) ? BUNDLED : findSkill());
 const out = path.join(ROOT, 'out', slug);
+// cloud: setup.sh linked the preinstalled Chromium into ~/.cache/ms-playwright (see pipeline/cloud/setup.sh)
+const PW_CACHE = path.join(require('node:os').homedir(), '.cache', 'ms-playwright');
+if (fs.existsSync(path.join(PW_CACHE, '.use-cache'))) process.env.PLAYWRIGHT_BROWSERS_PATH = PW_CACHE;
 
 function findSkill() {
   // the motion-reel plugin's skill folder; set MOTION_REEL_SKILL to override
