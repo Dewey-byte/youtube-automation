@@ -5,3 +5,4 @@ out/
 */audio/stems/
 *.log
 .env
+__pycache__/
