@@ -1,0 +1,35 @@
+{
+ "title": "Undo git reset --hard",
+ "youtube": {
+  "title": "You didn't lose your commits 😮 git reflog #Shorts",
+  "description": "Lost commits after git reset --hard? They're not gone.\n\n1. git reflog shows every move your HEAD made\n2. Find the commit from before the mistake\n3. git reset --hard HEAD@{1} brings it all back\nBonus: reflog keeps entries for 90 days by default (local repo only)\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #coding #programming #webdev #devtips #Shorts"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 2 },
+ "phrases": [
+  { "say": "Lost your commits after git reset? Don't panic.", "caption": "Lost your commits after git reset? Don't panic." },
+  { "say": "Run git ref log. It records every move your HEAD made.", "caption": "Run git reflog. It records every move your HEAD made." },
+  { "say": "Find the commit from before the mistake, and reset back to it.", "caption": "Find the commit from before the mistake, and reset back to it." },
+  { "say": "Boom. All three lost commits, back in seconds.", "caption": "Boom. All three lost commits, back in seconds." },
+  { "say": "Bonus: ref log keeps your history for ninety days by default.", "caption": "Bonus: reflog keeps your history for 90 days by default." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[git]] reset --hard {{HEAD~3}}", "codeAt": "git", "strikeAt": "panic" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[git]] reflog", "at": "reflog" } ],
+    "output": { "at": "records", "lines": [
+      { "t": "{{a1b2c3d}} HEAD@{0}: reset: HEAD~3", "at": "records" },
+      { "t": "[[9f8e7d6]] HEAD@{1}: commit: login", "at": "move" },
+      { "t": "{{4c5d6e7}} HEAD@{2}: commit: navbar", "at": "head" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "{{# the commit before the mistake}}", "at": "find" }, { "t": "[[git]] reset --hard HEAD@{1}", "at": "reset" } ],
+    "output": { "at": "reset", "lines": [ { "t": "HEAD is now at [[9f8e7d6]] login", "at": "back" } ] } },
+  { "type": "counter", "chip": "RESULT", "lines": [ { "t": "[[git]] log --oneline", "at": "boom" } ],
+    "value": 3, "decimals": 0, "unit": "commits back", "from": "all", "to": "back", "result": "{{9f8e7d6}} login  [[restored]]" },
+  { "type": "big", "chip": "BONUS", "lines": [ { "t": "{{# how long reflog remembers}}", "at": 0.3 }, { "t": "[[gc.reflogExpire]] = 90 days", "at": "keeps" } ],
+    "text": "90 DAYS", "at": "90", "tags": ["default", "local repo", "per branch"], "tagsAt": "default" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["git reflog", "HEAD@{1}", "reset --hard", "90 days"] }
+}

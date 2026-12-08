@@ -1,0 +1,243 @@
+{
+ "title": "AgriVision ad",
+ "youtube": {
+  "title": "This drone spots sick banana plants 🍌 AgriVision #Shorts",
+  "description": "One sick banana plant can infect a whole farm, and Panama disease has no cure. AgriVision is a drone-based system for detecting banana diseases and mapping crop stress.\n\n- A drone streams its live feed to the AgriVision desktop app\n- A YOLO model flags Panama disease, Black Sigatoka and healthy plants in every frame\n- Three YOLO models (YOLOv8n, YOLOv9t, YOLOv9s) trained and compared on 315 labeled aerial images\n- Each detection is geo-tagged and pinned on a live disease map\n- A web dashboard shows every farm's health at a glance\n- Reports explain severity and recommended actions, and export to PDF\n\nBSIT capstone project by Cleentson Dewey Lenterna, Legacy College of Compostela.\nBuilt with Python, YOLO and Leaflet.\n\n#AgriVision #capstone #BSIT #drone #AI #YOLO #agritech #banana #computervision #Shorts"
+ },
+ "tiktok": {
+  "caption": "This drone spots sick banana plants 🍌 AgriVision: live drone feed, YOLO disease detection, geo-tagged disease map, farm dashboard and PDF reports. BSIT capstone by Cleentson Dewey Lenterna, Legacy College of Compostela. #AgriVision #capstone #drone #AI #agritech"
+ },
+ "voice": "nPczCjzI2devNBz1zQrb",
+ "music": {
+  "flavor": "lofi",
+  "mode": "major",
+  "tonic": "F",
+  "seed": 6,
+  "bpm": 84
+ },
+ "theme": {
+  "bg": "#08110C",
+  "dot": "#14261C",
+  "panel": "#0F1C15",
+  "line": "#244233",
+  "accent": "#5CD68A",
+  "dark": "#08110C"
+ },
+ "phrases": [
+  {
+   "say": "One sick banana plant can infect a whole farm. And Panama disease has no cure.",
+   "caption": "One sick banana plant can infect a whole farm. And Panama disease has no cure."
+  },
+  {
+   "say": "Meet Agri-Vision: a drone-based system that spots banana diseases from the air.",
+   "caption": "Meet AgriVision: a drone-based system that spots banana diseases from the air."
+  },
+  {
+   "say": "A drone flies over the plantation and streams its live feed to the Agri-Vision desktop app.",
+   "caption": "A drone flies over the plantation and streams its live feed to the AgriVision desktop app."
+  },
+  {
+   "say": "A YOLO model scans every frame for Panama disease, Black Sigatoka, and healthy plants.",
+   "caption": "A YOLO model scans every frame for Panama disease, Black Sigatoka, and healthy plants."
+  },
+  {
+   "say": "Three YOLO models were trained and compared on over three hundred labeled aerial images.",
+   "caption": "Three YOLO models were trained and compared on over 300 labeled aerial images."
+  },
+  {
+   "say": "Every detection is geo-tagged, so it pins itself on a live disease map.",
+   "caption": "Every detection is geo-tagged, so it pins itself on a live disease map."
+  },
+  {
+   "say": "The web dashboard shows every farm's health at a glance.",
+   "caption": "The web dashboard shows every farm's health at a glance."
+  },
+  {
+   "say": "Then it writes the report: how severe it is, and what to do next.",
+   "caption": "Then it writes the report: how severe it is, and what to do next."
+  },
+  {
+   "say": "One click exports it as a PDF for the farmer.",
+   "caption": "One click exports it as a PDF for the farmer."
+  },
+  {
+   "say": "Agri-Vision is a B S I T capstone project by Cleentson Dewey Lenterna, from Legacy College of Compostela.",
+   "caption": "AgriVision is a BSIT capstone project by Cleentson Dewey Lenterna, from Legacy College of Compostela."
+  },
+  {
+   "say": "Smarter farms. Healthier bananas.",
+   "caption": "Smarter farms. Healthier bananas."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "shot",
+   "title": "NO CURE.",
+   "img": "assets/frame_panama.jpg",
+   "from": [
+    0.62,
+    0.5,
+    0.62
+   ],
+   "to": [
+    0.68,
+    0.5,
+    0.46
+   ]
+  },
+  {
+   "type": "brand",
+   "logo": "assets/mark.png",
+   "name": "AgriVision",
+   "nameAt": "agrivision",
+   "tag": "drone + AI disease detection",
+   "tagAt": "spots"
+  },
+  {
+   "type": "shot",
+   "chip": "LIVE DRONE FEED",
+   "img": "assets/drone_feed.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "AI DETECTION",
+   "img": "assets/frame_mixed.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.56
+   ],
+   "to": [
+    0.42,
+    0.38,
+    0.36
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "MODEL TRAINING",
+   "img": "assets/training.png",
+   "from": [
+    0.25,
+    0.5,
+    0.42
+   ],
+   "to": [
+    0.3,
+    0.42,
+    0.3
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "GEO-TAGGED MAP",
+   "img": "assets/disease_map.jpg",
+   "from": [
+    0.6,
+    0.62,
+    0.45
+   ],
+   "to": [
+    0.8,
+    0.72,
+    0.26
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "FARM DASHBOARD",
+   "img": "assets/overview.jpg",
+   "from": [
+    0.55,
+    0.45,
+    0.45
+   ],
+   "to": [
+    0.5,
+    0.72,
+    0.42
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "SMART REPORTS",
+   "img": "assets/report.jpg",
+   "from": [
+    0.5,
+    0.42,
+    0.42
+   ],
+   "to": [
+    0.55,
+    0.75,
+    0.42
+   ]
+  },
+  {
+   "type": "shot",
+   "chip": "PDF EXPORT",
+   "img": "assets/report_pdf.jpg",
+   "from": [
+    0.5,
+    0.28,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.72
+   ]
+  },
+  {
+   "type": "credits",
+   "kicker": "BSIT CAPSTONE PROJECT",
+   "name": [
+    "Cleentson Dewey",
+    "Lenterna"
+   ],
+   "nameAt": "cleentson",
+   "details": [
+    {
+     "t": "BSIT",
+     "at": "bsit"
+    },
+    {
+     "t": "Legacy College of Compostela",
+     "at": "legacy"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "top": "AGRIVISION",
+   "at": "smarter",
+   "bottom": [
+    "SMARTER FARMS",
+    "HEALTHIER BANANAS"
+   ],
+   "bottomAt": "smarter"
+  }
+ ],
+ "end": {
+  "kicker": "BSIT CAPSTONE",
+  "brand": "AgriVision",
+  "tagline": "// Legacy College of Compostela",
+  "chips": [
+   "YOLOv9",
+   "GPS map",
+   "dashboard",
+   "PDF reports"
+  ],
+  "button": "FOLLOW FOR MORE"
+ }
+}

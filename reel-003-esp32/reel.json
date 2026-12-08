@@ -1,0 +1,154 @@
+{
+ "title": "ESP32 instead of WiFi shields",
+ "youtube": {
+  "title": "Stop buying WiFi shields 🛑 Use an ESP32 #Shorts",
+  "description": "Still adding a WiFi shield to your Arduino? Grab an ESP32.\n\n1. WiFi + Bluetooth built in, boards for under $10\n2. Program it in the Arduino IDE: WiFi.begin(ssid, pass)\n3. Dual-core up to 240 MHz (Arduino Uno: 16 MHz)\nBonus: deep sleep draws about 10 µA (chip only), great for battery projects\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #electronics #iot #microcontroller #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop buying WiFi shields 🛑 Use an ESP32. WiFi + Bluetooth built in, dual-core 240 MHz, programs in the Arduino IDE, and sleeps at ~10 µA. #esp32 #arduino #electronics #iot #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": {
+  "flavor": "house",
+  "mode": "minor",
+  "tonic": "E",
+  "seed": 3
+ },
+ "phrases": [
+  {
+   "say": "Stop buying Wi-Fi shields for your Arduino.",
+   "caption": "Stop buying WiFi shields for your Arduino."
+  },
+  {
+   "say": "An E S P thirty-two has Wi-Fi and Bluetooth built in, for under ten dollars.",
+   "caption": "An ESP32 has WiFi and Bluetooth built in, for under $10."
+  },
+  {
+   "say": "Program it in the Arduino I D E. Wi-Fi is just a few lines.",
+   "caption": "Program it in the Arduino IDE. WiFi is just a few lines."
+  },
+  {
+   "say": "Two cores at two hundred forty megahertz. An Uno runs at sixteen.",
+   "caption": "Two cores at 240 MHz. An Uno runs at 16."
+  },
+  {
+   "say": "Bonus: deep sleep draws about ten micro amps. Perfect for batteries.",
+   "caption": "Bonus: deep sleep draws about 10 microamps. Perfect for batteries."
+  },
+  {
+   "say": "Save this before you need it. Follow for one dev tip a day.",
+   "caption": "Save this before you need it. Follow for one dev tip a day."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "stamp": "STOP",
+   "code": "[[Arduino]] + {{WiFi shield}}",
+   "codeAt": "buying",
+   "strikeAt": "arduino"
+  },
+  {
+   "type": "big",
+   "chip": "TIP 1",
+   "lines": [
+    {
+     "t": "{{# one chip, no shields}}",
+     "at": 0.2
+    },
+    {
+     "t": "[[ESP32]]-WROOM-32",
+     "at": "esp32"
+    }
+   ],
+   "text": "WIFI + BT",
+   "at": "wifi",
+   "tags": [
+    "built in",
+    "dual core",
+    "under $10"
+   ],
+   "tagsAt": "built"
+  },
+  {
+   "type": "code",
+   "chip": "TIP 2",
+   "lines": [
+    {
+     "t": "{{#include <WiFi.h>}}",
+     "at": "program"
+    },
+    {
+     "t": "[[WiFi]].begin(ssid, pass);",
+     "at": "wifi"
+    }
+   ],
+   "output": {
+    "at": "few",
+    "label": "WiFi.localIP()",
+    "lines": [
+     {
+      "t": "[[192.168.1.42]]",
+      "at": "lines"
+     }
+    ]
+   }
+  },
+  {
+   "type": "counter",
+   "chip": "TIP 3",
+   "lines": [
+    {
+     "t": "{{CPU:}} [[Xtensa]] dual-core",
+     "at": "two"
+    }
+   ],
+   "value": 240,
+   "decimals": 0,
+   "unit": "MHz x 2 cores",
+   "from": "two",
+   "to": "mhz",
+   "result": "{{Arduino Uno:}} 16 MHz"
+  },
+  {
+   "type": "big",
+   "chip": "BONUS",
+   "lines": [
+    {
+     "t": "{{# sleep, wake on a timer}}",
+     "at": 0.3
+    },
+    {
+     "t": "[[esp_deep_sleep_start]]();",
+     "at": "deep"
+    }
+   ],
+   "text": "10 µA",
+   "at": "10",
+   "tags": [
+    "deep sleep",
+    "RTC timer",
+    "battery"
+   ],
+   "tagsAt": "perfect"
+  },
+  {
+   "type": "cta",
+   "top": "SAVE THIS",
+   "at": "save",
+   "bottom": [
+    "1 DEV TIP",
+    "A DAY"
+   ],
+   "bottomAt": "one"
+  }
+ ],
+ "end": {
+  "chips": [
+   "ESP32",
+   "WiFi + BT",
+   "240 MHz",
+   "deep sleep"
+  ]
+ }
+}

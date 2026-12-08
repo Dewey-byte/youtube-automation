@@ -1,0 +1,51 @@
+# Reel backlog
+
+One line per reel. The daily run takes the **first unchecked** topic, makes the reel, uploads it
+public, and checks it off with the date and video id. Add, remove or reorder freely.
+
+Niche: quick dev tips (JS, Git, terminal, VS Code, Python, CSS, web) + microcontrollers (Arduino,
+ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that rhythm when adding. 20–30 s, one hook + 3 beats + CTA.
+
+## Done
+- [x] 3 console tricks (console.log({x}), console.table, console.time, %c) · 2026-12-08 · s7CNf8ei4vE · TikTok ✓ · public
+- [x] Undo `git reset --hard` with `git reflog` · 2026-12-08 · sSzeYpo_7u0 · TikTok ✓ · public
+- [x] ESP32 instead of WiFi shields (WiFi+BT, Arduino IDE, 240 MHz, deep sleep) · 2026-12-08 · S8QwxzDWytQ · TikTok ✓ · public
+- [x] `git stash` vs `git stash -u` (untracked files, stash pop, -m) · 2026-12-08 · 8EsMlt3WkKE · TikTok ✓ · public
+- [x] AgriVision ad (capstone promo, 51 s, Brian voice, lofi) · 2026-12-08 · 0sc-F_lTLEk · TikTok ✓ · public  _(one-off ad, not a daily tip)_
+
+## Up next
+- [ ] `millis()` instead of `delay()` — blink an LED without freezing your whole sketch
+- [ ] Optional chaining `?.` and nullish `??` — kill "cannot read property of undefined"
+- [ ] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed)
+- [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
+- [ ] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15
+- [ ] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]`
+- [ ] ESP32 ADC2 stops working when WiFi is on — use ADC1 pins (GPIO 32–39)
+- [ ] CSS `:has()` — the parent selector finally exists
+- [ ] ESP32 is 3.3 V — feeding it 5 V signals needs a level shifter or voltage divider
+- [ ] `git commit --amend --no-edit` — fix the last commit without a new one
+- [ ] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check
+- [ ] `structuredClone()` — real deep copies, no JSON hacks
+- [ ] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`)
+- [ ] Terminal: `Ctrl+R` reverse search through your command history
+- [ ] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash
+- [ ] `Promise.all` vs a for-await loop — 3 requests, 3× faster
+- [ ] Raspberry Pi Pico is not a Raspberry Pi — RP2040 microcontroller, 133 MHz dual-core, ~$4
+- [ ] Python f-string debugging: `f"{x=}"`
+- [ ] MicroPython on ESP32/Pico — type code into a live REPL, no compile step
+- [ ] CSS `clamp()` for fluid font sizes in one line
+- [ ] `analogWrite()` isn't analog — it's PWM (~490 Hz on most Uno pins)
+- [ ] `git bisect` — find the commit that broke it in minutes
+- [ ] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin
+- [ ] Destructuring with defaults: `const { a = 1 } = obj`
+- [ ] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27)
+- [ ] `npx kill-port 3000` — "port already in use" fixed
+- [ ] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200
+- [ ] `Object.groupBy()` — group arrays without reduce
+- [ ] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable
+- [ ] Chrome DevTools: `$0`, `copy()`, and `$_` in the console
+- [ ] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep
+- [ ] `.gitignore` already-tracked files: `git rm --cached`
+- [ ] CSS `aspect-ratio` — no more padding-top hacks
+- [ ] Python `enumerate()` and `zip()` instead of index loops
+- [ ] `fetch` with `AbortController` — cancel slow requests

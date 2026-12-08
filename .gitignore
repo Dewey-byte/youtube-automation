@@ -1,0 +1,7 @@
+node_modules/
+out/
+# rendered/synth audio is rebuilt by pipeline/build.cjs; voice clips (audio/vo/*.mp3) are kept
+*/audio/*.wav
+*/audio/stems/
+*.log
+.env

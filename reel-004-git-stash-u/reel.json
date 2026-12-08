@@ -1,0 +1,168 @@
+{
+ "title": "git stash -u",
+ "youtube": {
+  "title": "git stash is skipping your new files 😬 #Shorts",
+  "description": "Plain git stash only saves changes to tracked files. Brand-new (untracked) files stay behind in your working tree.\n\n1. git stash: tracked changes only\n2. git stash -u (--include-untracked): new files go in the stash too\n3. git stash pop brings everything back\nBonus: git stash -u -m \"wip\" names the stash so you can find it in git stash list\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #coding #programming #webdev #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "git stash is skipping your new files 😬 Plain git stash only saves tracked changes. Use git stash -u to include untracked files, git stash pop to bring them back. #git #coding #programming #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": {
+  "flavor": "house",
+  "mode": "minor",
+  "tonic": "G",
+  "seed": 4
+ },
+ "phrases": [
+  {
+   "say": "Git stash doesn't save your new files.",
+   "caption": "git stash doesn't save your new files."
+  },
+  {
+   "say": "By default, it only stashes tracked changes. New files stay behind.",
+   "caption": "By default, it only stashes tracked changes. New files stay behind."
+  },
+  {
+   "say": "Add dash U, and untracked files get stashed too.",
+   "caption": "Add -u, and untracked files get stashed too."
+  },
+  {
+   "say": "Then git stash pop brings everything back.",
+   "caption": "Then git stash pop brings everything back."
+  },
+  {
+   "say": "Bonus: add dash M and a message to name your stash.",
+   "caption": "Bonus: add -m and a message to name your stash."
+  },
+  {
+   "say": "Save this before you need it. Follow for one dev tip a day.",
+   "caption": "Save this before you need it. Follow for one dev tip a day."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "stamp": "WAIT",
+   "code": "[[git]] stash",
+   "codeAt": "git",
+   "strikeAt": "new"
+  },
+  {
+   "type": "code",
+   "chip": "THE PROBLEM",
+   "lines": [
+    {
+     "t": "[[git]] stash",
+     "at": "default"
+    },
+    {
+     "t": "[[git]] status -s",
+     "at": "new"
+    }
+   ],
+   "output": {
+    "at": "new",
+    "lines": [
+     {
+      "t": "[[??]] login.js",
+      "at": "stay"
+     }
+    ]
+   },
+   "size": 92
+  },
+  {
+   "type": "code",
+   "chip": "THE FIX",
+   "lines": [
+    {
+     "t": "[[git]] stash -u",
+     "at": "add"
+    },
+    {
+     "t": "{{# = --include-untracked}}",
+     "at": "untracked"
+    },
+    {
+     "t": "[[git]] status -s",
+     "at": "stashed"
+    }
+   ],
+   "output": {
+    "at": "stashed",
+    "lines": [
+     {
+      "t": "{{(nothing: all stashed)}}",
+      "at": "too"
+     }
+    ]
+   },
+   "size": 92
+  },
+  {
+   "type": "code",
+   "chip": "RESTORE",
+   "lines": [
+    {
+     "t": "[[git]] stash pop",
+     "at": "pop"
+    },
+    {
+     "t": "[[git]] status -s",
+     "at": "brings"
+    }
+   ],
+   "output": {
+    "at": "brings",
+    "lines": [
+     {
+      "t": "{{ M}} app.js",
+      "at": "brings"
+     },
+     {
+      "t": "[[??]] login.js",
+      "at": "back"
+     }
+    ]
+   },
+   "size": 92
+  },
+  {
+   "type": "big",
+   "chip": "BONUS",
+   "lines": [
+    {
+     "t": "[[git]] stash -u -m \"wip\"",
+     "at": "add"
+    }
+   ],
+   "text": "NAME IT",
+   "at": "message",
+   "tags": [
+    "git stash list",
+    "stash@{0}",
+    "find it later"
+   ],
+   "tagsAt": "stash"
+  },
+  {
+   "type": "cta",
+   "top": "SAVE THIS",
+   "at": "save",
+   "bottom": [
+    "1 DEV TIP",
+    "A DAY"
+   ],
+   "bottomAt": "one"
+  }
+ ],
+ "end": {
+  "chips": [
+   "git stash -u",
+   "untracked",
+   "stash pop",
+   "-m \"msg\""
+  ]
+ }
+}
