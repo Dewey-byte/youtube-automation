@@ -12,7 +12,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 instead of WiFi shields (WiFi+BT, Arduino IDE, 240 MHz, deep sleep) · 2026-12-08 · S8QwxzDWytQ · TikTok ✓ · public
 - [x] `git stash` vs `git stash -u` (untracked files, stash pop, -m) · 2026-12-08 · 8EsMlt3WkKE · TikTok ✓ · public
 - [x] AgriVision ad (capstone promo, 51 s, Brian voice, lofi) · 2026-12-08 · 0sc-F_lTLEk · TikTok ✓ · public  _(one-off ad, not a daily tip)_
-- [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · 8jy9-cXun7M · TikTok: pending · public
+- [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · 8jy9-cXun7M · TikTok ✓ · public
 
 ## Up next
 - [ ] Optional chaining `?.` and nullish `??` — kill "cannot read property of undefined"
