@@ -74,6 +74,20 @@ if (!flag('skip-timing')) {
   // 4-5. final grid, place VO on it
   synth(dur);
   run('uv', ['run', path.join(__dirname, 'vo_edit.py'), dir]);
+} else {
+  // The .wav files aren't in git, so a fresh checkout (another PC, a cloud run, a re-render of a
+  // queued reel) has no music.wav / vo.wav. Rebuild them from film.json + reel.json + vo/*.mp3:
+  // the synth is seeded and the grid is a function of the duration, so the timing comes out the same.
+  const A = (f) => path.join(dir, 'audio', f);
+  if (!fs.existsSync(A('music.wav')) || !fs.existsSync(A('vo.wav'))) {
+    const dur = JSON.parse(fs.readFileSync(path.join(dir, 'film.json'), 'utf8')).duration;
+    console.log(`audio/music.wav or vo.wav missing: rebuilding them for ${dur} s`);
+    synth(dur);
+    run('uv', ['run', path.join(__dirname, 'vo_edit.py'), dir]);
+  }
+}
+for (const f of ['music.wav', 'vo.wav']) {
+  if (!fs.existsSync(path.join(dir, 'audio', f))) { console.error(`missing ${slug}/audio/${f}: the reel would have no ${f === 'vo.wav' ? 'voice' : 'music'}`); process.exit(1); }
 }
 
 // 6. contact sheets
