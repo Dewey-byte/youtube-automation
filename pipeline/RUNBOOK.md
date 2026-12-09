@@ -22,9 +22,9 @@ Open `topics/backlog.md` and take the first unchecked item under "Up next".
 - No duplicates of anything under "Done" or "Up next".
 - Only facts you are sure are correct and current; skip anything version-dependent you can't confirm.
 
-**Don't collide with another run.** If the newest `reel-*` folder has a `reel.json` but its topic
-isn't under "Done" and `out/<slug>/` is younger than 45 minutes, another run may still be working
-on it: stop and report instead of starting a second reel.
+**Don't collide with another run.** Take the run lock first: `bash pipeline/cloud/lock.sh acquire pc`
+(Git Bash). Exit code 3 means another run holds it: stop and report. Release it when you finish
+(`bash pipeline/cloud/lock.sh release`), even after a failure.
 Slug: `reel-NNN-short-name` (NNN = next number after the highest `reel-*` folder).
 
 ## 2. Write the spec

@@ -7,14 +7,35 @@ no local PC: the voice, the YouTube upload and the file handoff all go through t
 Follow `pipeline/RUNBOOK.md` for the content rules, with the changes below. Everything in its
 "Hard rules" still applies (public upload, budget, never invent facts, stop after two failures).
 
-## 0. Toolchain
-`bash pipeline/cloud/setup.sh` (installs ffmpeg, uv, npm packages, Playwright Chromium). If it fails,
-stop and report the failing line.
+**YouTube quota.** Composio uploads through a Google project shared by all its users, with a daily
+upload limit that resets at midnight US Pacific (16:00 Manila). When it's used up, uploads fail with
+HTTP 429 "Video Uploads per day". That is not an error to fix: queue the reel (below) and carry on.
+
+**Backlog status.** Every line under "Done" names its reel folder and its YouTube state:
+`- [x] topic · date · reel-NNN-slug · <videoId> · TikTok: pending · public`, or `YouTube: queued`
+in place of the videoId while it's waiting for quota. The PC catch-up task posts TikTok and can
+also post queued reels through YouTube Studio, so always keep these markers exact.
+
+## 0. Toolchain and lock
+1. `bash pipeline/cloud/setup.sh`. If it fails, stop and report the failing line.
+2. `bash pipeline/cloud/lock.sh acquire cloud`. Exit code 3 means another run (cloud or the user's
+   PC) is working: stop at once and report "another run holds the lock". Otherwise you hold the lock
+   and **must** run `bash pipeline/cloud/lock.sh release` before you finish, on success and on
+   failure alike.
+
+## 0b. Queue first
+For each "Done" line with `YouTube: queued`, oldest first (at most 2 per run):
+1. `node pipeline/build.cjs <slug> --skip-timing` (re-renders from the committed voice clips and
+   reel.json; no voice cost, ~5 min).
+2. Upload it as in step 6. On success, replace `YouTube: queued` with the videoId and commit
+   (`reel: <slug> <videoId>`). On 429, stop trying uploads for the rest of this run.
+
+If 3 or more lines are still `YouTube: queued` after this, don't make a new reel: wrap up (step 8)
+and report the queue length. Otherwise continue with a new reel.
 
 ## 1-5. Topic, spec, voice, review, render
 Exactly as `pipeline/RUNBOOK.md` steps 1-5. Notes for the cloud:
-- The collision check (step 1) uses git: if `origin/main` has a commit from the last 45 minutes whose
-  message starts with `reel:` and isn't yours, another run is active; stop.
+- Skip the runbook's "Don't collide" check: the lock from step 0 replaces it.
 - Voice (step 3): the ElevenLabs URLs come back from Composio; `node pipeline/fetch-vo.cjs` downloads
   them. If the download is blocked by the network (HTTP 403 / connection refused from a proxy), stop
   and report "cloud network blocks Composio file URLs" — the environment needs Full network access.
@@ -44,13 +65,19 @@ Exactly as `pipeline/RUNBOOK.md` steps 1-5. Notes for the cloud:
    If it fails, retry once with `YOUTUBE_UPLOAD_VIDEO` (`videoFilePath`, same fields).
 4. Confirm with `YOUTUBE_LIST_CHANNEL_VIDEOS` (mine true, maxResults 1) that the newest video has
    the title; note its `videoId`. Never upload twice: if the first call timed out, list first.
+5. **If the upload returns 429 (quota):** don't retry with the other tool. Mark the reel
+   `YouTube: queued` (step 8) — it will go up on a later run or from the user's PC.
 
 ## 7. TikTok
-Not automated in the cloud yet (TikTok needs the user's own developer app). Leave the video on the
-`drops` branch and mark the backlog line "TikTok: pending".
+Not automated in the cloud (TikTok needs the user's own developer app). Mark the backlog line
+"TikTok: pending"; the PC catch-up task posts it.
 
 ## 8. Wrap up
-- `topics/backlog.md`: move the topic to "Done" with the date, the videoId and "TikTok: pending".
+- `topics/backlog.md`: move the topic to "Done" in the format above (videoId or `YouTube: queued`,
+  plus "TikTok: pending").
 - Commit the new reel folder and the backlog to `main` with message `reel: <slug> <videoId>`
-  and push (`git pull --rebase origin main` first if the push is rejected). Don't commit `out/`.
-- Final message: title, `https://youtube.com/shorts/<videoId>`, voice cost, anything skipped.
+  (or `reel: <slug> queued`) and push (`git pull --rebase origin main` first if the push is
+  rejected). Don't commit `out/`. Work on `main` directly; don't create other branches.
+- `bash pipeline/cloud/lock.sh release`.
+- Final message: what went up (title + `https://youtube.com/shorts/<videoId>`), what is queued,
+  voice cost, anything skipped.

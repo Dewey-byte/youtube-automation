@@ -1,7 +1,8 @@
 # Reel backlog
 
 One line per reel. The daily run takes the **first unchecked** topic, makes the reel, uploads it
-public, and checks it off with the date and video id. Add, remove or reorder freely.
+public, and checks it off with the date, reel folder and video id (`YouTube: queued` while it waits
+for upload quota; `TikTok: pending` until the PC catch-up task posts it). Add, remove or reorder freely.
 
 Niche: quick dev tips (JS, Git, terminal, VS Code, Python, CSS, web) + microcontrollers (Arduino,
 ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that rhythm when adding. 20–30 s, one hook + 3 beats + CTA.
@@ -12,11 +13,11 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 instead of WiFi shields (WiFi+BT, Arduino IDE, 240 MHz, deep sleep) · 2026-12-08 · S8QwxzDWytQ · TikTok ✓ · public
 - [x] `git stash` vs `git stash -u` (untracked files, stash pop, -m) · 2026-12-08 · 8EsMlt3WkKE · TikTok ✓ · public
 - [x] AgriVision ad (capstone promo, 51 s, Brian voice, lofi) · 2026-12-08 · 0sc-F_lTLEk · TikTok ✓ · public  _(one-off ad, not a daily tip)_
-- [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · 8jy9-cXun7M · TikTok ✓ · public
-- [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · EmGPYeOYhgY · TikTok: pending · public
+- [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · reel-006-millis · 8jy9-cXun7M · TikTok ✓ · public
+- [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · reel-007-optional-chaining · EmGPYeOYhgY · TikTok: pending · public
+- [x] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · 2026-12-09 · reel-008-input-pullup · YouTube: queued · TikTok: pending · public
 
 ## Up next
-- [ ] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · BUILT as reel-008-input-pullup (voice+render done 2026-12-09), NOT uploaded: YouTube daily upload quota 429. Upload out/reel-008-input-pullup/upload.mp4 (rebuild: node pipeline/build.cjs reel-008-input-pullup --skip-timing) instead of regenerating voice.
 - [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
 - [ ] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15
 - [ ] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]`
