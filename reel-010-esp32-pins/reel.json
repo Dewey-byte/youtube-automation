@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 pins to avoid",
+ "youtube": {
+  "title": "ESP32 pins you should never use 📌 #Shorts",
+  "description": "Some ESP32 GPIO pins will break your project. Classic ESP32 boards:\n\n1. GPIO 6 to 11 are wired to the flash chip, never use them\n2. GPIO 34 to 39 are input only, no output and no internal pull-ups\n3. Strapping pins 0, 2, 12 and 15 can stop the boot if pulled the wrong way\nBonus: GPIO 4, 13, 14, 16 to 19, 21 to 23, 25 to 27 and 32 and 33 are safe picks\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #iot #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 pins you should never use 📌 GPIO 6-11 are flash, 34-39 are input only, and 0, 2, 12, 15 are strapping pins. #esp32 #arduino #microcontroller #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 10 },
+ "phrases": [
+  { "say": "Your ESP32 keeps crashing? Check your pins.", "caption": "Your ESP32 keeps crashing? Check your pins." },
+  { "say": "GPIO six to eleven are wired to the flash chip. Never use them.", "caption": "GPIO 6 to 11 are wired to the flash chip. Never use them." },
+  { "say": "GPIO thirty four to thirty nine are input only. No output, no pull ups.", "caption": "GPIO 34 to 39 are input only. No output, no pull-ups." },
+  { "say": "Pins zero, two, twelve and fifteen are strapping pins. Pull them wrong and boot fails.", "caption": "Pins 0, 2, 12 and 15 are strapping pins. Pull them wrong and boot fails." },
+  { "say": "Bonus: GPIO four, thirteen, fourteen and twenty one are safe picks.", "caption": "Bonus: GPIO 4, 13, 14 and 21 are safe picks." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "pinMode([[7]], OUTPUT);", "codeAt": "esp32", "strikeAt": "pins" },
+  { "type": "code", "chip": "NEVER USE",
+    "lines": [ { "t": "GPIO [[6 - 11]]", "at": "6" } ],
+    "output": { "at": "wired", "lines": [ { "t": "[[flash chip pins]]", "at": "flash" }, { "t": "{{crash if you touch}}", "at": "never" } ] } },
+  { "type": "code", "chip": "INPUT ONLY",
+    "lines": [ { "t": "GPIO [[34 - 39]]", "at": "34" } ],
+    "output": { "at": "no", "lines": [ { "t": "[[no output]]", "at": "output" }, { "t": "{{no pull-ups}}", "at": "pull-ups" } ] } },
+  { "type": "big", "chip": "STRAPPING",
+    "lines": [ { "t": "[[0 2 12 15]]", "at": "pins" } ],
+    "text": "BOOT", "at": "pull", "tags": ["pins 0 2 12 15", "set boot mode", "ESP32"], "tagsAt": "boot" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "GPIO [[4 13 14 21]]", "at": "gpio" } ],
+    "output": { "at": "safe", "lines": [ { "t": "[[safe picks]]", "at": "safe" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["6-11 flash", "34-39 input", "0 2 12 15 boot", "4 13 14 21 safe"] }
+}
