@@ -4,7 +4,7 @@
 # GitHub, so two runs that start together can't both get it.
 #   bash pipeline/cloud/lock.sh acquire <who>   exit 0 = you hold it, exit 3 = another run holds it
 #   bash pipeline/cloud/lock.sh release
-# A lock older than 60 minutes is treated as left behind by a crashed run and taken over.
+# A lock older than 45 minutes is treated as left behind by a crashed run and taken over.
 set -uo pipefail
 cd "$(dirname "$0")/../.."
 cmd="${1:-}"; who="${2:-run}"
@@ -17,7 +17,7 @@ case "$cmd" in
     git fetch -q origin lock 2>/dev/null
     held=$(git log -1 --format='%s' FETCH_HEAD 2>/dev/null); at=$(git log -1 --format='%ct' FETCH_HEAD 2>/dev/null || echo 0)
     age=$(( $(date +%s) - at ))
-    if [ "$age" -gt 3600 ]; then
+    if [ "$age" -gt 2700 ]; then
       git push -q -f origin "$commit:refs/heads/lock" && { echo "stale lock (${age}s, '$held') taken over ($who)"; exit 0; }
     fi
     echo "locked by another run: '$held' (${age}s ago)"; exit 3 ;;
