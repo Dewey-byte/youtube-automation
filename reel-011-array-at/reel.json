@@ -1,0 +1,37 @@
+{
+ "title": "Array at(-1)",
+ "youtube": {
+  "title": "Stop using arr[arr.length - 1] in JavaScript 🔙 #Shorts",
+  "description": "Get the last item of an array the clean way with at().\n\n1. arr.at(-1) returns the last item\n2. arr.at(-2) returns the second to last\n3. at() also works on strings\nBonus: an index that is out of range returns undefined, no error\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #programming #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using arr[arr.length - 1] in JavaScript 🔙 Use arr.at(-1) instead. #javascript #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 11 },
+ "phrases": [
+  { "say": "Stop using array dot length minus one.", "caption": "Stop using arr.length - 1." },
+  { "say": "Call array dot at, with minus one, to get the last item.", "caption": "Call arr.at(-1) to get the last item." },
+  { "say": "Minus two gives you the second to last.", "caption": "-2 gives you the second to last." },
+  { "say": "It works on strings too.", "caption": "It works on strings too." },
+  { "say": "Bonus: an index out of range just returns undefined. No error.", "caption": "Bonus: an index out of range just returns undefined. No error." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "arr[[[arr.length - 1]]]", "codeAt": "stop", "strikeAt": "arr.length" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "arr = [[[1, 2, 3]]]", "at": "call" }, { "t": "arr.[[at(-1)]]", "at": "arr.at(-1)" } ],
+    "output": { "at": "get", "lines": [ { "t": "[[3]]", "at": "get" }, { "t": "{{the last item}}", "at": "last" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "arr.[[at(-2)]]", "at": "gives" } ],
+    "output": { "at": "second", "lines": [ { "t": "[[2]]", "at": "second" }, { "t": "{{second to last}}", "at": "to" } ] } },
+  { "type": "big", "chip": "STRINGS",
+    "lines": [ { "t": "\"hello\".[[at(-1)]]", "at": "works" } ],
+    "text": "AT", "at": "strings", "tags": ["arrays", "strings", "negative index"], "tagsAt": "too" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "[1].[[at(5)]]", "at": "index" } ],
+    "output": { "at": "just", "lines": [ { "t": "[[undefined]]", "at": "undefined" }, { "t": "{{no error}}", "at": "error" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["arr.at(-1)", "at(-2)", "Strings too", "No error"] }
+}
