@@ -13,9 +13,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git stash` vs `git stash -u` (untracked files, stash pop, -m) · 2026-12-08 · 8EsMlt3WkKE · TikTok ✓ · public
 - [x] AgriVision ad (capstone promo, 51 s, Brian voice, lofi) · 2026-12-08 · 0sc-F_lTLEk · TikTok ✓ · public  _(one-off ad, not a daily tip)_
 - [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · 8jy9-cXun7M · TikTok ✓ · public
+- [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · EmGPYeOYhgY · TikTok: pending · public
 
 ## Up next
-- [ ] Optional chaining `?.` and nullish `??` — kill "cannot read property of undefined"
 - [ ] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed)
 - [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
 - [ ] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15

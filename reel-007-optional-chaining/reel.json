@@ -1,0 +1,37 @@
+{
+ "title": "Optional chaining and nullish coalescing",
+ "youtube": {
+  "title": "Stop crashing on undefined in JavaScript 💥 #Shorts",
+  "description": "Cannot read properties of undefined? Two operators fix it.\n\n1. user?.address?.city returns undefined instead of crashing\n2. ?? sets a default, only for null and undefined\n3. Unlike ||, it keeps 0, empty strings and false\nBonus: it works on calls and arrays too: fn?.() and arr?.[0]\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #programming #frontend #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop crashing on undefined in JavaScript 💥 Use ?. to read safely and ?? for defaults. #javascript #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 7 },
+ "phrases": [
+  { "say": "Cannot read properties of undefined?", "caption": "Cannot read properties of undefined?" },
+  { "say": "Use question dot. Like user question dot address question dot city. If anything is missing, you get undefined, not a crash.", "caption": "Use ?. like user?.address?.city. If anything is missing, you get undefined, not a crash." },
+  { "say": "Add double question mark for a default. It only replaces null and undefined.", "caption": "Add ?? for a default. It only replaces null and undefined." },
+  { "say": "Unlike double pipe, it keeps zero, empty strings and false.", "caption": "Unlike ||, it keeps 0, empty strings and false." },
+  { "say": "Bonus: it works on function calls and arrays too.", "caption": "Bonus: it works on function calls and arrays too." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "user.[[address]].city", "codeAt": "cannot", "strikeAt": "undefined" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "user[[?.]]address[[?.]]city", "at": "like" } ],
+    "output": { "at": "missing", "lines": [ { "t": "[[undefined]]", "at": "missing" }, { "t": "{{no crash}}", "at": "crash" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "{{// fallback value}}", "at": "default" }, { "t": "user?.city [[??]] \"Unknown\"", "at": "add" } ],
+    "output": { "at": "replaces", "lines": [ { "t": "[[Unknown]]", "at": "replaces" } ] } },
+  { "type": "code", "chip": "THE CATCH",
+    "lines": [ { "t": "count = 0", "at": "unlike" }, { "t": "count || 10  {{// 10}}", "at": "unlike", "strike": "keeps" }, { "t": "count [[??]] 10  {{// 0}}", "at": "keeps" } ],
+    "output": { "at": "empty", "lines": [ { "t": "{{0, '' and false kept}}", "at": "empty" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "fn[[?.]]()", "at": "function" }, { "t": "arr[[?.]][0]", "at": "arrays" } ],
+    "text": "?.", "at": "bonus", "tags": ["fn?.()", "arr?.[0]", "ES2020"], "tagsAt": "arrays" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["?.", "??", "not ||", "fn?.()"] }
+}
