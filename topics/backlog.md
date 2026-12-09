@@ -16,9 +16,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · reel-006-millis · 8jy9-cXun7M · TikTok ✓ · public
 - [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · reel-007-optional-chaining · EmGPYeOYhgY · TikTok ✓ · public
 - [x] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · 2026-12-09 · reel-008-input-pullup · AkQwPwsj28s · TikTok ✓ · public
+- [x] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L · 2026-12-09 · reel-009-multicursor · ZVIkRH5-Pgc · TikTok: pending · public
 
 ## Up next
-- [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
 - [ ] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15
 - [ ] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]`
 - [ ] ESP32 ADC2 stops working when WiFi is on — use ADC1 pins (GPIO 32–39)

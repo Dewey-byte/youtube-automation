@@ -1,0 +1,37 @@
+{
+ "title": "VS Code multi-cursor",
+ "youtube": {
+  "title": "Stop renaming variables one by one in VS Code ✏️ #Shorts",
+  "description": "Edit ten lines at once with multiple cursors in VS Code.\n\n1. Ctrl+D selects the next match, press again to add more\n2. Alt+Click drops a cursor anywhere\n3. Ctrl+Shift+L selects every match at once\nBonus: on Mac use Cmd instead of Ctrl, and Option instead of Alt\n\nSave this before you need it and follow for one dev tip a day.\n\n#vscode #webdev #coding #programming #productivity #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop renaming variables one by one in VS Code ✏️ Ctrl+D, Alt+Click and Ctrl+Shift+L give you multiple cursors. #vscode #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 9 },
+ "phrases": [
+  { "say": "Renaming variables one by one?", "caption": "Renaming variables one by one?" },
+  { "say": "Select a word, then press control D. Each press adds the next match.", "caption": "Select a word, then press Ctrl+D. Each press adds the next match." },
+  { "say": "Hold alt and click to drop a cursor anywhere.", "caption": "Hold Alt and click to drop a cursor anywhere." },
+  { "say": "Or press control shift L to select every match at once.", "caption": "Or press Ctrl+Shift+L to select every match at once." },
+  { "say": "Bonus: on Mac, use command instead of control, and option instead of alt.", "caption": "Bonus: on Mac, use Cmd instead of Ctrl, and Option instead of Alt." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[total]] = [[total]] + 1", "codeAt": "renaming", "strikeAt": "one#2" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "{{select a word}}", "at": "select" }, { "t": "[[Ctrl+D]]", "at": "ctrl+d" } ],
+    "output": { "at": "each", "lines": [ { "t": "[[next match added]]", "at": "next" }, { "t": "{{press again for more}}", "at": "each" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[Alt]] + click", "at": "hold" } ],
+    "output": { "at": "drop", "lines": [ { "t": "[[cursor added]]", "at": "drop" }, { "t": "{{anywhere you click}}", "at": "anywhere" } ] } },
+  { "type": "big", "chip": "SELECT ALL",
+    "lines": [ { "t": "[[Ctrl+Shift+L]]", "at": "or" } ],
+    "text": "ALL", "at": "every", "tags": ["every match", "one edit", "VS Code"], "tagsAt": "once" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "Ctrl [[->]] Cmd", "at": "mac" }, { "t": "Alt [[->]] Option", "at": "option" } ],
+    "output": { "at": "option", "lines": [ { "t": "{{same keys on Mac}}", "at": "option" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Ctrl+D", "Alt+Click", "Ctrl+Shift+L", "Cmd on Mac"] }
+}
