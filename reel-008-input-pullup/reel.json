@@ -1,0 +1,37 @@
+{
+ "title": "INPUT_PULLUP",
+ "youtube": {
+  "title": "Stop adding resistors to Arduino buttons ⚡ #Shorts",
+  "description": "Your Arduino already has pull-up resistors built in.\n\n1. pinMode(2, INPUT_PULLUP) turns the internal resistor on\n2. Wire the button between the pin and GND, no resistor needed\n3. The pin reads HIGH when idle and LOW when pressed\nBonus: it works on any digital pin, and the analog pins too.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #electronics #microcontroller #maker #diy #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop adding resistors to Arduino buttons ⚡ Use INPUT_PULLUP: button to GND, LOW means pressed. #arduino #electronics #esp32 #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 11 },
+ "phrases": [
+  { "say": "Still adding a resistor to every Arduino button?", "caption": "Still adding a resistor to every Arduino button?" },
+  { "say": "Your chip already has pull-up resistors inside. Turn one on with pin mode, input underscore pullup.", "caption": "Your chip has pull-up resistors inside. Turn one on with INPUT_PULLUP." },
+  { "say": "Wire the button between the pin and ground. That's all. No resistor.", "caption": "Wire the button between the pin and GND. No resistor." },
+  { "say": "The logic is flipped. The pin reads high when idle, and low when pressed.", "caption": "Logic is flipped: HIGH when idle, LOW when pressed." },
+  { "say": "Bonus: it works on any digital pin, and the analog pins too.", "caption": "Bonus: it works on any digital pin, and the analog pins too." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "button + [[10k resistor]]", "codeAt": "resistor", "strikeAt": "button" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "pinMode(2,", "at": "turn" }, { "t": "  [[INPUT_PULLUP]]);", "at": "INPUT_PULLUP" } ],
+    "output": { "at": "inside", "lines": [ { "t": "{{resistor is built in}}", "at": "inside" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "{{// wiring}}", "at": "wire" }, { "t": "pin 2 [[--]] button [[--]] GND", "at": "between" } ],
+    "output": { "at": "No", "lines": [ { "t": "[[0 resistors]]", "at": "No" } ] } },
+  { "type": "code", "chip": "THE CATCH",
+    "lines": [ { "t": "digitalRead(2)", "at": "logic" }, { "t": "idle    [[HIGH]]", "at": "HIGH" }, { "t": "pressed [[LOW]]", "at": "LOW" } ],
+    "output": { "at": "flipped", "lines": [ { "t": "{{LOW means pressed}}", "at": "LOW" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "any [[digital]] pin", "at": "any" }, { "t": "A0-A5 [[too]]", "at": "analog" } ],
+    "text": "GND", "at": "bonus", "tags": ["INPUT_PULLUP", "no resistor", "LOW = pressed"], "tagsAt": "analog" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["INPUT_PULLUP", "to GND", "LOW = press", "0 resistors"] }
+}

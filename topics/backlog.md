@@ -16,7 +16,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · EmGPYeOYhgY · TikTok: pending · public
 
 ## Up next
-- [ ] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed)
+- [ ] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · BUILT as reel-008-input-pullup (voice+render done 2026-12-09), NOT uploaded: YouTube daily upload quota 429. Upload out/reel-008-input-pullup/upload.mp4 (rebuild: node pipeline/build.cjs reel-008-input-pullup --skip-timing) instead of regenerating voice.
 - [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
 - [ ] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15
 - [ ] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]`
