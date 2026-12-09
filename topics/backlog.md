@@ -14,8 +14,8 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git stash` vs `git stash -u` (untracked files, stash pop, -m) · 2026-12-08 · 8EsMlt3WkKE · TikTok ✓ · public
 - [x] AgriVision ad (capstone promo, 51 s, Brian voice, lofi) · 2026-12-08 · 0sc-F_lTLEk · TikTok ✓ · public  _(one-off ad, not a daily tip)_
 - [x] `millis()` instead of `delay()` (blink without freezing, unsigned long rollover) · 2026-12-08 · reel-006-millis · 8jy9-cXun7M · TikTok ✓ · public
-- [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · reel-007-optional-chaining · EmGPYeOYhgY · TikTok: pending · public
-- [x] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · 2026-12-09 · reel-008-input-pullup · YouTube: queued · TikTok: pending · public
+- [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · reel-007-optional-chaining · EmGPYeOYhgY · TikTok ✓ · public
+- [x] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · 2026-12-09 · reel-008-input-pullup · gmDA7gHiSZg · TikTok ✓ · public
 
 ## Up next
 - [ ] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L
