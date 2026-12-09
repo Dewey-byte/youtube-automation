@@ -17,7 +17,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Optional chaining `?.` and nullish `??` (user?.address?.city, ?? vs ||, fn?.()) · 2026-12-09 · reel-007-optional-chaining · EmGPYeOYhgY · TikTok ✓ · public
 - [x] `INPUT_PULLUP` — wire a button with zero resistors (reads LOW when pressed) · 2026-12-09 · reel-008-input-pullup · AkQwPwsj28s · TikTok ✓ · public
 - [x] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L · 2026-12-09 · reel-009-multicursor · ZVIkRH5-Pgc · TikTok: pending · public
-- [x] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15 · 2026-12-09 · reel-010-esp32-pins · YouTube: queued · TikTok: pending · public
+- [x] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15 · 2026-12-09 · reel-010-esp32-pins · SOWGuBVDeTc · TikTok: pending · public
 
 ## Up next
 - [ ] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]`
