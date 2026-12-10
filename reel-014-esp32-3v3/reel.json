@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 is 3.3 V",
+ "youtube": {
+  "title": "Never feed 5V into an ESP32 pin ⚡ #Shorts",
+  "description": "ESP32 GPIO pins run at 3.3 volts and are not 5 volt tolerant.\n\n1. A 5 volt signal on a pin can damage the chip\n2. Use a level shifter for fast or bidirectional signals\n3. Or a voltage divider: 1k and 2k resistors turn 5V into about 3.3V\nBonus: ESP32 outputs are 3.3V, so check that your 5V part still reads it as HIGH\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #electronics #maker #iot #Shorts"
+ },
+ "tiktok": {
+  "caption": "Never feed 5V into an ESP32 pin. GPIOs are 3.3V only. Use a level shifter or a 1k/2k voltage divider. #esp32 #arduino #microcontroller #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 14 },
+ "phrases": [
+  { "say": "Never feed five volts to an ESP32 pin.", "caption": "Never feed 5V to an ESP32 pin." },
+  { "say": "ESP32 pins run at three point three volts. They are not five volt tolerant.", "caption": "ESP32 pins run at 3.3V. They are not 5V tolerant." },
+  { "say": "Use a level shifter for a safe signal.", "caption": "Use a level shifter for a safe signal." },
+  { "say": "Or a voltage divider: a one k and a two k resistor.", "caption": "Or a voltage divider: a 1k and a 2k resistor." },
+  { "say": "Bonus: ESP32 outputs are three point three volts, so check your five volt part still reads it as high.", "caption": "Bonus: ESP32 outputs 3.3V, so check your 5V part still reads it as HIGH." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "NEVER", "code": "[[5V]] -> GPIO 4", "codeAt": "feed", "strikeAt": "pin" },
+  { "type": "code", "chip": "3.3V LOGIC",
+    "lines": [ { "t": "ESP32 GPIO = [[3.3V]]", "at": "pins" } ],
+    "output": { "at": "not", "lines": [ { "t": "[[not 5V tolerant]]", "at": "not" }, { "t": "{{can damage the chip}}", "at": "tolerant" } ] } },
+  { "type": "big", "chip": "FIX 1",
+    "lines": [ { "t": "[[Level shifter]]", "at": "level" } ],
+    "text": "5V>3.3V", "at": "level", "tags": ["level shifter", "safe signal", "ESP32"], "tagsAt": "signal" },
+  { "type": "code", "chip": "FIX 2",
+    "lines": [ { "t": "5V - [[1k]] - GPIO", "at": "voltage" }, { "t": "GPIO - [[2k]] - GND", "at": "2k" } ],
+    "output": { "at": "2k", "lines": [ { "t": "[[about 3.3V]]", "at": "2k" } ] } },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "ESP32 out = [[3.3V]]", "at": "outputs" } ],
+    "output": { "at": "check", "lines": [ { "t": "[[5V part reads HIGH?]]", "at": "check" }, { "t": "{{read the datasheet}}", "at": "high" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["ESP32 = 3.3V", "Not 5V tolerant", "Level shifter", "1k + 2k divider"] }
+}
