@@ -19,9 +19,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] VS Code multi-cursor: Ctrl+D, Alt+Click, Ctrl+Shift+L · 2026-12-09 · reel-009-multicursor · ZVIkRH5-Pgc · TikTok ✓ · public
 - [x] ESP32 pins to avoid: GPIO 6–11 (flash), 34–39 input-only, strapping pins 0/2/12/15 · 2026-12-09 · reel-010-esp32-pins · SOWGuBVDeTc · TikTok ✓ · public
 - [x] `Array.prototype.at(-1)` instead of `arr[arr.length - 1]` · 2026-12-09 · reel-011-array-at · vMP2Rj69SyU · TikTok ✓ · public
+- [x] ESP32 ADC2 stops working when WiFi is on — use ADC1 pins (GPIO 32–39) · 2026-12-10 · reel-012-esp32-adc2 · p9Z-VaSiznM · TikTok: pending · public
 
 ## Up next
-- [ ] ESP32 ADC2 stops working when WiFi is on — use ADC1 pins (GPIO 32–39)
 - [ ] CSS `:has()` — the parent selector finally exists
 - [ ] ESP32 is 3.3 V — feeding it 5 V signals needs a level shifter or voltage divider
 - [ ] `git commit --amend --no-edit` — fix the last commit without a new one

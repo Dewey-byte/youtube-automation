@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 ADC2 and WiFi",
+ "youtube": {
+  "title": "analogRead returns 0 on ESP32 WiFi? 📡 #Shorts",
+  "description": "On the classic ESP32, analogRead stops working on ADC2 pins while WiFi is on.\n\n1. ADC2 pins cannot be read while WiFi is running\n2. ADC1 pins work with WiFi: GPIO 32 to 39\n3. Move your sensor wire to GPIO 34, 35, 36 or 39\nBonus: 34 to 39 are input only, which is perfect for sensors\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #iot #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "analogRead broken on ESP32 with WiFi? ADC2 pins stop working while WiFi is on. Use ADC1 pins, GPIO 32 to 39. #esp32 #arduino #microcontroller #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 12 },
+ "phrases": [
+  { "say": "analog read broken when WiFi is on?", "caption": "analogRead broken when WiFi is on?" },
+  { "say": "On ESP32, the ADC two pins stop working while WiFi runs.", "caption": "On ESP32, the ADC2 pins stop working while WiFi runs." },
+  { "say": "Use ADC one pins instead. They work with WiFi.", "caption": "Use ADC1 pins instead. They work with WiFi." },
+  { "say": "That means GPIO thirty two to thirty nine.", "caption": "That means GPIO 32 to 39." },
+  { "say": "Bonus: GPIO thirty four, thirty five, thirty six and thirty nine are input only, perfect for sensors.", "caption": "Bonus: GPIO 34, 35, 36 and 39 are input only, perfect for sensors." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "analogRead([[GPIO 4]]);", "codeAt": "analogread", "strikeAt": "wifi" },
+  { "type": "code", "chip": "ADC2 + WIFI",
+    "lines": [ { "t": "WiFi.begin([[...]]);", "at": "wifi" } ],
+    "output": { "at": "stop", "lines": [ { "t": "[[ADC2 pins fail]]", "at": "adc2" }, { "t": "{{reads are not valid}}", "at": "stop" } ] } },
+  { "type": "code", "chip": "USE ADC1",
+    "lines": [ { "t": "[[ADC1]] works with WiFi", "at": "adc1" } ],
+    "output": { "at": "they", "lines": [ { "t": "[[safe with WiFi]]", "at": "wifi" } ] } },
+  { "type": "big", "chip": "ADC1 PINS",
+    "lines": [ { "t": "GPIO [[32 - 39]]", "at": "gpio" } ],
+    "text": "32-39", "at": "32", "tags": ["ADC1", "works with WiFi", "ESP32"], "tagsAt": "39" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "GPIO [[34 35 36 39]]", "at": "34" } ],
+    "output": { "at": "input", "lines": [ { "t": "[[input only]]", "at": "input" }, { "t": "{{great for sensors}}", "at": "perfect" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["ADC2 + WiFi no", "ADC1 yes", "GPIO 32-39", "34 35 36 39 input"] }
+}
