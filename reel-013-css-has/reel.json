@@ -1,0 +1,37 @@
+{
+ "title": "CSS has selector",
+ "youtube": {
+  "title": "CSS finally has a parent selector 👨‍👧 #Shorts",
+  "description": "The CSS :has() selector styles an element based on what it contains.\n\n1. .card:has(img) styles cards that contain an image\n2. label:has(input:checked) styles a label when its checkbox is checked\n3. form:has(:invalid) reacts when any field is invalid\nBonus: it works in all major browsers, no JavaScript needed\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #coding #programming #Shorts"
+ },
+ "tiktok": {
+  "caption": "CSS finally has a parent selector 👨‍👧 Use :has() to style an element based on its children. No JavaScript. #css #webdev #frontend #coding #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 13 },
+ "phrases": [
+  { "say": "No parent selector in CSS? Not anymore.", "caption": "No parent selector in CSS? Not anymore." },
+  { "say": "Card colon has image styles only cards that contain an image.", "caption": "card:has(img) styles only cards with an image." },
+  { "say": "Label colon has input colon checked styles a label when its box is checked.", "caption": "label:has(:checked) styles a label when its box is checked." },
+  { "say": "Form colon has colon invalid reacts when any field is wrong.", "caption": "form:has(:invalid) reacts when any field is wrong." },
+  { "say": "Bonus: it works in all major browsers. No JavaScript needed.", "caption": "Bonus: it works in all major browsers. No JavaScript needed." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[parent]] { ??? }", "codeAt": "parent", "strikeAt": "anymore" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": ".card:[[has(img)]]", "at": "card" }, { "t": "{ border: 2px solid }", "at": "image" } ],
+    "output": { "at": "only", "lines": [ { "t": "[[cards with images]]", "at": "only" }, { "t": "{{get a border}}", "at": "with" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "label:[[has(:checked)]]", "at": "label" } ],
+    "output": { "at": "styles", "lines": [ { "t": "[[label turns on]]", "at": "styles" }, { "t": "{{no JS}}", "at": "checked" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "form:[[has(:invalid)]]", "at": "form" } ],
+    "output": { "at": "reacts", "lines": [ { "t": "[[form reacts]]", "at": "reacts" }, { "t": "{{any bad field}}", "at": "any" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": ":[[has()]] everywhere", "at": "bonus" } ],
+    "text": ":has", "at": "browsers", "tags": ["Chrome", "Safari", "Firefox"], "tagsAt": "javascript" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": [":has(img)", ":has(:checked)", ":has(:invalid)", "No JS"] }
+}
