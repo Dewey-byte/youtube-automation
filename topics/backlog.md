@@ -23,9 +23,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] CSS `:has()` — the parent selector finally exists · 2026-12-10 · reel-013-css-has · 1kRMwtpfjwI · TikTok ✓ · public
 - [x] ESP32 is 3.3 V — not 5 V tolerant, level shifter or 1k/2k divider · 2026-12-10 · reel-014-esp32-3v3 · loJvgsa9kK0 · TikTok ✓ · public
 - [x] `git commit --amend --no-edit` — fix the last commit without a new one · 2026-12-11 · reel-015-git-amend · 4oHRccOJebw · TikTok ✓ · public
+- [x] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check · 2026-12-11 · reel-016-debounce · TzwSKw5UGhM · TikTok: pending · public
 
 ## Up next
-- [ ] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check
 - [ ] `structuredClone()` — real deep copies, no JSON hacks
 - [ ] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`)
 - [ ] Terminal: `Ctrl+R` reverse search through your command history

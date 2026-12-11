@@ -1,0 +1,37 @@
+{
+ "title": "Button debounce",
+ "youtube": {
+  "title": "One button press, ten reads? Fix it #Shorts",
+  "description": "A mechanical button bounces for a few milliseconds, so one press can be read many times.\n\n1. Remember the time of the last change with millis()\n2. Ignore any change that comes less than 50 ms after the last one\n3. Only act when the state stays the same past that window\nBonus: never use delay() to debounce, it freezes your whole sketch.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #electronics #microcontroller #maker #diy #Shorts"
+ },
+ "tiktok": {
+  "caption": "One button press, ten reads? Debounce it with a 50 ms millis() check. #arduino #electronics #esp32 #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 16 },
+ "phrases": [
+  { "say": "One button press, ten counts?", "caption": "One button press, ten counts?" },
+  { "say": "Metal contacts bounce for a few milliseconds. Your code reads every bounce.", "caption": "Metal contacts bounce for a few milliseconds. Your code reads every bounce." },
+  { "say": "Save the time of each change with millis.", "caption": "Save the time of each change with millis." },
+  { "say": "Ignore any change under fifty milliseconds. Now one press counts once.", "caption": "Ignore changes under 50 ms. One press counts once." },
+  { "say": "Bonus: don't debounce with delay. It freezes your whole sketch.", "caption": "Bonus: don't debounce with delay. It freezes your whole sketch." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "presses = [[10]]", "codeAt": "ten", "strikeAt": "press" },
+  { "type": "code", "chip": "THE CAUSE",
+    "lines": [ { "t": "{{// one press}}", "at": "Metal" }, { "t": "HIGH LOW HIGH LOW [[LOW]]", "at": "bounce" } ],
+    "output": { "at": "reads", "lines": [ { "t": "[[every bounce is read]]", "at": "reads" } ] } },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "if (state != last) {", "at": "change" }, { "t": "  lastTime = [[millis()]];", "at": "millis" } ],
+    "output": { "at": "millis", "lines": [ { "t": "{{remember the time}}", "at": "millis" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "if (millis() - lastTime", "at": "Ignore" }, { "t": "    > [[50]]) { count++; }", "at": "50" } ],
+    "output": { "at": "counts", "lines": [ { "t": "[[1 press = 1 count]]", "at": "counts" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "no [[delay()]]", "at": "delay" } ],
+    "text": "FREEZE", "at": "freezes", "tags": ["blocks code", "use millis", "50 ms"], "tagsAt": "freezes" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Bounce", "millis()", "50 ms", "No delay()"] }
+}
