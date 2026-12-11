@@ -1,0 +1,37 @@
+{
+ "title": "Git amend no edit",
+ "youtube": {
+  "title": "Fix your last commit without a new one #Shorts",
+  "description": "Forgot a file or spotted a typo right after committing? Amend the last commit instead of adding a messy new one.\n\n1. git add the missed file or fix\n2. git commit --amend --no-edit folds it into the last commit and keeps the message\n3. git commit --amend -m \"new message\" rewrites the message instead\nBonus: never amend a commit you already pushed, it rewrites history\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #webdev #coding #programming #Shorts"
+ },
+ "tiktok": {
+  "caption": "Fix your last commit without making a new one. git commit --amend --no-edit. #git #github #webdev #coding #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 15 },
+ "phrases": [
+  { "say": "Forgot a file in your last commit?", "caption": "Forgot a file in your last commit?" },
+  { "say": "Stage it with git add as usual.", "caption": "Stage it with git add as usual." },
+  { "say": "Then run git commit dash dash amend dash dash no dash edit.", "caption": "Then run git commit --amend --no-edit." },
+  { "say": "Same commit, same message, file included. Want a new message? Use amend dash m.", "caption": "Same commit, same message. New message? Use --amend -m." },
+  { "say": "Bonus: never amend a commit you already pushed. It rewrites history.", "caption": "Bonus: never amend a commit you already pushed. It rewrites history." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "git commit -m \"fix2\"", "codeAt": "forgot", "strikeAt": "commit" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "git [[add]] file.js", "at": "stage" } ],
+    "output": { "at": "usual", "lines": [ { "t": "[[file is staged]]", "at": "usual" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "git commit [[--amend]]", "at": "commit" }, { "t": "[[--no-edit]]", "at": "no" } ],
+    "output": { "at": "no", "lines": [ { "t": "[[last commit fixed]]", "at": "no" }, { "t": "{{no new commit}}", "at": "no" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "git commit [[--amend]]", "at": "same" }, { "t": "-m \"new message\"", "at": "message" } ],
+    "output": { "at": "message", "lines": [ { "t": "[[message rewritten]]", "at": "message" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[pushed]]? hands off", "at": "bonus" } ],
+    "text": "PUSHED", "at": "pushed", "tags": ["rewrites", "history", "careful"], "tagsAt": "history" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["git add", "--amend", "--no-edit", "Not pushed"] }
+}
