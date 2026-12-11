@@ -1,0 +1,37 @@
+{
+ "title": "structuredClone",
+ "youtube": {
+  "title": "Stop deep copying with JSON hacks #Shorts",
+  "description": "JSON.parse(JSON.stringify(obj)) breaks dates, Maps and Sets. Use structuredClone instead.\n\n1. const copy = structuredClone(obj)\n2. Dates stay Dates, Maps and Sets survive\n3. Circular references work too\nBonus: functions can not be cloned, structuredClone throws an error.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #programming #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop deep copying with JSON hacks. Use structuredClone(). #javascript #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 17 },
+ "phrases": [
+  { "say": "Stop deep copying with JSON.", "caption": "Stop deep copying with JSON." },
+  { "say": "It turns your dates into strings and drops undefined.", "caption": "It turns dates into strings and drops undefined." },
+  { "say": "Use structured clone instead. One call, a real deep copy.", "caption": "Use structuredClone. One call, a real deep copy." },
+  { "say": "Dates, maps and sets all survive. Even circular references work.", "caption": "Dates, Maps and Sets survive. Even circular refs." },
+  { "say": "Bonus: functions can't be cloned. It throws an error.", "caption": "Bonus: functions can't be cloned. It throws." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "JSON.parse(JSON.stringify(o))", "codeAt": "deep", "strikeAt": "JSON" },
+  { "type": "code", "chip": "THE PROBLEM",
+    "lines": [ { "t": "JSON.parse(", "at": "dates" }, { "t": "  JSON.stringify(d))", "at": "dates" } ],
+    "output": { "at": "strings", "lines": [ { "t": "Date  [[->]]  string", "at": "strings" }, { "t": "undefined  [[->]]  gone", "at": "undefined" } ] } },
+  { "type": "code", "chip": "THE FIX",
+    "lines": [ { "t": "const copy =", "at": "Use" }, { "t": "  [[structuredClone]](obj);", "at": "structuredClone" } ],
+    "output": { "at": "real", "lines": [ { "t": "[[a real deep copy]]", "at": "real" } ] } },
+  { "type": "code", "chip": "IT KEEPS",
+    "lines": [ { "t": "Date, Map, Set", "at": "Dates" }, { "t": "obj.self = obj", "at": "circular" } ],
+    "output": { "at": "refs", "lines": [ { "t": "[[all cloned fine]]", "at": "refs" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "no [[functions]]", "at": "functions" } ],
+    "text": "THROWS", "at": "throws", "tags": ["DataCloneError", "no functions", "no DOM nodes"], "tagsAt": "throws" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["structuredClone", "Dates kept", "Circular OK", "No functions"] }
+}

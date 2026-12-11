@@ -24,9 +24,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 is 3.3 V — not 5 V tolerant, level shifter or 1k/2k divider · 2026-12-10 · reel-014-esp32-3v3 · loJvgsa9kK0 · TikTok ✓ · public
 - [x] `git commit --amend --no-edit` — fix the last commit without a new one · 2026-12-11 · reel-015-git-amend · 4oHRccOJebw · TikTok ✓ · public
 - [x] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check · 2026-12-11 · reel-016-debounce · TzwSKw5UGhM · TikTok: pending · public
+- [x] `structuredClone()` — real deep copies, no JSON hacks · 2026-12-11 · reel-017-structured-clone · h_19P1hxAaM · TikTok: pending · public
 
 ## Up next
-- [ ] `structuredClone()` — real deep copies, no JSON hacks
 - [ ] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`)
 - [ ] Terminal: `Ctrl+R` reverse search through your command history
 - [ ] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash
