@@ -26,8 +26,8 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check · 2026-12-11 · reel-016-debounce · TzwSKw5UGhM · TikTok ✓ · public
 - [x] `structuredClone()` — real deep copies, no JSON hacks · 2026-12-11 · reel-017-structured-clone · h_19P1hxAaM · TikTok ✓ · public
 - [x] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`) · 2026-12-12 · reel-018-volatile-isr · 0FMeuaAaMho · TikTok ✓ · public
-- [x] Terminal: `Ctrl+R` reverse search through your command history · 2026-12-12 · reel-019-ctrl-r · ZkQlZsbG86k · TikTok: pending · public
-- [x] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash · 2026-12-12 · reel-020-f-macro · MEPWZW4UJI8 · TikTok: pending · public
+- [x] Terminal: `Ctrl+R` reverse search through your command history · 2026-12-12 · reel-019-ctrl-r · ZkQlZsbG86k · TikTok ✓ · public
+- [x] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash · 2026-12-12 · reel-020-f-macro · MEPWZW4UJI8 · TikTok ✓ · public
 
 ## Up next
 - [ ] `Promise.all` vs a for-await loop — 3 requests, 3× faster
