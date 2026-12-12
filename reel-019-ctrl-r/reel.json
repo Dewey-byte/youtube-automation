@@ -1,0 +1,37 @@
+{
+ "title": "Ctrl+R reverse search",
+ "youtube": {
+  "title": "Stop retyping terminal commands: use Ctrl+R #Shorts",
+  "description": "Search your shell history instead of pressing the up arrow 40 times.\n\n1. Press Ctrl+R, then type part of an old command\n2. Press Ctrl+R again to jump to the next older match\n3. Press Enter to run it, or an arrow key to edit it first\nBonus: history piped into grep lists every match.\n\nSave this before you need it and follow for one dev tip a day.\n\n#terminal #bash #linux #devtips #coding #programming #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop retyping terminal commands. Press Ctrl+R and search your history. #terminal #bash #linux #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 19 },
+ "phrases": [
+  { "say": "Stop mashing the up arrow.", "caption": "Stop mashing the up arrow." },
+  { "say": "Press control R, then type part of an old command. Your shell finds it.", "caption": "Press Ctrl+R, then type part of an old command." },
+  { "say": "Press control R again to jump to the next older match.", "caption": "Press Ctrl+R again for the next older match." },
+  { "say": "Hit enter to run it, or an arrow key to edit it first.", "caption": "Hit Enter to run it, or an arrow key to edit it first." },
+  { "say": "Bonus: history piped into grep lists every match.", "caption": "Bonus: history piped into grep lists every match." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "up up up up up up", "codeAt": "mashing", "strikeAt": "arrow" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "{{# press Ctrl+R}}", "at": "Press" }, { "t": "(reverse-i-search): [[dock]]", "at": "type" } ],
+    "output": { "at": "command", "lines": [ { "t": "[[docker compose up -d]]", "at": "command" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "{{# Ctrl+R again}}", "at": "again" }, { "t": "(reverse-i-search): [[dock]]", "at": "again" } ],
+    "output": { "at": "older", "lines": [ { "t": "[[docker build -t app .]]", "at": "older" } ] } },
+  { "type": "code", "chip": "TIP 3",
+    "lines": [ { "t": "[[Enter]] = run it", "at": "Enter" }, { "t": "[[Arrow]] = edit it first", "at": "arrow" } ],
+    "output": { "at": "edit", "lines": [ { "t": "[[no retyping]]", "at": "edit" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "history | [[grep]] docker", "at": "history" } ],
+    "text": "GREP", "at": "every", "tags": ["history", "pipe", "grep"], "tagsAt": "every" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Ctrl+R", "Ctrl+R again", "Enter / arrow", "history | grep"] }
+}
