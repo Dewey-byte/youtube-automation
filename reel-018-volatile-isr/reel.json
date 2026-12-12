@@ -1,0 +1,37 @@
+{
+ "title": "volatile and short ISRs",
+ "youtube": {
+  "title": "Interrupt flag never changes? Use volatile #Shorts",
+  "description": "Variables shared between an interrupt and loop() need care.\n\n1. Mark the shared variable volatile so the compiler re-reads it every time\n2. Keep the ISR short: set a flag and return, no delay() or Serial.print()\n3. On ESP32, put IRAM_ATTR on the handler so it runs from fast RAM\nBonus: handle the flag in loop(), then clear it.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #electronics #microcontroller #maker #diy #Shorts"
+ },
+ "tiktok": {
+  "caption": "Interrupt flag never changes? Mark it volatile and keep the ISR short. #arduino #esp32 #electronics #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 18 },
+ "phrases": [
+  { "say": "Your interrupt flag never changes?", "caption": "Your interrupt flag never changes?" },
+  { "say": "Mark shared variables volatile. Otherwise the compiler can cache them, and loop never sees the change.", "caption": "Mark shared variables volatile, or loop may never see the change." },
+  { "say": "Keep the ISR short. Set a flag and return. No delay, no Serial print.", "caption": "Keep the ISR short. Set a flag and return. No delay, no Serial.print." },
+  { "say": "On ESP32, put I R A M underscore A T T R on the handler, so it runs from fast RAM.", "caption": "On ESP32, add IRAM_ATTR so the handler runs from fast RAM." },
+  { "say": "Bonus: do the real work in loop, then clear the flag.", "caption": "Bonus: do the real work in loop, then clear the flag." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "bool flag = false;", "codeAt": "interrupt", "strikeAt": "never" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "{{// shared with the ISR}}", "at": "Mark" }, { "t": "[[volatile]] bool flag;", "at": "volatile" } ],
+    "output": { "at": "change", "lines": [ { "t": "[[re-read every time]]", "at": "change" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "void onPress() {", "at": "Keep" }, { "t": "  flag = [[true]];", "at": "flag" }, { "t": "}", "at": "flag" } ],
+    "output": { "at": "delay", "lines": [ { "t": "[[no delay, no print]]", "at": "delay" } ] } },
+  { "type": "code", "chip": "ESP32",
+    "lines": [ { "t": "void [[IRAM_ATTR]] onPress()", "at": "add" }, { "t": "{ flag = true; }", "at": "add" } ],
+    "output": { "at": "fast", "lines": [ { "t": "[[runs from fast RAM]]", "at": "fast" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "work in [[loop()]]", "at": "work" } ],
+    "text": "FLAG", "at": "clear", "tags": ["set in ISR", "handle in loop", "clear it"], "tagsAt": "clear" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["volatile", "Short ISR", "IRAM_ATTR", "Flag + loop()"] }
+}

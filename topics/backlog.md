@@ -25,9 +25,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git commit --amend --no-edit` — fix the last commit without a new one · 2026-12-11 · reel-015-git-amend · 4oHRccOJebw · TikTok ✓ · public
 - [x] Button bounce: one press = many reads — debounce with a ~50 ms `millis()` check · 2026-12-11 · reel-016-debounce · TzwSKw5UGhM · TikTok: pending · public
 - [x] `structuredClone()` — real deep copies, no JSON hacks · 2026-12-11 · reel-017-structured-clone · h_19P1hxAaM · TikTok: pending · public
+- [x] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`) · 2026-12-12 · reel-018-volatile-isr · 0FMeuaAaMho · TikTok: pending · public
 
 ## Up next
-- [ ] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`)
 - [ ] Terminal: `Ctrl+R` reverse search through your command history
 - [ ] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash
 - [ ] `Promise.all` vs a for-await loop — 3 requests, 3× faster
