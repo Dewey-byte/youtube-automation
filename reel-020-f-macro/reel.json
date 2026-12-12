@@ -1,0 +1,37 @@
+{
+ "title": "Serial.print F() macro",
+ "youtube": {
+  "title": "Arduino running out of RAM? Use F() #Shorts",
+  "description": "An Arduino Uno has only 2 KB of RAM, and every quoted string in your sketch eats some of it.\n\n1. Uno has 2 KB of RAM but 32 KB of flash\n2. Serial.print(\"text\") copies the string into RAM at startup\n3. Serial.print(F(\"text\")) keeps it in flash instead\nBonus: it works with any print call, and the compiler reports your RAM use after every build.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #arduinouno #electronics #microcontroller #maker #diy #Shorts"
+ },
+ "tiktok": {
+  "caption": "Arduino running out of RAM? Wrap your strings in F() so they stay in flash. #arduino #arduinouno #electronics #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 20 },
+ "phrases": [
+  { "say": "Arduino running out of RAM?", "caption": "Arduino running out of RAM?" },
+  { "say": "An Uno has only two kilobytes of RAM, but thirty two kilobytes of flash.", "caption": "An Uno has only 2 KB of RAM, but 32 KB of flash." },
+  { "say": "Every quoted string in Serial print gets copied into that precious RAM.", "caption": "Every quoted string in Serial.print is copied into RAM." },
+  { "say": "Wrap it in capital F, and the text stays in flash instead.", "caption": "Wrap it in F() and the text stays in flash." },
+  { "say": "Bonus: it works with any print call, like the L C D.", "caption": "Bonus: it works with any print call, like an LCD." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "Serial.print(\"Hello\");", "codeAt": "running", "strikeAt": "RAM" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "Uno: [[2 KB]] RAM", "at": "Uno" }, { "t": "Uno: [[32 KB]] flash", "at": "32" } ],
+    "output": { "at": "flash", "lines": [ { "t": "[[16x more room]]", "at": "flash" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "Serial.print(", "at": "Every" }, { "t": "  \"long text\");", "at": "quoted" } ],
+    "output": { "at": "copied", "lines": [ { "t": "[[copied into RAM]]", "at": "copied" } ] } },
+  { "type": "code", "chip": "TIP 3",
+    "lines": [ { "t": "Serial.print([[F]](", "at": "Wrap" }, { "t": "  \"long text\"));", "at": "Wrap" } ],
+    "output": { "at": "flash", "lines": [ { "t": "[[stays in flash]]", "at": "flash" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "any [[print()]] call", "at": "any" } ],
+    "text": "F()", "at": "LCD", "tags": ["Serial", "LCD", "any print"], "tagsAt": "LCD" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["2 KB RAM", "Strings eat RAM", "F() = flash", "Any print()"] }
+}
