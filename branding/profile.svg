@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <pattern id="dots" width="64" height="64" patternUnits="userSpaceOnUse"><circle cx="32" cy="32" r="4" fill="#1F1F2C"/></pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFD60A" stop-opacity=".2"/><stop offset="1" stop-color="#FFD60A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#0B0B10"/>
+  <rect width="1024" height="1024" fill="url(#dots)"/>
+  <circle cx="512" cy="512" r="512" fill="url(#glow)"/>
+  <!-- D monogram, with a terminal prompt as its counter -->
+  <path d="M272 222H490A290 290 0 0 1 490 802H272Z" fill="#FFD60A" stroke="#FFD60A" stroke-width="56" stroke-linejoin="round"/>
+  <g fill="none" stroke="#0B0B10" stroke-width="76" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 388L484 512L360 636"/>
+    <path d="M542 636H652"/>
+  </g>
+</svg>
