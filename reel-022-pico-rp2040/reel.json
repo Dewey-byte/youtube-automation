@@ -1,0 +1,150 @@
+{
+ "title": "Pico is not a Raspberry Pi",
+ "youtube": {
+  "title": "Pico is NOT a Raspberry Pi #Shorts",
+  "description": "The Raspberry Pi Pico is a microcontroller, not a tiny computer.\n\n1. Raspberry Pi is a computer. Pico is a microcontroller with no operating system\n2. Its chip is the RP2040: two cores at 133 MHz\n3. 264 KB of RAM and about 4 dollars\nBonus: hold BOOTSEL, plug in USB, drag a UF2 file onto it.\n\nSave this before you need it and follow for one dev tip a day.\n\n#raspberrypipico #rp2040 #microcontroller #arduino #electronics #Shorts"
+ },
+ "tiktok": {
+  "caption": "Pico is NOT a Raspberry Pi. It is an RP2040 microcontroller. #raspberrypipico #rp2040 #microcontroller #arduino #electronics"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": {
+  "flavor": "house",
+  "mode": "minor",
+  "tonic": "A",
+  "seed": 22
+ },
+ "phrases": [
+  {
+   "say": "Pico is not a Raspberry Pi.",
+   "caption": "Pico is not a Raspberry Pi."
+  },
+  {
+   "say": "A Raspberry Pi is a computer. The Pico is a microcontroller. No operating system.",
+   "caption": "Raspberry Pi: a computer. Pico: a microcontroller. No OS."
+  },
+  {
+   "say": "Its chip is the R P two zero four zero. Two cores at one hundred thirty three megahertz.",
+   "caption": "Chip: RP2040. 2 cores at 133 MHz."
+  },
+  {
+   "say": "It has two hundred sixty four kilobytes of RAM, and costs about four dollars.",
+   "caption": "264 KB of RAM. About $4."
+  },
+  {
+   "say": "Bonus: hold the boot select button, plug in USB, and drag a U F 2 file onto it.",
+   "caption": "Bonus: hold BOOTSEL, plug in USB, drag a UF2 file on."
+  },
+  {
+   "say": "Save this before you need it. Follow for one dev tip a day.",
+   "caption": "Save this before you need it. Follow for one dev tip a day."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "stamp": "WAIT",
+   "code": "Pico = Raspberry Pi",
+   "codeAt": "Pico",
+   "strikeAt": "not"
+  },
+  {
+   "type": "code",
+   "chip": "THE DIFFERENCE",
+   "lines": [
+    {
+     "t": "Raspberry Pi = computer",
+     "at": "Raspberry"
+    },
+    {
+     "t": "Pico = [[microcontroller]]",
+     "at": "Pico"
+    }
+   ],
+   "output": {
+    "at": "No",
+    "lines": [
+     {
+      "t": "no OS  [[->]]  [[your code only]]",
+      "at": "No"
+     }
+    ]
+   }
+  },
+  {
+   "type": "code",
+   "chip": "THE CHIP",
+   "lines": [
+    {
+     "t": "chip = [[RP2040]]",
+     "at": "RP2040"
+    },
+    {
+     "t": "cores = 2",
+     "at": "2"
+    }
+   ],
+   "output": {
+    "at": "133",
+    "lines": [
+     {
+      "t": "[[133 MHz]]",
+      "at": "133"
+     }
+    ]
+   }
+  },
+  {
+   "type": "counter",
+   "chip": "264 KB RAM",
+   "lines": [
+    {
+     "t": "launch price",
+     "at": "About"
+    }
+   ],
+   "value": 4,
+   "decimals": 0,
+   "unit": "dollars",
+   "from": "264",
+   "to": "About",
+   "result": "[[$4]]  Pico"
+  },
+  {
+   "type": "big",
+   "chip": "BONUS",
+   "lines": [
+    {
+     "t": "hold [[BOOTSEL]]",
+     "at": "hold"
+    }
+   ],
+   "text": "UF2",
+   "at": "UF2",
+   "tags": [
+    "hold BOOTSEL",
+    "plug in USB",
+    "drag the file"
+   ],
+   "tagsAt": "UF2"
+  },
+  {
+   "type": "cta",
+   "top": "SAVE THIS",
+   "at": "save",
+   "bottom": [
+    "1 DEV TIP",
+    "A DAY"
+   ],
+   "bottomAt": "one"
+  }
+ ],
+ "end": {
+  "chips": [
+   "RP2040",
+   "Not a Pi",
+   "133 MHz",
+   "UF2"
+  ]
+ }
+}
