@@ -1,0 +1,150 @@
+{
+ "title": "Promise.all",
+ "youtube": {
+  "title": "Stop awaiting requests one by one #Shorts",
+  "description": "A for loop with await inside runs requests one at a time. Promise.all runs them together.\n\n1. Slow: loop over the urls and await fetch on each one\n2. Fast: await Promise.all(urls.map(fetch))\n3. Three requests of 1 second each take 3 seconds in a loop, about 1 second with Promise.all\nBonus: Promise.all rejects on the first failure. Use Promise.allSettled to get every result.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #programming #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop awaiting requests one by one. Use Promise.all. #javascript #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": {
+  "flavor": "house",
+  "mode": "minor",
+  "tonic": "D",
+  "seed": 21
+ },
+ "phrases": [
+  {
+   "say": "Stop awaiting requests one by one.",
+   "caption": "Stop awaiting requests one by one."
+  },
+  {
+   "say": "Await inside a for loop waits for each request to finish first.",
+   "caption": "Await in a loop waits for each request first."
+  },
+  {
+   "say": "Use Promise dot all. Every request starts at the same time.",
+   "caption": "Use Promise.all. All requests start at once."
+  },
+  {
+   "say": "Three requests of one second take three seconds in a loop. With Promise dot all, about one.",
+   "caption": "3 requests of 1 s: 3 s in a loop, about 1 s with Promise.all."
+  },
+  {
+   "say": "Bonus: Promise dot all fails on the first error. Use all settled to get every result.",
+   "caption": "Bonus: it fails on the first error. Use allSettled."
+  },
+  {
+   "say": "Save this before you need it. Follow for one dev tip a day.",
+   "caption": "Save this before you need it. Follow for one dev tip a day."
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "stamp": "STOP",
+   "code": "for (u of urls) await",
+   "codeAt": "awaiting",
+   "strikeAt": "one#2"
+  },
+  {
+   "type": "code",
+   "chip": "THE PROBLEM",
+   "lines": [
+    {
+     "t": "for (const u of urls)",
+     "at": "loop"
+    },
+    {
+     "t": "  await fetch(u);",
+     "at": "each"
+    }
+   ],
+   "output": {
+    "at": "first",
+    "lines": [
+     {
+      "t": "one at a time  [[->]]  slow",
+      "at": "first"
+     }
+    ]
+   }
+  },
+  {
+   "type": "code",
+   "chip": "THE FIX",
+   "lines": [
+    {
+     "t": "await [[Promise.all]](",
+     "at": "Promise.all"
+    },
+    {
+     "t": "  urls.map(fetch));",
+     "at": "start"
+    }
+   ],
+   "output": {
+    "at": "once",
+    "lines": [
+     {
+      "t": "[[all start together]]",
+      "at": "once"
+     }
+    ]
+   }
+  },
+  {
+   "type": "counter",
+   "chip": "3 REQUESTS",
+   "lines": [
+    {
+     "t": "1 second each",
+     "at": "3"
+    }
+   ],
+   "value": 3,
+   "decimals": 0,
+   "unit": "x faster",
+   "from": "3",
+   "to": "about",
+   "result": "3 s  [[->]]  [[1 s]]"
+  },
+  {
+   "type": "big",
+   "chip": "BONUS",
+   "lines": [
+    {
+     "t": "one error fails [[all]]",
+     "at": "error"
+    }
+   ],
+   "text": "SETTLED",
+   "at": "allSettled",
+   "tags": [
+    "Promise.allSettled",
+    "every result",
+    "no early fail"
+   ],
+   "tagsAt": "allSettled"
+  },
+  {
+   "type": "cta",
+   "top": "SAVE THIS",
+   "at": "save",
+   "bottom": [
+    "1 DEV TIP",
+    "A DAY"
+   ],
+   "bottomAt": "one"
+  }
+ ],
+ "end": {
+  "chips": [
+   "Promise.all",
+   "Parallel",
+   "3x faster",
+   "allSettled"
+  ]
+ }
+}
