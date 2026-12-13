@@ -28,7 +28,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `volatile` + short ISRs: variables shared with `attachInterrupt()` (ESP32: `IRAM_ATTR`) · 2026-12-12 · reel-018-volatile-isr · 0FMeuaAaMho · TikTok ✓ · public
 - [x] Terminal: `Ctrl+R` reverse search through your command history · 2026-12-12 · reel-019-ctrl-r · ZkQlZsbG86k · TikTok ✓ · public
 - [x] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash · 2026-12-12 · reel-020-f-macro · MEPWZW4UJI8 · TikTok ✓ · public
-- [x] `Promise.all` vs a for-await loop — 3 requests, 3× faster · 2026-12-13 · reel-021-promise-all · XK_yZ1-sd08 · TikTok: pending · public
+- [x] `Promise.all` vs a for-await loop — 3 requests, 3× faster · 2026-12-13 · reel-021-promise-all · XK_yZ1-sd08 · TikTok ✓ · public
 
 ## Up next
 - [ ] Raspberry Pi Pico is not a Raspberry Pi — RP2040 microcontroller, 133 MHz dual-core, ~$4
