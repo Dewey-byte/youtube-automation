@@ -1,0 +1,36 @@
+{
+ "title": "f-string debug",
+ "youtube": {
+  "title": "Stop debugging with print(x) in Python #Shorts",
+  "description": "Python f-strings can print the name and the value of a variable in one go.\n\n1. Add an equals sign inside the braces: f\"{x=}\" prints x=42\n2. It works with expressions: f\"{a+b=}\" prints a+b=7\n3. Add a format after it: f\"{pi=:.2f}\" prints pi=3.14\nBonus: strings keep their quotes, like name='Ann'. Needs Python 3.8 or newer.\n\nSave this before you need it and follow for one dev tip a day.\n\n#python #coding #programming #devtips #learnpython #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop debugging with print(x) in Python. Use f\"{x=}\". #python #coding #programming #devtips #learnpython"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "C", "seed": 23 },
+ "phrases": [
+  { "say": "Stop debugging with print of x.", "caption": "Stop debugging with print(x)." },
+  { "say": "Add an equals sign inside the f string braces.", "caption": "Add an equals sign inside the f-string braces." },
+  { "say": "It prints the name and the value. Expressions work too.", "caption": "It prints the name and the value. Expressions work too." },
+  { "say": "Add a format after it. Colon dot two f rounds to two decimals.", "caption": "Add a format: :.2f rounds to 2 decimals." },
+  { "say": "Bonus: strings keep their quotes. It needs Python three point eight or newer.", "caption": "Bonus: strings keep quotes. Needs Python 3.8+." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "print(\"x:\", x)", "codeAt": "debugging", "strikeAt": "print" },
+  { "type": "code", "chip": "THE TRICK",
+    "lines": [ { "t": "x = 42", "at": "Add" }, { "t": "print(f\"{x[[=]]}\")", "at": "equals" } ],
+    "output": { "at": "braces", "lines": [ { "t": "[[x=42]]", "at": "braces" } ] } },
+  { "type": "code", "chip": "ANY EXPRESSION",
+    "lines": [ { "t": "a, b = 3, 4", "at": "name" }, { "t": "f\"{[[a+b=]]}\"", "at": "Expressions" } ],
+    "output": { "at": "too", "lines": [ { "t": "[[a+b=7]]", "at": "too" } ] } },
+  { "type": "code", "chip": "FORMAT IT",
+    "lines": [ { "t": "pi = 3.14159", "at": "Add" }, { "t": "f\"{pi=[[:.2f]]}\"", "at": "rounds" } ],
+    "output": { "at": "decimals", "lines": [ { "t": "[[pi=3.14]]", "at": "decimals" } ] } },
+  { "type": "big", "chip": "BONUS", "lines": [ { "t": "strings keep [[quotes]]", "at": "strings" } ],
+    "text": "3.8+", "at": "Needs", "tags": [ "name='Ann'", "repr style", "Python 3.8+" ], "tagsAt": "Needs" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": [ "1 DEV TIP", "A DAY" ], "bottomAt": "one" }
+ ],
+ "end": { "chips": [ "f\"{x=}\"", "Expressions", ":.2f", "Python 3.8+" ] }
+}
