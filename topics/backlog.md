@@ -29,8 +29,8 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Terminal: `Ctrl+R` reverse search through your command history · 2026-12-12 · reel-019-ctrl-r · ZkQlZsbG86k · TikTok ✓ · public
 - [x] Arduino Uno has 2 KB of RAM — `Serial.print(F("..."))` keeps strings in flash · 2026-12-12 · reel-020-f-macro · MEPWZW4UJI8 · TikTok ✓ · public
 - [x] `Promise.all` vs a for-await loop — 3 requests, 3× faster · 2026-12-13 · reel-021-promise-all · XK_yZ1-sd08 · TikTok ✓ · public
-- [x] Raspberry Pi Pico is not a Raspberry Pi — RP2040 microcontroller, 133 MHz dual-core, ~$4 · 2026-12-13 · reel-022-pico-rp2040 · tQK0d3ixhpI · TikTok: pending · public
-- [x] Python f-string debugging: `f"{x=}"` · 2026-12-13 · reel-023-fstring-debug · 97dIWskssXI · TikTok: pending · public
+- [x] Raspberry Pi Pico is not a Raspberry Pi — RP2040 microcontroller, 133 MHz dual-core, ~$4 · 2026-12-13 · reel-022-pico-rp2040 · tQK0d3ixhpI · TikTok ✓ · public
+- [x] Python f-string debugging: `f"{x=}"` · 2026-12-13 · reel-023-fstring-debug · 97dIWskssXI · TikTok ✓ · public
 
 ## Up next
 - [ ] MicroPython on ESP32/Pico — type code into a live REPL, no compile step
