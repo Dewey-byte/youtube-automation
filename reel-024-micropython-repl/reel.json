@@ -1,0 +1,29 @@
+{
+ "title": "MicroPython REPL",
+ "youtube": {
+  "title": "Stop compiling to blink an LED #Shorts",
+  "description": "MicroPython on ESP32 and Pico: type code into a live REPL, no compile step.\n\n1. MicroPython runs on ESP32 and Raspberry Pi Pico\n2. Open the REPL over USB and type a line, it runs instantly\n3. led.value(1) turns the LED on, no compile and no upload\nBonus: save a file named main.py and it runs on every boot.\n\nSave this before you need it and follow for one dev tip a day.\n\n#micropython #esp32 #raspberrypipico #microcontroller #python #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop compiling to blink an LED. MicroPython gives you a live REPL on ESP32 and Pico. #micropython #esp32 #raspberrypipico #microcontroller #python"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 24 },
+ "phrases": [
+  { "say": "Stop compiling just to blink an L E D.", "caption": "Stop compiling just to blink an LED." },
+  { "say": "Micro Python runs on the ESP32 and the Pico.", "caption": "MicroPython runs on ESP32 and Pico." },
+  { "say": "Open the REPL over USB. Type a line. It runs instantly.", "caption": "Open the REPL over USB. Type a line. It runs instantly." },
+  { "say": "led dot value one. The LED turns on. No compile, no upload.", "caption": "led.value(1) and the LED is on. No compile, no upload." },
+  { "say": "Bonus: save a file named main dot py, and it runs on every boot.", "caption": "Bonus: save main.py and it runs on every boot." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "compile, upload, wait", "codeAt": "compiling", "strikeAt": "blink" },
+  { "type": "big", "chip": "MICROPYTHON", "lines": [ { "t": "Python on a [[chip]]", "at": "MicroPython" } ], "text": "PYTHON", "at": "ESP32", "tags": ["ESP32", "Pico"], "tagsAt": "ESP32" },
+  { "type": "code", "chip": "THE REPL", "lines": [ { "t": ">>> [[print]](\"hi\")", "at": "Open" }, { "t": ">>> 2 + 2", "at": "Type" } ], "output": { "at": "instantly", "label": "OUTPUT", "lines": [ { "t": "hi", "at": "instantly" }, { "t": "4", "at": "instantly" } ] } },
+  { "type": "code", "chip": "LIVE", "lines": [ { "t": "led = [[Pin]](2, Pin.OUT)", "at": "led.value(1)" }, { "t": "led.[[value]](1)", "at": "led.value(1)" } ], "output": { "at": "No", "label": "RESULT", "lines": [ { "t": "LED on [[now]]", "at": "No" } ] } },
+  { "type": "big", "chip": "BONUS", "lines": [ { "t": "runs on [[boot]]", "at": "runs" } ], "text": "main.py", "at": "main.py", "tags": ["save the file", "reboot", "it runs"], "tagsAt": "main.py" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["MicroPython", "Live REPL", "No compile", "main.py"] }
+}
