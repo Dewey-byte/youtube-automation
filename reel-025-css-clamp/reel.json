@@ -1,0 +1,37 @@
+{
+ "title": "CSS clamp",
+ "youtube": {
+  "title": "Fluid font sizes in ONE line of CSS 📏 #Shorts",
+  "description": "CSS clamp() gives you fluid font sizes without media queries.\n\n1. font-size: clamp(1rem, 4vw, 2rem)\n2. The three values are minimum, preferred and maximum\n3. The text grows with the screen, then stops at your limits\nBonus: it works for width, padding and margin too\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #coding #programming #Shorts"
+ },
+ "tiktok": {
+  "caption": "Fluid font sizes in ONE line of CSS 📏 clamp(min, preferred, max). No media queries. #css #webdev #frontend #coding #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 25 },
+ "phrases": [
+  { "say": "Stop writing media queries for font sizes.", "caption": "Stop writing media queries for font sizes." },
+  { "say": "Use clamp with three values: minimum, preferred, maximum.", "caption": "clamp() takes three values: min, preferred, max." },
+  { "say": "Set font size to clamp one rem, four v w, two rem.", "caption": "font-size: clamp(1rem, 4vw, 2rem)" },
+  { "say": "The text grows with the screen, then stops at your limits.", "caption": "The text grows with the screen, then stops at your limits." },
+  { "say": "Bonus: it works for width, padding and margin too.", "caption": "Bonus: it works for width, padding and margin too." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "@media { font-size }", "codeAt": "writing", "strikeAt": "font" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[clamp]](min, pref, max)", "at": "clamp" } ],
+    "output": { "at": "min", "lines": [ { "t": "[[3 values]]", "at": "three" }, { "t": "{{floor, fluid, ceiling}}", "at": "preferred" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "font-size:", "at": "font" }, { "t": "[[clamp(1rem, 4vw, 2rem)]]", "at": "font" } ],
+    "output": { "at": "font", "lines": [ { "t": "[[16px to 32px]]", "at": "font" }, { "t": "{{one line}}", "at": "font" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "{{small screen}} 16px", "at": "grows" }, { "t": "{{big screen}} 32px", "at": "stops" } ],
+    "output": { "at": "limits", "lines": [ { "t": "[[no media queries]]", "at": "limits" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[clamp()]] anywhere", "at": "bonus" } ],
+    "text": "clamp", "at": "works", "tags": ["width", "padding", "margin"], "tagsAt": "padding" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["clamp()", "min, pref, max", "No media queries", "Fluid type"] }
+}

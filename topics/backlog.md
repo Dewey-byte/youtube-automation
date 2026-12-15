@@ -32,9 +32,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Raspberry Pi Pico is not a Raspberry Pi — RP2040 microcontroller, 133 MHz dual-core, ~$4 · 2026-12-13 · reel-022-pico-rp2040 · tQK0d3ixhpI · TikTok ✓ · public
 - [x] Python f-string debugging: `f"{x=}"` · 2026-12-13 · reel-023-fstring-debug · 97dIWskssXI · TikTok ✓ · public
 - [x] MicroPython on ESP32/Pico — type code into a live REPL, no compile step · 2026-12-14 · reel-024-micropython-repl · 29Sr7KSBsXo · TikTok: pending · public
+- [x] CSS `clamp()` for fluid font sizes in one line · 2026-12-15 · reel-025-css-clamp · WeWPQIrkugQ · TikTok: pending · public
 
 ## Up next
-- [ ] CSS `clamp()` for fluid font sizes in one line
 - [ ] `analogWrite()` isn't analog — it's PWM (~490 Hz on most Uno pins)
 - [ ] `git bisect` — find the commit that broke it in minutes
 - [ ] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin
