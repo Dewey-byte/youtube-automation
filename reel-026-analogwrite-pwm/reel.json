@@ -1,0 +1,37 @@
+{
+ "title": "analogWrite PWM",
+ "youtube": {
+  "title": "analogWrite() is NOT analog on Arduino ⚡ #Shorts",
+  "description": "Arduino analogWrite() does not output a real analog voltage. It is PWM.\n\n1. The pin switches ON and OFF very fast\n2. Give it 0 to 255: 128 means ON half the time\n3. Most Uno PWM pins repeat about 490 times a second\nBonus: pins 5 and 6 run at about 980 Hz\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #pwm #electronics #microcontroller #maker #diy #Shorts"
+ },
+ "tiktok": {
+  "caption": "analogWrite() is NOT analog on Arduino ⚡ It is PWM: 0 to 255, about 490 Hz on most Uno pins. #arduino #pwm #electronics #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 26 },
+ "phrases": [
+  { "say": "Arduino analog write isn't really analog.", "caption": "analogWrite() isn't really analog." },
+  { "say": "It switches the pin on and off very fast. That's called P W M.", "caption": "It flips the pin ON and OFF very fast. That's PWM." },
+  { "say": "Give it zero to two fifty five. One twenty eight means on half the time.", "caption": "Give it 0 to 255. 128 means ON half the time." },
+  { "say": "Most Uno P W M pins repeat that about four hundred ninety times a second.", "caption": "Most Uno PWM pins repeat that about 490 times a second." },
+  { "say": "Bonus: pins five and six run at about nine hundred eighty hertz.", "caption": "Bonus: pins 5 and 6 run at about 980 Hz." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "analogWrite(9, 128)", "codeAt": "analogWrite", "strikeAt": "really" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "pin [[ON]]  {{...}}", "at": "ON" }, { "t": "pin [[OFF]] {{...}}", "at": "OFF" } ],
+    "output": { "at": "That's", "lines": [ { "t": "[[PWM]]", "at": "PWM" }, { "t": "{{pulse width modulation}}", "at": "PWM" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "analogWrite(9,", "at": "Give" }, { "t": "  [[128]]);", "at": "128" } ],
+    "output": { "at": "half", "lines": [ { "t": "[[0 to 255]]", "at": "0" }, { "t": "{{ON half the time}}", "at": "half" } ] } },
+  { "type": "counter", "chip": "STEP 3",
+    "lines": [ { "t": "{{Uno PWM pins 3 9 10 11}}", "at": "Most" } ],
+    "value": 490, "decimals": 0, "unit": "Hz", "from": "Most", "to": "490", "result": "times a second" },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "pins [[5]] and [[6]]", "at": "pins" } ],
+    "text": "980Hz", "at": "980", "tags": ["pin 5", "pin 6", "~980 Hz"], "tagsAt": "980" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["analogWrite = PWM", "0 to 255", "~490 Hz", "pins 5, 6: ~980 Hz"] }
+}
