@@ -1,0 +1,37 @@
+{
+ "title": "destructuring defaults",
+ "youtube": {
+  "title": "Stop writing obj.a || 1 in JavaScript ⚡ destructuring defaults #Shorts",
+  "description": "Use destructuring defaults instead of the or trick.\n\n1. const { a = 1 } = obj sets the default right in the braces\n2. It only applies to undefined: null and 0 stay as they are\n3. Rename too: const { a: x = 1 } = obj\nBonus: add = {} to a destructured parameter so calling with nothing never crashes\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #js #coding #programming #webdev #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop writing obj.a || 1 in JavaScript ⚡ destructuring defaults only apply to undefined. #javascript #coding #programming #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 29 },
+ "phrases": [
+  { "say": "Stop writing obj dot a, or one.", "caption": "Stop writing obj.a || 1." },
+  { "say": "Set the default inside the braces: const, curly a equals one, equals obj.", "caption": "Set the default inside the braces: const { a = 1 } = obj." },
+  { "say": "It only kicks in for undefined. Null and zero stay as they are.", "caption": "It only kicks in for undefined. Null and zero stay as they are." },
+  { "say": "Rename too: a colon x equals one. Works on function parameters.", "caption": "Rename too: { a: x = 1 }. Works on function parameters." },
+  { "say": "Bonus: add equals empty braces to the parameter, so calling with nothing never crashes.", "caption": "Bonus: add = {} to the parameter, so calling with nothing never crashes." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[a]] = obj.a {{|| 1}}", "codeAt": "writing", "strikeAt": "1" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[const]] { a = 1 } = obj", "at": "const" } ],
+    "output": { "at": "obj#2", "lines": [ { "t": "{{obj = {}}}", "at": "obj#2" }, { "t": "a = 1", "at": "obj#2" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[const]] { a = 1 } = obj", "at": "It" } ],
+    "output": { "at": "undefined", "lines": [ { "t": "undefined  {{a = 1}}", "at": "undefined" }, { "t": "null  {{a = null}}", "at": "Null" }, { "t": "0  {{a = 0}}", "at": "zero" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "[[const]] { a: x = 1 } = obj", "at": "Rename" } ],
+    "output": { "at": "Works", "lines": [ { "t": "[[function]] f({ a = 1 })", "at": "function" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[function]] f({ a } = {})", "at": "add" } ],
+    "text": "SAFE", "at": "never", "tags": ["f() works", "default {}", "no TypeError"], "tagsAt": "calling" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["{ a = 1 }", "undefined only", "{ a: x = 1 }", "= {} param"] }
+}
