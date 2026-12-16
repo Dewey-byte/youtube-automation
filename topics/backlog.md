@@ -34,9 +34,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] MicroPython on ESP32/Pico — type code into a live REPL, no compile step · 2026-12-14 · reel-024-micropython-repl · 29Sr7KSBsXo · TikTok ✓ · public
 - [x] CSS `clamp()` for fluid font sizes in one line · 2026-12-15 · reel-025-css-clamp · WeWPQIrkugQ · TikTok ✓ · public
 - [x] `analogWrite()` isn't analog — it's PWM (~490 Hz on most Uno pins, 980 Hz on 5/6) · 2026-12-15 · reel-026-analogwrite-pwm · RFqQAIUEXyw · TikTok ✓ · public
+- [x] `git bisect` — find the commit that broke it in minutes · 2026-12-16 · reel-027-git-bisect · KY5bU1bzYm8 · TikTok: pending · public
 
 ## Up next
-- [ ] `git bisect` — find the commit that broke it in minutes
 - [ ] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin
 - [ ] Destructuring with defaults: `const { a = 1 } = obj`
 - [ ] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27)

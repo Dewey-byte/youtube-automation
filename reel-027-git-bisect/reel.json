@@ -1,0 +1,37 @@
+{
+ "title": "git bisect",
+ "youtube": {
+  "title": "Find the commit that broke it in minutes 🔍 git bisect #Shorts",
+  "description": "Bug appeared and you don't know which commit caused it? Let git find it.\n\n1. git bisect start, then git bisect bad for the current broken commit\n2. git bisect good plus an old commit that worked\n3. Git jumps to the middle: test it, say good or bad, repeat\nBonus: git bisect run with a test script does it all for you\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #coding #programming #webdev #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Find the commit that broke it in minutes 🔍 git bisect does a binary search through your history. #git #coding #programming #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 27 },
+ "phrases": [
+  { "say": "Stop checking old commits one by one.", "caption": "Stop checking old commits one by one." },
+  { "say": "Run git bisect start, then git bisect bad. That marks today's broken commit.", "caption": "Run git bisect start, then git bisect bad. That marks today's broken commit." },
+  { "say": "Now git bisect good, with an old commit that worked. Git jumps to the middle.", "caption": "Now git bisect good, with an old commit that worked. Git jumps to the middle." },
+  { "say": "Test it, say good or bad, repeat. A thousand commits take about ten steps.", "caption": "Test it, say good or bad, repeat. 1000 commits take about 10 steps." },
+  { "say": "Bonus: git bisect run with a test script does all of it for you.", "caption": "Bonus: git bisect run with a test script does all of it for you." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[git]] checkout {{HEAD~1}}", "codeAt": "checking", "strikeAt": "one#2" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[git]] bisect start", "at": "start" }, { "t": "[[git]] bisect bad", "at": "bad" } ],
+    "output": { "at": "marks", "lines": [ { "t": "{{HEAD = broken}}", "at": "marks" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[git]] bisect good {{a1b2c3d}}", "at": "good" } ],
+    "output": { "at": "jumps", "lines": [ { "t": "Bisecting: ~500 left", "at": "jumps" }, { "t": "{{checked out the middle}}", "at": "middle" } ] } },
+  { "type": "counter", "chip": "STEP 3",
+    "lines": [ { "t": "{{good or bad, repeat}}", "at": "Test" } ],
+    "value": 10, "decimals": 0, "unit": "steps", "from": "1000", "to": "steps", "result": "{{1000 commits}}  [[found it]]" },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[git]] bisect run {{./test.sh}}", "at": "run" } ],
+    "text": "AUTO", "at": "all", "tags": ["test script", "exit 0 = good", "no clicking"], "tagsAt": "all" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["bisect start", "bisect good/bad", "~10 steps", "bisect run"] }
+}
