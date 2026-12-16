@@ -1,0 +1,37 @@
+{
+ "title": "Motor power",
+ "youtube": {
+  "title": "Never power motors from the Arduino pin ⚡ #Shorts",
+  "description": "Do not power motors or servos from an Arduino pin.\n\n1. An I/O pin gives only about 20 mA, a motor wants far more: use a driver or transistor\n2. Give the motor its own power supply\n3. Connect the grounds together: a common ground\nBonus: servos on the 5V pin can jitter or reset the board\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #motors #servo #electronics #microcontroller #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "Never power motors from the Arduino pin ⚡ Use a driver, its own supply and a common ground. #arduino #motors #servo #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 28 },
+ "phrases": [
+  { "say": "Never power motors from the Arduino.", "caption": "Never power motors from the Arduino." },
+  { "say": "A pin gives about twenty milliamps. A motor wants far more, so use a driver or transistor.", "caption": "A pin gives about 20 mA. A motor wants far more, so use a driver or transistor." },
+  { "say": "Give the motor its own power supply.", "caption": "Give the motor its own power supply." },
+  { "say": "Then connect the grounds together. That's called a common ground.", "caption": "Then connect the grounds together. That's called a common ground." },
+  { "say": "Bonus: servos on the five volt pin can jitter or reset the board.", "caption": "Bonus: servos on the 5V pin can jitter or reset the board." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "NEVER", "code": "motor on the 5V pin", "codeAt": "power", "strikeAt": "Arduino" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "{{I/O pin}} [[20 mA]]", "at": "20" }, { "t": "{{motor}} [[far more]]", "at": "far" } ],
+    "output": { "at": "driver", "lines": [ { "t": "[[DRIVER]]", "at": "driver" }, { "t": "{{or transistor}}", "at": "transistor" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "{{motor}} + [[OWN]]", "at": "own" }, { "t": "[[power supply]]", "at": "power" } ],
+    "output": { "at": "supply", "lines": [ { "t": "[[EXTERNAL]]", "at": "supply" }, { "t": "{{not the 5V pin}}", "at": "supply" } ] } },
+  { "type": "big", "chip": "STEP 3",
+    "lines": [ { "t": "connect the [[grounds]]", "at": "connect" } ],
+    "text": "GND", "at": "grounds", "tags": ["supply GND", "Arduino GND", "common"], "tagsAt": "common" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "servo + [[5V pin]]", "at": "servos" } ],
+    "output": { "at": "jitter", "lines": [ { "t": "[[JITTER]]", "at": "jitter" }, { "t": "{{or board reset}}", "at": "reset" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["use a driver", "own power supply", "common ground", "no 5V pin"] }
+}
