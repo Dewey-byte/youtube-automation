@@ -38,9 +38,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin · 2026-12-16 · reel-028-motor-power · uNhQtjasxsk · TikTok: pending · public
 - [x] Destructuring with defaults: `const { a = 1 } = obj` · 2026-12-16 · reel-029-destructuring-defaults · PaBQ-wQUPxU · TikTok: pending · public
 - [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok: pending · public
+- [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok: pending · public
 
 ## Up next
-- [ ] `npx kill-port 3000` — "port already in use" fixed
 - [ ] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200
 - [ ] `Object.groupBy()` — group arrays without reduce
 - [ ] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable

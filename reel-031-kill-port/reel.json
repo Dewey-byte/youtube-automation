@@ -1,0 +1,37 @@
+{
+ "title": "kill port",
+ "youtube": {
+  "title": "Port 3000 already in use? One command fixes it ⚡ npx kill-port #Shorts",
+  "description": "Fix the port already in use error in one command.\n\n1. npx kill-port 3000 frees the port, no install needed\n2. Pass several ports at once: npx kill-port 3000 8080\n3. It works on Windows, Mac and Linux\nBonus: on Mac or Linux, lsof -ti:3000 finds the process id that holds the port\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #nodejs #coding #programming #webdev #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Port 3000 already in use? One command fixes it: npx kill-port 3000. #nodejs #coding #programming #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 31 },
+ "phrases": [
+  { "say": "Port already in use?", "caption": "Port already in use?" },
+  { "say": "Run npx kill dash port, three thousand. No install needed.", "caption": "Run npx kill-port 3000. No install needed." },
+  { "say": "It frees the port, on Windows, Mac and Linux.", "caption": "It frees the port, on Windows, Mac and Linux." },
+  { "say": "Need more? Pass several ports at once.", "caption": "Need more? Pass several ports at once." },
+  { "say": "Bonus: on Mac or Linux, l s o f dash t i colon three thousand shows the process id.", "caption": "Bonus: on Mac or Linux, lsof -ti:3000 shows the process id." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "{{EADDRINUSE :3000}}", "codeAt": "Port", "strikeAt": "use" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[npx]] kill-port 3000", "at": "npx" } ],
+    "output": { "at": "No", "lines": [ { "t": "Process on port 3000", "at": "No" }, { "t": "killed", "at": "No" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[npx]] kill-port 3000", "at": "frees" } ],
+    "output": { "at": "Windows", "lines": [ { "t": "Windows  {{ok}}", "at": "Windows" }, { "t": "Mac  {{ok}}", "at": "Mac" }, { "t": "Linux  {{ok}}", "at": "Linux" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "[[npx]] kill-port 3000 8080", "at": "Need" } ],
+    "output": { "at": "several", "lines": [ { "t": "3000  {{freed}}", "at": "several" }, { "t": "8080  {{freed}}", "at": "several" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[lsof]] -ti:3000", "at": "Mac" } ],
+    "text": "PID", "at": "process", "tags": ["Mac", "Linux", "kill the PID"], "tagsAt": "Mac" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["npx kill-port", "3000 8080", "all platforms", "lsof -ti:3000"] }
+}
