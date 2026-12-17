@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 baud rate",
+ "youtube": {
+  "title": "ESP32 Serial Monitor showing garbage? ⚡ Fix the baud rate #Shorts",
+  "description": "Garbled text on the ESP32 Serial Monitor is almost always a baud rate mismatch.\n\n1. Put Serial.begin(115200) in setup()\n2. Set the Serial Monitor to the same number: 115200\n3. Matching numbers means clean text\nBonus: the ESP32 boot messages use 115200 by default, so start there\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #serialmonitor #microcontroller #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 Serial Monitor showing garbage? ⚡ It's a baud rate mismatch. Use Serial.begin(115200) and set the monitor to 115200. #esp32 #arduino #electronics #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 32 },
+ "phrases": [
+  { "say": "Garbage on your E S P thirty two Serial Monitor?", "caption": "Garbage on your ESP32 Serial Monitor?" },
+  { "say": "That's a baud rate mismatch.", "caption": "That's a baud rate mismatch." },
+  { "say": "Put Serial dot begin, one hundred fifteen thousand two hundred, in setup.", "caption": "Put Serial.begin(115200) in setup()." },
+  { "say": "Then set the Serial Monitor to one hundred fifteen thousand two hundred too.", "caption": "Then set the Serial Monitor to 115200 too." },
+  { "say": "Bonus: E S P thirty two boot messages use one hundred fifteen thousand two hundred by default.", "caption": "Bonus: ESP32 boot messages use 115200 by default." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[@#$% ^&*! ~?%]]", "codeAt": "Garbage", "strikeAt": "Monitor" },
+  { "type": "code", "chip": "CAUSE",
+    "lines": [ { "t": "Code:    [[9600]] baud", "at": "baud" }, { "t": "Monitor: [[115200]] baud", "at": "rate" } ],
+    "output": { "at": "mismatch", "lines": [ { "t": "{{@#$% ^&*! ~?%}}", "at": "mismatch" } ] } },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "void [[setup]]() {", "at": "Put" }, { "t": "  Serial.begin([[115200]]);", "at": "Serial.begin(115200)" } ],
+    "output": { "at": "setup()", "lines": [ { "t": "{{baud = 115200}}", "at": "setup()" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "Monitor: [[115200]] baud", "at": "Monitor" } ],
+    "output": { "at": "too", "lines": [ { "t": "[[Hello, ESP32!]]", "at": "too" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "ESP32 [[boot]] log", "at": "boot" } ],
+    "text": "115200", "at": "115200", "tags": ["BOOT LOG", "ESP32", "DEFAULT"], "tagsAt": "default" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Same baud", "115200", "Garbage = mismatch", "Boot log 115200"] }
+}

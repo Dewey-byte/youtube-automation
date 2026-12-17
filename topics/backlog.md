@@ -39,9 +39,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Destructuring with defaults: `const { a = 1 } = obj` · 2026-12-16 · reel-029-destructuring-defaults · PaBQ-wQUPxU · TikTok: pending · public
 - [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok: pending · public
 - [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok: pending · public
+- [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok: pending · public
 
 ## Up next
-- [ ] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200
 - [ ] `Object.groupBy()` — group arrays without reduce
 - [ ] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable
 - [ ] Chrome DevTools: `$0`, `copy()`, and `$_` in the console
