@@ -37,9 +37,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git bisect` — find the commit that broke it in minutes · 2026-12-16 · reel-027-git-bisect · KY5bU1bzYm8 · TikTok: pending · public
 - [x] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin · 2026-12-16 · reel-028-motor-power · uNhQtjasxsk · TikTok: pending · public
 - [x] Destructuring with defaults: `const { a = 1 } = obj` · 2026-12-16 · reel-029-destructuring-defaults · PaBQ-wQUPxU · TikTok: pending · public
+- [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok: pending · public
 
 ## Up next
-- [ ] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27)
 - [ ] `npx kill-port 3000` — "port already in use" fixed
 - [ ] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200
 - [ ] `Object.groupBy()` — group arrays without reduce
@@ -50,3 +50,18 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [ ] CSS `aspect-ratio` — no more padding-top hacks
 - [ ] Python `enumerate()` and `zip()` instead of index loops
 - [ ] `fetch` with `AbortController` — cancel slow requests
+- [ ] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()`
+- [ ] `Array.prototype.toSorted()` — sort without mutating the original array
+- [ ] ESP32 `touchRead()` — touch sensing with no extra parts
+- [ ] CSS `gap` — spacing for flexbox and grid without margin hacks
+- [ ] Pico MicroPython `machine.Pin.irq()` — react to a button without polling
+- [ ] `git switch -` — jump back to the previous branch
+- [ ] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary
+- [ ] `Array.prototype.flatMap()` — map and flatten in one step
+- [ ] ESP32 `ledcWrite` — hardware PWM on any GPIO
+- [ ] CSS `object-fit: cover` — images that fill a box without stretching
+- [ ] Arduino `PROGMEM` — keep big constant tables in flash, not RAM
+- [ ] `git restore --staged` — unstage a file without losing changes
+- [ ] ESP32 `WiFi.setSleep(false)` is not the default fix — use the `esp_sleep` deep sleep timer wakeup (`esp_sleep_enable_timer_wakeup`, microseconds)
+- [ ] `Intl.NumberFormat` — format currency and big numbers with no library
+- [ ] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython

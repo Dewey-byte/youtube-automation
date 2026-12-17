@@ -1,0 +1,37 @@
+{
+ "title": "I2C scanner",
+ "youtube": {
+  "title": "Stop guessing your I2C address ⚡ Arduino scanner #Shorts",
+  "description": "Find your I2C device address with a scanner sketch.\n\n1. Run an I2C scanner: it tries every address from 1 to 126\n2. If endTransmission returns 0, a device answered at that address\n3. Common ones: OLED is usually 0x3C, an LCD backpack is usually 0x27\nBonus: on an Uno, SDA is pin A4 and SCL is A5\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #i2c #esp32 #electronics #microcontroller #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop guessing your I2C address ⚡ run a scanner sketch. OLED is usually 0x3C, LCD backpack 0x27. #arduino #i2c #electronics #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 30 },
+ "phrases": [
+  { "say": "Stop guessing your I two C address.", "caption": "Stop guessing your I2C address." },
+  { "say": "Run an I two C scanner: it tries every address from one to one twenty six.", "caption": "Run an I2C scanner: it tries every address from 1 to 126." },
+  { "say": "If end transmission returns zero, a device answered.", "caption": "If endTransmission() returns 0, a device answered." },
+  { "say": "Common ones: O L E D is usually zero x three C. L C D backpack is usually zero x twenty seven.", "caption": "Common ones: OLED is usually 0x3C. LCD backpack is usually 0x27." },
+  { "say": "Bonus: on an Uno, S D A is pin A four and S C L is A five.", "caption": "Bonus: on an Uno, SDA is pin A4 and SCL is A5." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[addr]] = 0x3C ???", "codeAt": "guessing", "strikeAt": "address" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[Wire]].begin();", "at": "Run" }, { "t": "Wire.beginTransmission(a);", "at": "tries" } ],
+    "output": { "at": "address", "lines": [ { "t": "{{a = 1 to 126}}", "at": "from" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "endTransmission() == [[0]]", "at": "returns" } ],
+    "output": { "at": "answered", "lines": [ { "t": "[[Found device]] at 0x3C", "at": "answered" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "OLED  [[0x3C]]", "at": "OLED" }, { "t": "LCD backpack  [[0x27]]", "at": "LCD" } ],
+    "output": { "at": "usually#2", "lines": [ { "t": "{{usually, not always}}", "at": "usually#2" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "Arduino [[Uno]]", "at": "Uno" } ],
+    "text": "A4 A5", "at": "SDA", "tags": ["SDA = A4", "SCL = A5", "Uno"], "tagsAt": "SCL" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["I2C scanner", "0 = found", "OLED 0x3C", "LCD 0x27"] }
+}
