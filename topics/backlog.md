@@ -34,12 +34,12 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] MicroPython on ESP32/Pico — type code into a live REPL, no compile step · 2026-12-14 · reel-024-micropython-repl · 29Sr7KSBsXo · TikTok ✓ · public
 - [x] CSS `clamp()` for fluid font sizes in one line · 2026-12-15 · reel-025-css-clamp · WeWPQIrkugQ · TikTok ✓ · public
 - [x] `analogWrite()` isn't analog — it's PWM (~490 Hz on most Uno pins, 980 Hz on 5/6) · 2026-12-15 · reel-026-analogwrite-pwm · RFqQAIUEXyw · TikTok ✓ · public
-- [x] `git bisect` — find the commit that broke it in minutes · 2026-12-16 · reel-027-git-bisect · KY5bU1bzYm8 · TikTok: pending · public
-- [x] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin · 2026-12-16 · reel-028-motor-power · uNhQtjasxsk · TikTok: pending · public
-- [x] Destructuring with defaults: `const { a = 1 } = obj` · 2026-12-16 · reel-029-destructuring-defaults · PaBQ-wQUPxU · TikTok: pending · public
-- [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok: pending · public
-- [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok: pending · public
-- [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok: pending · public
+- [x] `git bisect` — find the commit that broke it in minutes · 2026-12-16 · reel-027-git-bisect · KY5bU1bzYm8 · TikTok ✓ · public
+- [x] Motors and servos: external power + COMMON GROUND, never the Arduino 5 V pin · 2026-12-16 · reel-028-motor-power · uNhQtjasxsk · TikTok ✓ · public
+- [x] Destructuring with defaults: `const { a = 1 } = obj` · 2026-12-16 · reel-029-destructuring-defaults · PaBQ-wQUPxU · TikTok ✓ · public
+- [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok ✓ · public
+- [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok ✓ · public
+- [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok ✓ · public
 
 ## Up next
 - [ ] `Object.groupBy()` — group arrays without reduce
