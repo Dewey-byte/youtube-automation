@@ -40,7 +40,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] I2C scanner sketch — find your device's address (OLED 0x3C, LCD backpack 0x27) · 2026-12-17 · reel-030-i2c-scanner · oGJXWJcnpQ4 · TikTok ✓ · public
 - [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok ✓ · public
 - [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok ✓ · public
-- [x] `Object.groupBy()` — group arrays without reduce · 2026-12-18 · reel-033-object-groupby · jZBv5_RTvMk · TikTok: pending · public
+- [x] `Object.groupBy()` — group arrays without reduce · 2026-12-18 · reel-033-object-groupby · jZBv5_RTvMk · TikTok ✓ · public
 
 ## Up next
 - [ ] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable
