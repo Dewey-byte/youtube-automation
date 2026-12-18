@@ -1,0 +1,37 @@
+{
+ "title": "devtools dollar zero",
+ "youtube": {
+  "title": "3 Chrome DevTools console tricks you didn't know ⚡ $0 copy() $_ #Shorts",
+  "description": "Three console shortcuts in Chrome DevTools.\n\n1. $0 is the element you have selected in the Elements panel\n2. copy(anything) puts it on your clipboard\n3. $_ is the result of the last expression you ran\nBonus: they only work in the DevTools console, not in your code\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #chrome #devtools #webdev #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "3 Chrome DevTools console tricks you didn't know ⚡ $0, copy() and $_ . #javascript #chrome #devtools #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 35 },
+ "phrases": [
+  { "say": "Stop copy pasting selectors into the console.", "caption": "Stop copy pasting selectors into the console." },
+  { "say": "Dollar zero is the element you selected in the Elements panel.", "caption": "$0 is the element you selected in the Elements panel." },
+  { "say": "Wrap anything in copy, and it lands on your clipboard.", "caption": "Wrap anything in copy(), and it lands on your clipboard." },
+  { "say": "Dollar underscore is the result of your last expression.", "caption": "$_ is the result of your last expression." },
+  { "say": "Bonus: these only work in the DevTools console, not in your code.", "caption": "Bonus: these only work in the DevTools console, not in your code." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "document.[[querySelector]]('...')", "codeAt": "selectors", "strikeAt": "copy" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "[[$0]].style.color = 'red'", "at": "is" } ],
+    "output": { "at": "element", "label": "$0 =", "lines": [ { "t": "the selected element", "at": "element" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[copy]]($0.outerHTML)", "at": "Wrap" } ],
+    "output": { "at": "clipboard", "lines": [ { "t": "HTML is on your clipboard", "at": "clipboard" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "2 + 3", "at": "result" }, { "t": "[[$_]] * 10", "at": "last" } ],
+    "output": { "at": "expression", "lines": [ { "t": "50", "at": "expression" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[console]] only", "at": "only" } ],
+    "text": "DEVTOOLS", "at": "DevTools", "tags": ["console only", "not in your code", "Chrome DevTools"], "tagsAt": "not" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["$0 selected el", "copy(x)", "$_ last result", "console only"] }
+}
