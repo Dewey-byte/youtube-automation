@@ -1,0 +1,37 @@
+{
+ "title": "object groupby",
+ "youtube": {
+  "title": "Stop using reduce to group arrays in JavaScript ⚡ Object.groupBy #Shorts",
+  "description": "Group an array in one line with Object.groupBy.\n\n1. Object.groupBy(arr, fn) calls fn on each item, and its return value is the key\n2. You get a plain object of arrays, one per key\n3. Need keys that are not strings? Map.groupBy returns a Map\nBonus: it needs Node 21 or newer and modern browsers\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #js #coding #programming #webdev #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using reduce to group arrays in JavaScript ⚡ Object.groupBy does it in one line. #javascript #coding #programming #webdev #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 33 },
+ "phrases": [
+  { "say": "Stop grouping arrays with reduce.", "caption": "Stop grouping arrays with reduce." },
+  { "say": "Use Object dot group by: pass the array, then a function that returns the key.", "caption": "Use Object.groupBy: pass the array, then a function that returns the key." },
+  { "say": "You get an object of arrays, one per key.", "caption": "You get an object of arrays, one per key." },
+  { "say": "Need keys that aren't strings? Map dot group by returns a Map.", "caption": "Need keys that aren't strings? Map.groupBy returns a Map." },
+  { "say": "Bonus: it needs Node twenty one or newer, and modern browsers.", "caption": "Bonus: it needs Node 21+ and modern browsers." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[items]].reduce((a, x) => ...)", "codeAt": "grouping", "strikeAt": "reduce" },
+  { "type": "code", "chip": "STEP 1",
+    "lines": [ { "t": "items = [1, 2, 3, 4]", "at": "Use" }, { "t": "[[Object]].groupBy(items, f)", "at": "array" } ],
+    "output": { "at": "returns", "label": "f", "lines": [ { "t": "n % 2 ? 'odd' : 'even'", "at": "returns" } ] } },
+  { "type": "code", "chip": "STEP 2",
+    "lines": [ { "t": "[[g]] = Object.groupBy(...)", "at": "object" } ],
+    "output": { "at": "arrays", "lines": [ { "t": "{ odd: [1, 3],", "at": "arrays" }, { "t": "  even: [2, 4] }", "at": "key" } ] } },
+  { "type": "code", "chip": "STEP 3",
+    "lines": [ { "t": "[[Map]].groupBy(items,", "at": "Need" }, { "t": "  n => n > 2)", "at": "Need" } ],
+    "output": { "at": "keys", "lines": [ { "t": "Map(2) {", "at": "keys" }, { "t": "  false => [1, 2],", "at": "strings" }, { "t": "  true => [3, 4] }", "at": "Map" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[Object]].groupBy()", "at": "needs" } ],
+    "text": "NODE 21+", "at": "Node", "tags": ["Node 21+", "modern browsers", "no lodash"], "tagsAt": "modern" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Object.groupBy", "fn returns key", "Map.groupBy", "Node 21+"] }
+}
