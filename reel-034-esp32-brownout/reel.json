@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 brownout",
+ "youtube": {
+  "title": "ESP32 'Brownout detector was triggered'? ⚡ Fix your power #Shorts",
+  "description": "The ESP32 brownout error means the supply voltage dipped too low, usually when the WiFi radio spikes the current.\n\n1. WiFi transmit bursts pull sudden current\n2. A weak cable or port makes the voltage sag, and the chip resets\n3. Use a short, good USB cable and a solid 5 V supply\nBonus: add a capacitor across 3V3 and GND\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #wifi #microcontroller #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 'Brownout detector was triggered'? ⚡ Your power dips when WiFi spikes the current. Use a short, good USB cable and a solid supply. #esp32 #arduino #electronics #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 34 },
+ "phrases": [
+  { "say": "Brownout detector was triggered?", "caption": "Brownout detector was triggered?" },
+  { "say": "Your E S P thirty two's power dipped.", "caption": "Your ESP32's power dipped." },
+  { "say": "WiFi spikes pull sudden current.", "caption": "WiFi spikes pull sudden current." },
+  { "say": "Use a short, good USB cable and a solid power supply.", "caption": "Use a short, good USB cable and a solid power supply." },
+  { "say": "Bonus: add a capacitor across three volt three and ground.", "caption": "Bonus: add a capacitor across 3V3 and GND." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[Brownout detector]]", "codeAt": "Brownout", "strikeAt": "triggered" },
+  { "type": "code", "chip": "CAUSE",
+    "lines": [ { "t": "Supply: [[5 V]] ... {{sags}}", "at": "power" }, { "t": "3V3 rail dips low", "at": "dipped" } ],
+    "output": { "at": "dipped", "lines": [ { "t": "{{Brownout detector}}", "at": "dipped" }, { "t": "{{was triggered}}", "at": "dipped" } ] } },
+  { "type": "code", "chip": "WHY",
+    "lines": [ { "t": "WiFi.[[begin]]();", "at": "WiFi" }, { "t": "radio burst = [[big]] current", "at": "sudden" } ],
+    "output": { "at": "current", "lines": [ { "t": "[[voltage drops]]", "at": "current" } ] } },
+  { "type": "code", "chip": "FIX",
+    "lines": [ { "t": "[[Short]] USB cable", "at": "short" }, { "t": "[[Solid]] power supply", "at": "solid" } ],
+    "output": { "at": "supply", "lines": [ { "t": "[[Stable 3V3]]", "at": "supply" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[Capacitor]] on rail", "at": "capacitor" } ],
+    "text": "3V3", "at": "3V3", "tags": ["CAP", "3V3", "GND"], "tagsAt": "GND" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Brownout = power dip", "WiFi spikes", "Good cable", "Add a capacitor"] }
+}

@@ -41,9 +41,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok ✓ · public
 - [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok ✓ · public
 - [x] `Object.groupBy()` — group arrays without reduce · 2026-12-18 · reel-033-object-groupby · jZBv5_RTvMk · TikTok ✓ · public
+- [x] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable · 2026-12-18 · reel-034-esp32-brownout · TuXlQ0f8G_Q · TikTok: pending · public
 
 ## Up next
-- [ ] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable
 - [ ] Chrome DevTools: `$0`, `copy()`, and `$_` in the console
 - [ ] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep
 - [ ] `.gitignore` already-tracked files: `git rm --cached`
