@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 RTC_DATA_ATTR",
+ "youtube": {
+  "title": "ESP32 variable reset after deep sleep? 💤 RTC_DATA_ATTR #Shorts",
+  "description": "Normal variables are lost when the ESP32 goes into deep sleep. Mark one with RTC_DATA_ATTR and it survives.\n\n1. Normal variables reset on every wake up\n2. Declare it as RTC_DATA_ATTR int count = 0;\n3. It lives in RTC memory, which stays powered during deep sleep\nBonus: a power cycle or reset still wipes it\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #deepsleep #microcontroller #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 variable reset after deep sleep? 💤 Mark it RTC_DATA_ATTR and it survives every wake up. A power cycle still wipes it. #esp32 #arduino #deepsleep #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 36 },
+ "phrases": [
+  { "say": "Variable reset after deep sleep?", "caption": "Variable reset after deep sleep?" },
+  { "say": "Normal variables vanish when the E S P thirty two sleeps.", "caption": "Normal variables vanish when the ESP32 sleeps." },
+  { "say": "Mark it R T C data attribute.", "caption": "Mark it RTC_DATA_ATTR." },
+  { "say": "It lives in R T C memory, and survives every wake up.", "caption": "It lives in RTC memory, and survives every wake up." },
+  { "say": "Bonus: a power cycle still wipes it.", "caption": "Bonus: a power cycle still wipes it." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[int count]] = 0;", "codeAt": "Variable", "strikeAt": "reset" },
+  { "type": "code", "chip": "PROBLEM",
+    "lines": [ { "t": "int [[count]] = 0;", "at": "Normal" }, { "t": "esp_deep_sleep_start();", "at": "sleeps" } ],
+    "output": { "at": "vanish", "lines": [ { "t": "{{count = 0 again}}", "at": "vanish" } ] } },
+  { "type": "code", "chip": "FIX",
+    "lines": [ { "t": "[[RTC_DATA_ATTR]]", "at": "RTC_DATA_ATTR" }, { "t": "int count = 0;", "at": "RTC_DATA_ATTR" } ],
+    "output": { "at": "RTC_DATA_ATTR", "lines": [ { "t": "[[kept in RTC memory]]", "at": "RTC_DATA_ATTR" } ] } },
+  { "type": "code", "chip": "WHY",
+    "lines": [ { "t": "[[RTC]] memory stays on", "at": "RTC" }, { "t": "count++;", "at": "survives" } ],
+    "output": { "at": "survives", "lines": [ { "t": "[[count = 1, 2, 3 ...]]", "at": "survives" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[Power cycle]] resets it", "at": "power" } ],
+    "text": "WIPED", "at": "wipes", "tags": ["POWER", "CYCLE", "RESET"], "tagsAt": "wipes" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Vars reset on sleep", "RTC_DATA_ATTR", "RTC memory", "Power cycle wipes"] }
+}
