@@ -41,11 +41,11 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `npx kill-port 3000` — "port already in use" fixed · 2026-12-17 · reel-031-kill-port · kGQ5Qo20_Ew · TikTok ✓ · public
 - [x] ESP32 garbage on Serial Monitor? Match the baud rate — boot messages are 115200 · 2026-12-17 · reel-032-esp32-baud · DHrLfLs_0i4 · TikTok ✓ · public
 - [x] `Object.groupBy()` — group arrays without reduce · 2026-12-18 · reel-033-object-groupby · jZBv5_RTvMk · TikTok ✓ · public
-- [x] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable · 2026-12-18 · reel-034-esp32-brownout · TuXlQ0f8G_Q · TikTok: pending · public
-- [x] Chrome DevTools: `$0`, `copy()`, and `$_` in the console · 2026-12-18 · reel-035-devtools-dollar0 · B4HtV-B_Cuc · TikTok: pending · public
-- [x] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep · 2026-12-19 · reel-036-rtc-data-attr · Oh97j6q6dUw · TikTok: pending · public
-- [x] `.gitignore` already-tracked files: `git rm --cached` · 2026-12-19 · reel-037-git-rm-cached · B9ys0oYV-Ek · TikTok: pending · public
-- [x] CSS `aspect-ratio` — no more padding-top hacks · 2026-12-19 · reel-038-aspect-ratio · qdn-kEANM-A · TikTok: pending · public
+- [x] "Brownout detector was triggered" — ESP32 WiFi current spikes need a solid 5 V supply/cable · 2026-12-18 · reel-034-esp32-brownout · TuXlQ0f8G_Q · TikTok ✓ · public
+- [x] Chrome DevTools: `$0`, `copy()`, and `$_` in the console · 2026-12-18 · reel-035-devtools-dollar0 · B4HtV-B_Cuc · TikTok ✓ · public
+- [x] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep · 2026-12-19 · reel-036-rtc-data-attr · Oh97j6q6dUw · TikTok ✓ · public
+- [x] `.gitignore` already-tracked files: `git rm --cached` · 2026-12-19 · reel-037-git-rm-cached · B9ys0oYV-Ek · TikTok ✓ · public
+- [x] CSS `aspect-ratio` — no more padding-top hacks · 2026-12-19 · reel-038-aspect-ratio · qdn-kEANM-A · TikTok ✓ · public
 
 ## Up next
 - [ ] Python `enumerate()` and `zip()` instead of index loops
