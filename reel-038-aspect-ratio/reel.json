@@ -1,0 +1,37 @@
+{
+ "title": "CSS aspect-ratio",
+ "youtube": {
+  "title": "Stop using padding-top hacks in CSS 🙈 #Shorts",
+  "description": "You don't need the padding-top percent hack to keep a box in shape anymore. CSS has aspect-ratio.\n\n1. The old way: padding-top 56.25 percent plus an absolute child\n2. Now: aspect-ratio: 16 / 9\n3. The box keeps its shape at any width, on images and videos too\nBonus: aspect-ratio: 1 gives a perfect square\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using padding-top hacks in CSS 🙈 Write aspect-ratio: 16 / 9 and the box keeps its shape at any width, on images and videos too. aspect-ratio: 1 gives a square. #css #webdev #frontend #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 38 },
+ "phrases": [
+  { "say": "Still using padding top hacks?", "caption": "Still using padding-top hacks?" },
+  { "say": "The old way: padding top fifty six point two five percent, plus an absolute child.", "caption": "The old way: padding-top 56.25% plus an absolute child." },
+  { "say": "Now just write aspect dash ratio, sixteen slash nine.", "caption": "Now just write aspect-ratio: 16 / 9." },
+  { "say": "The box keeps its shape at any width. Works on images and videos too.", "caption": "The box keeps its shape at any width. Works on images and videos too." },
+  { "say": "Bonus: aspect dash ratio one gives a perfect square.", "caption": "Bonus: aspect-ratio: 1 gives a perfect square." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "padding-top: [[56.25%]]", "codeAt": "padding-top", "strikeAt": "hacks" },
+  { "type": "code", "chip": "OLD WAY",
+    "lines": [ { "t": "padding-top: [[56.25%]];", "at": "padding-top" }, { "t": "position: absolute;", "at": "absolute" } ],
+    "output": { "at": "child", "lines": [ { "t": "{{hacky and fragile}}", "at": "child" } ] } },
+  { "type": "code", "chip": "NOW",
+    "lines": [ { "t": "[[aspect-ratio]]: 16 / 9;", "at": "aspect-ratio" } ],
+    "output": { "at": "16", "lines": [ { "t": "[[done]]", "at": "16" } ] } },
+  { "type": "code", "chip": "RESULT",
+    "lines": [ { "t": "width: 100%;", "at": "box" }, { "t": "img, video { [[aspect-ratio]] }", "at": "images" } ],
+    "output": { "at": "width", "lines": [ { "t": "[[keeps its shape]]", "at": "width" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "aspect-ratio: [[1]];", "at": "1" } ],
+    "text": "1", "at": "1", "tags": ["PERFECT", "SQUARE"], "tagsAt": "perfect" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["No padding hack", "aspect-ratio: 16 / 9", "Any width", "1 = square"] }
+}
