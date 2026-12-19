@@ -1,0 +1,37 @@
+{
+ "title": "git rm --cached",
+ "youtube": {
+  "title": ".gitignore not working? Use git rm --cached 🙈 #Shorts",
+  "description": "You added a file to .gitignore but Git still tracks it. That's because .gitignore only affects files Git doesn't track yet.\n\n1. Git keeps tracking files it already knew about\n2. Run git rm --cached .env to untrack it\n3. Commit it: the file stays on your disk but leaves the repo\nBonus: add -r to untrack a whole folder\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #programming #webdev #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": ".gitignore not working? 🙈 Git still tracks files it already knew about. Run git rm --cached on the file, commit, and it leaves the repo but stays on your disk. Add -r for folders. #git #github #webdev #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 37 },
+ "phrases": [
+  { "say": "Gitignore not working?", "caption": ".gitignore not working?" },
+  { "say": "Git keeps tracking files it already knew about.", "caption": "Git keeps tracking files it already knew about." },
+  { "say": "Run git r m dash dash cached, then the file name.", "caption": "Run git rm --cached, then the file name." },
+  { "say": "Commit it. The file stays on your disk, but leaves the repo.", "caption": "Commit it. The file stays on your disk, but leaves the repo." },
+  { "say": "Bonus: add dash r for a whole folder.", "caption": "Bonus: add -r for a whole folder." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[.env]] in .gitignore", "codeAt": "not", "strikeAt": "working" },
+  { "type": "code", "chip": "PROBLEM",
+    "lines": [ { "t": "[[.env]] already tracked", "at": "Git" }, { "t": "git status", "at": "already" } ],
+    "output": { "at": "already", "lines": [ { "t": "{{modified: .env}}", "at": "already" } ] } },
+  { "type": "code", "chip": "FIX",
+    "lines": [ { "t": "git rm [[--cached]]", "at": "cached" }, { "t": ".env", "at": "file" } ],
+    "output": { "at": "file", "lines": [ { "t": "[[rm '.env']]", "at": "file" } ] } },
+  { "type": "code", "chip": "COMMIT",
+    "lines": [ { "t": "git commit -m \"untrack\"", "at": "Commit" } ],
+    "output": { "at": "stays", "lines": [ { "t": "[[kept on disk]]", "at": "stays" }, { "t": "{{gone from repo}}", "at": "leaves" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "git rm [[-r]] --cached", "at": "add" } ],
+    "text": "-r", "at": "add", "tags": ["WHOLE", "FOLDER"], "tagsAt": "whole" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": [".gitignore skips new files", "git rm --cached", "Stays on disk", "-r for folders"] }
+}
