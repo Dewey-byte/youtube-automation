@@ -46,7 +46,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep · 2026-12-19 · reel-036-rtc-data-attr · Oh97j6q6dUw · TikTok ✓ · public
 - [x] `.gitignore` already-tracked files: `git rm --cached` · 2026-12-19 · reel-037-git-rm-cached · B9ys0oYV-Ek · TikTok ✓ · public
 - [x] CSS `aspect-ratio` — no more padding-top hacks · 2026-12-19 · reel-038-aspect-ratio · qdn-kEANM-A · TikTok ✓ · public
-- [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · YouTube: queued · TikTok: pending · public
+- [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · -R_j8lmpnq4 · TikTok: pending · public
 
 ## Up next
 - [ ] Python `enumerate()` and `zip()` instead of index loops
