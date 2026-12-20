@@ -1,0 +1,37 @@
+{
+ "title": "Arduino map",
+ "youtube": {
+  "title": "Arduino map() doesn't clamp 😬 Use constrain() #Shorts",
+  "description": "Arduino map() rescales a number from one range to another, but it does not limit the result. Input outside the range gives output outside the range.\n\n1. map(val, 0, 1023, 0, 255) rescales an analog reading to a PWM value\n2. It does not clamp: an input of 1500 gives 373\n3. Wrap it in constrain(x, 0, 255) to stay in range\nBonus: map() uses integer math, so decimals are cut off\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #microcontroller #electronics #maker #coding #Shorts"
+ },
+ "tiktok": {
+  "caption": "Arduino map() doesn't clamp 😬 Input outside the range gives output outside the range. Wrap it in constrain(x, 0, 255). map() also uses integer math. #arduino #esp32 #electronics #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 39 },
+ "phrases": [
+  { "say": "Arduino map does not clamp.", "caption": "Arduino map() does not clamp." },
+  { "say": "Map rescales a range. Zero to one thousand twenty three becomes zero to two fifty five.", "caption": "map() rescales a range. 0-1023 becomes 0-255." },
+  { "say": "But feed it fifteen hundred, and you get three seventy three.", "caption": "But feed it 1500, and you get 373." },
+  { "say": "Wrap it in constrain, zero to two fifty five, to stay in range.", "caption": "Wrap it in constrain(x, 0, 255) to stay in range." },
+  { "say": "Bonus: map uses integer math, so decimals are cut off.", "caption": "Bonus: map() uses integer math, so decimals are cut off." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[map]](x, 0, 1023, 0, 255)", "codeAt": "map", "strikeAt": "clamp" },
+  { "type": "code", "chip": "MAP",
+    "lines": [ { "t": "int v = [[map]](x,", "at": "rescales" }, { "t": "  0, 1023, 0, 255);", "at": "0-1023" } ],
+    "output": { "at": "0-255", "lines": [ { "t": "[[0-1023 -> 0-255]]", "at": "0-255" } ] } },
+  { "type": "code", "chip": "GOTCHA",
+    "lines": [ { "t": "map([[1500]], 0, 1023,", "at": "1500" }, { "t": "    0, 255);", "at": "1500" } ],
+    "output": { "at": "373", "lines": [ { "t": "[[373]] {{(not 255)}}", "at": "373" } ] } },
+  { "type": "code", "chip": "FIX",
+    "lines": [ { "t": "[[constrain]](v, 0, 255)", "at": "constrain" } ],
+    "output": { "at": "range", "lines": [ { "t": "[[stays 0 to 255]]", "at": "range" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[integer]] math only", "at": "integer" } ],
+    "text": "INT", "at": "integer", "tags": ["NO", "DECIMALS"], "tagsAt": "decimals" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["map() rescales", "No clamping", "Use constrain()", "Integer math"] }
+}
