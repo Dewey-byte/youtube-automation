@@ -1,0 +1,37 @@
+{
+ "title": "Python enumerate zip",
+ "youtube": {
+  "title": "Stop looping with range(len()) in Python 🐍 #Shorts",
+  "description": "Python gives you enumerate() and zip() so you never need range(len()) index loops.\n\n1. for i, x in enumerate(items): you get the index and the item together\n2. enumerate(items, start=1) starts counting at 1\n3. for a, b in zip(names, scores): loop over two lists at once\nBonus: zip stops at the shortest list. In Python 3.10 and newer, add strict=True to raise an error if the lengths differ.\n\nSave this before you need it and follow for one dev tip a day.\n\n#python #programming #coding #devtips #learnpython #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop looping with range(len()) in Python 🐍 Use enumerate() for index and item, and zip() to loop over two lists at once. zip stops at the shortest list. #python #programming #coding #devtips #learnpython"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 40 },
+ "phrases": [
+  { "say": "Stop using range of len in Python.", "caption": "Stop using range(len()) in Python." },
+  { "say": "Use enumerate. You get the index and the item together.", "caption": "Use enumerate(). You get the index and the item together." },
+  { "say": "Want to count from one? Pass start equals one.", "caption": "Want to count from 1? Pass start=1." },
+  { "say": "Two lists? Use zip, and loop over both at once.", "caption": "Two lists? Use zip(), and loop over both at once." },
+  { "say": "Bonus: zip stops at the shortest list.", "caption": "Bonus: zip() stops at the shortest list." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "for i in [[range(len(x))]]:", "codeAt": "range", "strikeAt": "python" },
+  { "type": "code", "chip": "ENUMERATE",
+    "lines": [ { "t": "for i, x in [[enumerate]](a):", "at": "enumerate" } ],
+    "output": { "at": "index", "lines": [ { "t": "[[index + item]]", "at": "index" } ] } },
+  { "type": "code", "chip": "START",
+    "lines": [ { "t": "enumerate(a, [[start=1]])", "at": "start" } ],
+    "output": { "at": "start", "lines": [ { "t": "[[1, 2, 3 ...]]", "at": "start" } ] } },
+  { "type": "code", "chip": "ZIP",
+    "lines": [ { "t": "for n, s in [[zip]](names,", "at": "zip" }, { "t": "              scores):", "at": "both" } ],
+    "output": { "at": "both", "lines": [ { "t": "[[two lists at once]]", "at": "both" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "zip() stops at the [[shortest]]", "at": "shortest" } ],
+    "text": "MIN", "at": "shortest", "tags": ["SHORTEST", "WINS"], "tagsAt": "list" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["No range(len())", "enumerate()", "start=1", "zip()"] }
+}
