@@ -1,0 +1,37 @@
+{
+ "title": "toSorted",
+ "youtube": {
+  "title": "Stop mutating arrays with sort() in JavaScript 🔀 #Shorts",
+  "description": "Sort an array without changing the original: toSorted().\n\n1. arr.sort() sorts in place and changes your original array\n2. arr.toSorted() returns a new sorted array and leaves arr alone\n3. Pass a compare function for numbers: toSorted with a compare function, a minus b\nBonus: toReversed(), toSpliced() and with() are the same idea, they return copies.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #devtips #es2023 #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop mutating arrays with sort() 🔀 Use toSorted() to get a new sorted array and keep the original. Pass (a, b) => a - b for numbers. #javascript #webdev #coding #devtips #es2023"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 42 },
+ "phrases": [
+  { "say": "Sort just changed your original array.", "caption": "Sort just changed your original array." },
+  { "say": "Array dot sort sorts in place. Your data is gone.", "caption": "arr.sort() sorts in place. Your data is gone." },
+  { "say": "Use to Sorted instead. It returns a new array.", "caption": "Use toSorted() instead. It returns a new array." },
+  { "say": "For numbers, pass a compare function: a minus b.", "caption": "For numbers, pass a compare function: a - b." },
+  { "say": "Bonus: to Reversed and with work the same way.", "caption": "Bonus: toReversed() and with() work the same way." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "arr.[[sort()]]", "codeAt": "changed", "strikeAt": "original" },
+  { "type": "code", "chip": "MUTATES",
+    "lines": [ { "t": "{{const}} arr = [3, 1, 2]", "at": "sort" }, { "t": "arr.[[sort()]]", "at": "sort" } ],
+    "output": { "at": "place", "lines": [ { "t": "arr is now {{[}}[[1, 2, 3]]{{]}}", "at": "place" } ] } },
+  { "type": "code", "chip": "COPY",
+    "lines": [ { "t": "{{const}} s =", "at": "Use" }, { "t": "  arr.[[toSorted()]]", "at": "toSorted()" } ],
+    "output": { "at": "new", "lines": [ { "t": "arr is [[unchanged]]", "at": "new" } ] } },
+  { "type": "code", "chip": "NUMBERS",
+    "lines": [ { "t": "arr.[[toSorted]]((a, b) =>", "at": "compare" }, { "t": "  [[a - b]])", "at": "a#1" } ],
+    "output": { "at": "a#1", "lines": [ { "t": "[1, 2, 10]", "at": "a#1" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[toReversed()]]", "at": "toReversed()" }, { "t": "[[with()]]", "at": "with()" } ],
+    "text": "COPY", "at": "same", "tags": ["toReversed", "with"], "tagsAt": "with()" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["sort() mutates", "toSorted()", "a - b", "toReversed()"] }
+}

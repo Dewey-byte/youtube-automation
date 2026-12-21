@@ -49,9 +49,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · -R_j8lmpnq4 · TikTok: pending · public
 - [x] Python `enumerate()` and `zip()` instead of index loops · 2026-12-20 · reel-040-enumerate-zip · uRNkP6OEtrE · TikTok: pending · public
 - [x] `fetch` with `AbortController` — cancel slow requests, `AbortSignal.timeout()` · 2026-12-21 · reel-041-abort-fetch · 3QAQHrpl26A · TikTok: pending · public
+- [x] `Array.prototype.toSorted()` — sort without mutating the original array · 2026-12-21 · reel-042-to-sorted · BCY0CAdieOs · TikTok: pending · public
 
 ## Up next
-- [ ] `Array.prototype.toSorted()` — sort without mutating the original array
 - [ ] ESP32 `touchRead()` — touch sensing with no extra parts
 - [ ] CSS `gap` — spacing for flexbox and grid without margin hacks
 - [ ] Pico MicroPython `machine.Pin.irq()` — react to a button without polling
