@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 touchRead",
+ "youtube": {
+  "title": "ESP32 touch button with ZERO parts 🤯 touchRead() #Shorts",
+  "description": "The classic ESP32 has capacitive touch sensing built in. Touch a bare wire or pad and you get a button, with no extra parts.\n\n1. touchRead(4) reads the touch sensor on GPIO 4\n2. The value drops when you touch the pin\n3. Compare it to a threshold, like below 40, to detect a touch\nBonus: touch pins can wake the ESP32 from deep sleep\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #electronics #maker #coding #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 touch button with zero parts 🤯 touchRead(4) value drops when you touch the pin. Compare to a threshold. Touch pins can even wake deep sleep. #esp32 #arduino #electronics #microcontroller #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 43 },
+ "phrases": [
+  { "say": "Stop wiring buttons on your ESP32.", "caption": "Stop wiring buttons on your ESP32." },
+  { "say": "It has touch sensing built in. Call touch read, four, to read GPIO four.", "caption": "It has touch sensing built in. touchRead(4) reads GPIO 4." },
+  { "say": "Touch the pin, and the value drops.", "caption": "Touch the pin, and the value drops." },
+  { "say": "Compare it to a threshold, like forty, to detect a touch.", "caption": "Compare it to a threshold, like 40, to detect a touch." },
+  { "say": "Bonus: touch pins can wake the ESP32 from deep sleep.", "caption": "Bonus: touch pins can wake the ESP32 from deep sleep." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[button]] + resistor + wire", "codeAt": "wiring", "strikeAt": "buttons" },
+  { "type": "code", "chip": "TOUCH",
+    "lines": [ { "t": "int v = [[touchRead]](4);", "at": "touchRead" } ],
+    "output": { "at": "GPIO", "lines": [ { "t": "[[reads GPIO 4]]", "at": "GPIO" } ] } },
+  { "type": "code", "chip": "TOUCHED",
+    "lines": [ { "t": "touchRead(4) // idle", "at": "Touch" }, { "t": "touchRead(4) // touch", "at": "drops" } ],
+    "output": { "at": "drops", "lines": [ { "t": "[[value drops]]", "at": "drops" } ] } },
+  { "type": "code", "chip": "DETECT",
+    "lines": [ { "t": "if (touchRead(4) < [[40]])", "at": "threshold" } ],
+    "output": { "at": "detect", "lines": [ { "t": "[[touch detected]]", "at": "detect" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "touch wakes [[deep sleep]]", "at": "wake" } ],
+    "text": "WAKE", "at": "wake", "tags": ["DEEP", "SLEEP"], "tagsAt": "deep" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["touchRead(pin)", "Value drops", "Set a threshold", "Wakes deep sleep"] }
+}
