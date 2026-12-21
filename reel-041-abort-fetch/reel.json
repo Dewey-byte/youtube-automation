@@ -1,0 +1,37 @@
+{
+ "title": "fetch AbortController",
+ "youtube": {
+  "title": "Stop letting fetch hang forever in JavaScript ⏱️ #Shorts",
+  "description": "Cancel slow requests with AbortController and AbortSignal.\n\n1. const ac = new AbortController(); then fetch(url, { signal: ac.signal })\n2. ac.abort() makes the fetch reject with an AbortError\n3. Or skip the controller: fetch(url, { signal: AbortSignal.timeout(5000) })\nBonus: a timeout rejects with TimeoutError, not AbortError, so you can tell them apart in catch.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #devtips #fetch #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop letting fetch hang forever ⏱️ Pass an AbortController signal to fetch and call abort(), or use AbortSignal.timeout(5000). A timeout throws TimeoutError. #javascript #webdev #coding #devtips #fetch"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 41 },
+ "phrases": [
+  { "say": "Stop letting slow requests hang.", "caption": "Stop letting slow requests hang." },
+  { "say": "Make an Abort Controller, and pass its signal to fetch.", "caption": "Make an AbortController, and pass its signal to fetch." },
+  { "say": "Call abort, and the fetch rejects with Abort Error.", "caption": "Call abort(), and the fetch rejects with AbortError." },
+  { "say": "Or skip it. Use Abort Signal dot timeout, five thousand.", "caption": "Or skip it. Use AbortSignal.timeout(5000)." },
+  { "say": "Bonus: a timeout throws Timeout Error, not Abort Error.", "caption": "Bonus: a timeout throws TimeoutError, not AbortError." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "await [[fetch(url)]]", "codeAt": "slow", "strikeAt": "hang" },
+  { "type": "code", "chip": "CONTROLLER",
+    "lines": [ { "t": "{{const}} ac =", "at": "Make" }, { "t": "  [[new AbortController()]]", "at": "AbortController," } ],
+    "output": { "at": "signal", "lines": [ { "t": "fetch(url, [[ac.signal]])", "at": "signal" } ] } },
+  { "type": "code", "chip": "ABORT",
+    "lines": [ { "t": "ac.[[abort]]()", "at": "abort()," } ],
+    "output": { "at": "rejects", "lines": [ { "t": "[[AbortError]]", "at": "AbortError." } ] } },
+  { "type": "code", "chip": "TIMEOUT",
+    "lines": [ { "t": "[[AbortSignal]]", "at": "Use" }, { "t": "  .timeout(5000)", "at": "Use" } ],
+    "output": { "at": "AbortSignal.timeout(5000).", "lines": [ { "t": "[[5 s]] limit", "at": "AbortSignal.timeout(5000)." } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[TimeoutError]]", "at": "TimeoutError," } ],
+    "text": "NOT", "at": "not", "tags": ["TimeoutError", "AbortError"], "tagsAt": "AbortError." },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["AbortController", "signal", "abort()", "timeout(5000)"] }
+}

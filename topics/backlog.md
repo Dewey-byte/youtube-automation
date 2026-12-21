@@ -48,9 +48,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] CSS `aspect-ratio` — no more padding-top hacks · 2026-12-19 · reel-038-aspect-ratio · qdn-kEANM-A · TikTok ✓ · public
 - [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · -R_j8lmpnq4 · TikTok: pending · public
 - [x] Python `enumerate()` and `zip()` instead of index loops · 2026-12-20 · reel-040-enumerate-zip · uRNkP6OEtrE · TikTok: pending · public
+- [x] `fetch` with `AbortController` — cancel slow requests, `AbortSignal.timeout()` · 2026-12-21 · reel-041-abort-fetch · 3QAQHrpl26A · TikTok: pending · public
 
 ## Up next
-- [ ] `fetch` with `AbortController` — cancel slow requests
 - [ ] `Array.prototype.toSorted()` — sort without mutating the original array
 - [ ] ESP32 `touchRead()` — touch sensing with no extra parts
 - [ ] CSS `gap` — spacing for flexbox and grid without margin hacks
