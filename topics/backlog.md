@@ -51,9 +51,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `fetch` with `AbortController` — cancel slow requests, `AbortSignal.timeout()` · 2026-12-21 · reel-041-abort-fetch · 3QAQHrpl26A · TikTok: pending · public
 - [x] `Array.prototype.toSorted()` — sort without mutating the original array · 2026-12-21 · reel-042-to-sorted · BCY0CAdieOs · TikTok: pending · public
 - [x] ESP32 `touchRead()` — touch sensing with no extra parts · 2026-12-21 · reel-043-esp32-touchread · YuD-dqyXjVs · TikTok: pending · public
+- [x] CSS `gap` — spacing for flexbox and grid without margin hacks · 2026-12-22 · reel-044-css-gap · 74np9x7P4v0 · TikTok: pending · public
 
 ## Up next
-- [ ] CSS `gap` — spacing for flexbox and grid without margin hacks
 - [ ] Pico MicroPython `machine.Pin.irq()` — react to a button without polling
 - [ ] `git switch -` — jump back to the previous branch
 - [ ] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary

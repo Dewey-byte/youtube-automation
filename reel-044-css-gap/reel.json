@@ -1,0 +1,37 @@
+{
+ "title": "CSS gap",
+ "youtube": {
+  "title": "Stop using margin hacks for spacing in CSS 🙈 #Shorts",
+  "description": "You don't need margin on every child just to space out a flex row. CSS has gap.\n\n1. The old way: margin-right on each item, then fix the last one\n2. Now: display: flex; gap: 16px\n3. gap works in grid too, and spacing only goes between items\nBonus: gap: 8px 24px sets row gap and column gap\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using margin hacks for spacing in CSS 🙈 Write display: flex and gap: 16px, and the space goes only between items. It works in grid too. gap: 8px 24px sets row and column. #css #webdev #frontend #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 44 },
+ "phrases": [
+  { "say": "Still spacing items with margins?", "caption": "Still spacing items with margins?" },
+  { "say": "The old way: margin right on every item, then remove it from the last one.", "caption": "The old way: margin-right on every item, then remove it from the last one." },
+  { "say": "Now just write display flex, and gap sixteen pixels.", "caption": "Now just write display: flex, and gap: 16px." },
+  { "say": "Space goes only between items. It works in grid too.", "caption": "Space goes only between items. It works in grid too." },
+  { "say": "Bonus: gap eight pixels twenty four pixels sets rows and columns.", "caption": "Bonus: gap: 8px 24px sets rows and columns." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "margin-right: [[16px]]", "codeAt": "margins", "strikeAt": "margins" },
+  { "type": "code", "chip": "OLD WAY",
+    "lines": [ { "t": "margin-right: [[16px]];", "at": "margin-right" }, { "t": ".item:last-child { ... }", "at": "last" } ],
+    "output": { "at": "last", "lines": [ { "t": "{{extra fix needed}}", "at": "last" } ] } },
+  { "type": "code", "chip": "NOW",
+    "lines": [ { "t": "display: flex;", "at": "display" }, { "t": "[[gap]]: 16px;", "at": "gap" } ],
+    "output": { "at": "16px", "lines": [ { "t": "[[done]]", "at": "16px" } ] } },
+  { "type": "code", "chip": "RESULT",
+    "lines": [ { "t": "display: [[grid]];", "at": "space" }, { "t": "gap: 16px;", "at": "goes" } ],
+    "output": { "at": "between", "lines": [ { "t": "[[only between items]]", "at": "between" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "gap: [[8px 24px]];", "at": "gap" } ],
+    "text": "GAP", "at": "gap", "tags": ["ROWS", "COLUMNS"], "tagsAt": "rows" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["No margin hack", "gap: 16px", "Flex and grid", "gap: 8px 24px"] }
+}
