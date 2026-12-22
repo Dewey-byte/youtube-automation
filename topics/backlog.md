@@ -53,9 +53,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 `touchRead()` — touch sensing with no extra parts · 2026-12-21 · reel-043-esp32-touchread · YuD-dqyXjVs · TikTok: pending · public
 - [x] CSS `gap` — spacing for flexbox and grid without margin hacks · 2026-12-22 · reel-044-css-gap · 74np9x7P4v0 · TikTok: pending · public
 - [x] Pico MicroPython `machine.Pin.irq()` — react to a button without polling · 2026-12-22 · reel-045-pico-pin-irq · rOifzRmjdnw · TikTok: pending · public
+- [x] `git switch -` — jump back to the previous branch · 2026-12-22 · reel-046-git-switch-dash · jmqSqJJn3XI · TikTok: pending · public
 
 ## Up next
-- [ ] `git switch -` — jump back to the previous branch
 - [ ] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary
 - [ ] `Array.prototype.flatMap()` — map and flatten in one step
 - [ ] ESP32 `ledcWrite` — hardware PWM on any GPIO

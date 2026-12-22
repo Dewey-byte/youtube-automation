@@ -1,0 +1,37 @@
+{
+ "title": "Git switch dash",
+ "youtube": {
+  "title": "Stop retyping your branch name in Git 🔀 #Shorts",
+  "description": "Jump back to your previous Git branch with one command.\n\n1. git switch - goes back to the branch you were on\n2. Run it again and you flip back, like Alt+Tab for branches\n3. Same trick works with git checkout - and cd - in the terminal\nBonus: git switch -c new-name creates and switches in one step\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #webdev #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop retyping your branch name in Git 🔀 git switch - jumps back to the previous branch. Run it again to flip back. Bonus: git switch -c creates a new branch. #git #webdev #programming #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 46 },
+ "phrases": [
+  { "say": "Stop retyping your branch name.", "caption": "Stop retyping your branch name." },
+  { "say": "Type git switch, then a dash.", "caption": "Type git switch, then a dash." },
+  { "say": "You jump straight back to the previous branch.", "caption": "You jump straight back to the previous branch." },
+  { "say": "Run it again and you flip back. Like alt tab for branches.", "caption": "Run it again and you flip back. Like Alt+Tab for branches." },
+  { "say": "Bonus: git switch, dash c, creates a new branch.", "caption": "Bonus: git switch -c creates a new branch." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "git checkout [[feature/login-v2]]", "codeAt": "retyping", "strikeAt": "name." },
+  { "type": "code", "chip": "SWITCH",
+    "lines": [ { "t": "git [[switch]] [[-]]", "at": "switch," } ],
+    "output": { "at": "then", "lines": [ { "t": "Switched to main", "at": "then" } ] } },
+  { "type": "code", "chip": "BACK",
+    "lines": [ { "t": "{{# on feature/login}}", "at": "jump" }, { "t": "git switch -", "at": "previous" } ],
+    "output": { "at": "previous", "lines": [ { "t": "[[back on main]]", "at": "previous" } ] } },
+  { "type": "code", "chip": "FLIP",
+    "lines": [ { "t": "git switch -", "at": "again" }, { "t": "git switch -", "at": "flip" } ],
+    "output": { "at": "flip", "lines": [ { "t": "[[main <-> feature]]", "at": "Alt+Tab" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "git switch [[-c]] fix-bug", "at": "switch" } ],
+    "text": "NEW", "at": "creates", "tags": ["CREATE", "SWITCH"], "tagsAt": "new" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["git switch -", "Run twice = flip", "git switch -c", "cd - too"] }
+}
