@@ -52,9 +52,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `Array.prototype.toSorted()` — sort without mutating the original array · 2026-12-21 · reel-042-to-sorted · BCY0CAdieOs · TikTok: pending · public
 - [x] ESP32 `touchRead()` — touch sensing with no extra parts · 2026-12-21 · reel-043-esp32-touchread · YuD-dqyXjVs · TikTok: pending · public
 - [x] CSS `gap` — spacing for flexbox and grid without margin hacks · 2026-12-22 · reel-044-css-gap · 74np9x7P4v0 · TikTok: pending · public
+- [x] Pico MicroPython `machine.Pin.irq()` — react to a button without polling · 2026-12-22 · reel-045-pico-pin-irq · rOifzRmjdnw · TikTok: pending · public
 
 ## Up next
-- [ ] Pico MicroPython `machine.Pin.irq()` — react to a button without polling
 - [ ] `git switch -` — jump back to the previous branch
 - [ ] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary
 - [ ] `Array.prototype.flatMap()` — map and flatten in one step
@@ -65,3 +65,18 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [ ] ESP32 `WiFi.setSleep(false)` is not the default fix — use the `esp_sleep` deep sleep timer wakeup (`esp_sleep_enable_timer_wakeup`, microseconds)
 - [ ] `Intl.NumberFormat` — format currency and big numbers with no library
 - [ ] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython
+- [ ] `Array.prototype.findLast()` — search an array from the end
+- [ ] Arduino `randomSeed(analogRead(A0))` — random() gives the same numbers every reset otherwise
+- [ ] CSS `scroll-behavior: smooth` — smooth anchor scrolling in one line
+- [ ] ESP32 `ESP.getFreeHeap()` — watch your free RAM while the sketch runs
+- [ ] `git log --oneline --graph` — read your history at a glance
+- [ ] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535
+- [ ] `Promise.allSettled` — wait for all, even when some fail
+- [ ] Arduino `const uint8_t` instead of `#define` for pin numbers
+- [ ] CSS `inset: 0` — top, right, bottom, left in one line
+- [ ] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095
+- [ ] `git cherry-pick` — copy one commit onto your branch
+- [ ] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED
+- [ ] `String.prototype.replaceAll()` — no more regex just to replace everything
+- [ ] Arduino `Serial.available()` — read input without freezing the loop
+- [ ] CSS `text-wrap: balance` — headlines without a lonely last word

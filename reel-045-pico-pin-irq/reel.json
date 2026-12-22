@@ -1,0 +1,37 @@
+{
+ "title": "Pico Pin.irq",
+ "youtube": {
+  "title": "Stop polling your button in a loop on the Pico 🔘 #Shorts",
+  "description": "React to a button on the Raspberry Pi Pico in MicroPython without polling.\n\n1. button = Pin(14, Pin.IN, Pin.PULL_UP)\n2. button.irq(trigger=Pin.IRQ_FALLING, handler=cb)\n3. Keep the handler short: set a flag, do the work in your main loop\nBonus: combine edges with a pipe: Pin.IRQ_FALLING | Pin.IRQ_RISING\n\nSave this before you need it and follow for one dev tip a day.\n\n#micropython #raspberrypipico #pico #microcontroller #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop polling your button in a loop on the Pico 🔘 Use button.irq(trigger=Pin.IRQ_FALLING, handler=cb). Keep the handler short and set a flag. Combine edges with a pipe. #micropython #raspberrypipico #pico #microcontroller #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 45 },
+ "phrases": [
+  { "say": "Still polling your button in a loop?", "caption": "Still polling your button in a loop?" },
+  { "say": "Set the pin as input with a pull up.", "caption": "Set the pin as input with a pull-up." },
+  { "say": "Then call button dot irq, trigger falling, handler callback.", "caption": "Then call button.irq(), trigger falling, handler callback." },
+  { "say": "Keep the handler short. Just set a flag.", "caption": "Keep the handler short. Just set a flag." },
+  { "say": "Bonus: join edges with a pipe, falling or rising.", "caption": "Bonus: join edges with a pipe, falling or rising." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "while True: [[btn.value()]]", "codeAt": "polling", "strikeAt": "loop" },
+  { "type": "code", "chip": "PIN",
+    "lines": [ { "t": "btn = [[Pin]](14, Pin.IN,", "at": "Set" }, { "t": "  Pin.[[PULL_UP]])", "at": "pull-up." } ],
+    "output": { "at": "pull-up.", "lines": [ { "t": "pressed = [[LOW]]", "at": "pull-up." } ] } },
+  { "type": "code", "chip": "IRQ",
+    "lines": [ { "t": "btn.[[irq]](", "at": "button.irq()," }, { "t": "  trigger=Pin.IRQ_FALLING,", "at": "falling" }, { "t": "  handler=cb)", "at": "handler" } ],
+    "output": { "at": "handler", "lines": [ { "t": "[[no polling]]", "at": "handler" } ] } },
+  { "type": "code", "chip": "HANDLER",
+    "lines": [ { "t": "def cb(pin):", "at": "Keep" }, { "t": "  global [[flag]]", "at": "set" }, { "t": "  flag = True", "at": "flag." } ],
+    "output": { "at": "flag.", "lines": [ { "t": "[[short and fast]]", "at": "flag." } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "IRQ_FALLING [[|]] IRQ_RISING", "at": "pipe" } ],
+    "text": "OR", "at": "pipe", "tags": ["FALLING", "RISING"], "tagsAt": "falling" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Pull-up input", "btn.irq()", "Short handler", "FALLING | RISING"] }
+}
