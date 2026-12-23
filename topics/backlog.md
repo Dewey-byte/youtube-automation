@@ -46,14 +46,14 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `RTC_DATA_ATTR` — keep a variable alive through ESP32 deep sleep · 2026-12-19 · reel-036-rtc-data-attr · Oh97j6q6dUw · TikTok ✓ · public
 - [x] `.gitignore` already-tracked files: `git rm --cached` · 2026-12-19 · reel-037-git-rm-cached · B9ys0oYV-Ek · TikTok ✓ · public
 - [x] CSS `aspect-ratio` — no more padding-top hacks · 2026-12-19 · reel-038-aspect-ratio · qdn-kEANM-A · TikTok ✓ · public
-- [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · -R_j8lmpnq4 · TikTok: pending · public
-- [x] Python `enumerate()` and `zip()` instead of index loops · 2026-12-20 · reel-040-enumerate-zip · uRNkP6OEtrE · TikTok: pending · public
-- [x] `fetch` with `AbortController` — cancel slow requests, `AbortSignal.timeout()` · 2026-12-21 · reel-041-abort-fetch · 3QAQHrpl26A · TikTok: pending · public
-- [x] `Array.prototype.toSorted()` — sort without mutating the original array · 2026-12-21 · reel-042-to-sorted · BCY0CAdieOs · TikTok: pending · public
-- [x] ESP32 `touchRead()` — touch sensing with no extra parts · 2026-12-21 · reel-043-esp32-touchread · YuD-dqyXjVs · TikTok: pending · public
-- [x] CSS `gap` — spacing for flexbox and grid without margin hacks · 2026-12-22 · reel-044-css-gap · 74np9x7P4v0 · TikTok: pending · public
-- [x] Pico MicroPython `machine.Pin.irq()` — react to a button without polling · 2026-12-22 · reel-045-pico-pin-irq · rOifzRmjdnw · TikTok: pending · public
-- [x] `git switch -` — jump back to the previous branch · 2026-12-22 · reel-046-git-switch-dash · jmqSqJJn3XI · TikTok: pending · public
+- [x] Arduino `map()` — rescale a sensor range (0–1023 to 0–255); it does not clamp, use `constrain()` · 2026-12-20 · reel-039-arduino-map · -R_j8lmpnq4 · TikTok ✓ · public
+- [x] Python `enumerate()` and `zip()` instead of index loops · 2026-12-20 · reel-040-enumerate-zip · uRNkP6OEtrE · TikTok ✓ · public
+- [x] `fetch` with `AbortController` — cancel slow requests, `AbortSignal.timeout()` · 2026-12-21 · reel-041-abort-fetch · 3QAQHrpl26A · TikTok ✓ · public
+- [x] `Array.prototype.toSorted()` — sort without mutating the original array · 2026-12-21 · reel-042-to-sorted · BCY0CAdieOs · TikTok ✓ · public
+- [x] ESP32 `touchRead()` — touch sensing with no extra parts · 2026-12-21 · reel-043-esp32-touchread · YuD-dqyXjVs · TikTok ✓ · public
+- [x] CSS `gap` — spacing for flexbox and grid without margin hacks · 2026-12-22 · reel-044-css-gap · 74np9x7P4v0 · TikTok ✓ · public
+- [x] Pico MicroPython `machine.Pin.irq()` — react to a button without polling · 2026-12-22 · reel-045-pico-pin-irq · rOifzRmjdnw · TikTok ✓ · public
+- [x] `git switch -` — jump back to the previous branch · 2026-12-22 · reel-046-git-switch-dash · jmqSqJJn3XI · TikTok ✓ · public
 
 ## Up next
 - [ ] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary
