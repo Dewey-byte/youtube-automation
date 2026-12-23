@@ -1,0 +1,37 @@
+{
+ "title": "flatMap",
+ "youtube": {
+  "title": "Stop chaining map and flat in JavaScript 🧩 #Shorts",
+  "description": "Map and flatten in one step: flatMap().\n\n1. arr.map(f).flat() runs two passes\n2. arr.flatMap(f) maps first, then flattens one level, in a single pass\n3. lines.flatMap with split turns sentences into one list of words\n4. Return an empty array to skip an item, so it filters and maps at once\nBonus: flatMap only flattens one level deep.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #devtips #es2019 #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop chaining map and flat 🧩 flatMap() maps and flattens one level in a single pass. Return [] to skip an item. #javascript #webdev #coding #devtips #es2019"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 48 },
+ "phrases": [
+  { "say": "Stop chaining map and flat.", "caption": "Stop chaining map and flat." },
+  { "say": "Array dot flat Map maps first, then flattens one level, in a single pass.", "caption": "arr.flatMap() maps first, then flattens one level, in a single pass." },
+  { "say": "Split sentences into words in one line, no extra step.", "caption": "Split sentences into words in one line, no extra step." },
+  { "say": "Return an empty array to skip an item. It filters and maps at once.", "caption": "Return an empty array to skip an item. It filters and maps at once." },
+  { "say": "Bonus: it only flattens one level deep, not more.", "caption": "Bonus: it only flattens one level deep, not more." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "arr.map(f).[[flat()]]", "codeAt": "map", "strikeAt": "flat" },
+  { "type": "code", "chip": "ONE STEP",
+    "lines": [ { "t": "arr.map(f).flat()", "at": "maps", "strike": "flattens" }, { "t": "arr.[[flatMap(f)]]", "at": "flattens" } ],
+    "output": { "at": "single", "lines": [ { "t": "same result, [[one pass]]", "at": "single" } ] } },
+  { "type": "code", "chip": "SPLIT",
+    "lines": [ { "t": "lines.[[flatMap]](s =>", "at": "Split" }, { "t": "  s.split(\" \"))", "at": "words" } ],
+    "output": { "at": "line", "lines": [ { "t": "[\"a\", \"b\", \"c\"]", "at": "line" } ] } },
+  { "type": "code", "chip": "FILTER",
+    "lines": [ { "t": "nums.[[flatMap]](n =>", "at": "Return" }, { "t": "  n > 0 ? [n] : [])", "at": "empty" } ],
+    "output": { "at": "skip", "lines": [ { "t": "[2, 4]", "at": "skip" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[flatMap]]", "at": "Bonus" }, { "t": "{{depth}} [[1]]", "at": "level" } ],
+    "text": "1 LEVEL", "at": "only", "tags": ["map", "flat"], "tagsAt": "deep" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["map + flat", "flatMap()", "return []", "1 level"] }
+}
