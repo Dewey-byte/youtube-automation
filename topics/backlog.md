@@ -55,8 +55,8 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Pico MicroPython `machine.Pin.irq()` — react to a button without polling · 2026-12-22 · reel-045-pico-pin-irq · rOifzRmjdnw · TikTok ✓ · public
 - [x] `git switch -` — jump back to the previous branch · 2026-12-22 · reel-046-git-switch-dash · jmqSqJJn3XI · TikTok ✓ · public
 - [x] Arduino `Serial.println(x, HEX)` — print numbers in hex or binary · 2026-12-23 · reel-047-serial-hex-bin · -a7FLcs289I · TikTok ✓ · public
-- [x] `Array.prototype.flatMap()` — map and flatten in one step · 2026-12-23 · reel-048-flatmap · Kcgzt4FWSu8 · TikTok: pending · public
-- [x] ESP32 `ledcWrite` — hardware PWM on any GPIO · 2026-12-23 · reel-049-esp32-ledc · mGc8mI1_BwY · TikTok: pending · public
+- [x] `Array.prototype.flatMap()` — map and flatten in one step · 2026-12-23 · reel-048-flatmap · Kcgzt4FWSu8 · TikTok ✓ · public
+- [x] ESP32 `ledcWrite` — hardware PWM on any GPIO · 2026-12-23 · reel-049-esp32-ledc · mGc8mI1_BwY · TikTok ✓ · public
 
 ## Up next
 - [ ] CSS `object-fit: cover` — images that fill a box without stretching
