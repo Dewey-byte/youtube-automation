@@ -1,0 +1,37 @@
+{
+ "title": "Serial print HEX BIN",
+ "youtube": {
+  "title": "Arduino Serial.println can print HEX and binary 🔢 #Shorts",
+  "description": "Print numbers in hex or binary on Arduino with one extra argument.\n\n1. Serial.println(255, HEX) prints FF\n2. Serial.println(5, BIN) prints 101\n3. Perfect for registers, bitmasks and I2C addresses\nBonus: with a float, the second number sets the decimals: Serial.println(3.14159, 2) prints 3.14\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #microcontroller #electronics #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Arduino Serial.println can print HEX and binary 🔢 Add HEX or BIN as the second argument. Bonus: a float takes the number of decimals. #arduino #esp32 #electronics #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 47 },
+ "phrases": [
+  { "say": "Stop reading Arduino numbers in decimal.", "caption": "Stop reading Arduino numbers in decimal." },
+  { "say": "Add HEX as a second argument.", "caption": "Add HEX as a second argument." },
+  { "say": "Use BIN to see every single bit.", "caption": "Use BIN to see every single bit." },
+  { "say": "Perfect for registers, bitmasks and I two C addresses.", "caption": "Perfect for registers, bitmasks and I2C addresses." },
+  { "say": "Bonus: with a float, the second number sets the decimals.", "caption": "Bonus: with a float, the second number sets the decimals." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "Serial.println([[255]]);", "codeAt": "reading", "strikeAt": "decimal." },
+  { "type": "code", "chip": "HEX",
+    "lines": [ { "t": "Serial.println(255, [[HEX]]);", "at": "HEX" } ],
+    "output": { "at": "second", "lines": [ { "t": "FF", "at": "second" } ] } },
+  { "type": "code", "chip": "BIN",
+    "lines": [ { "t": "Serial.println(5, [[BIN]]);", "at": "BIN" } ],
+    "output": { "at": "every", "lines": [ { "t": "101", "at": "every" } ] } },
+  { "type": "big", "chip": "USE IT",
+    "lines": [ { "t": "{{# registers, masks}}", "at": "registers" }, { "t": "{{# I2C addresses}}", "at": "I2C" } ],
+    "text": "0x3C", "at": "bitmasks", "tags": ["REGISTERS", "BITMASKS", "I2C"], "tagsAt": "I2C" },
+  { "type": "code", "chip": "BONUS",
+    "lines": [ { "t": "Serial.println(3.14159, [[2]]);", "at": "float" } ],
+    "output": { "at": "decimals", "lines": [ { "t": "3.14", "at": "decimals" } ] } },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["println(n, HEX)", "println(n, BIN)", "Bitmasks, I2C", "Float: decimals"] }
+}
