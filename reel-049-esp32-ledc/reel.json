@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 ledcWrite",
+ "youtube": {
+  "title": "ESP32 PWM on ANY pin 🤯 ledcWrite() #Shorts",
+  "description": "Skip fake dimming with delay loops: the ESP32 hardware PWM (LEDC) can drive almost any output pin.\n\n1. ledcAttach(pin, 5000, 8) sets 5000 Hz and 8-bit resolution\n2. ledcWrite(pin, 128) sets the duty, 0 to 255 at 8 bits\n3. Dim LEDs and move servos with no extra parts\nBonus: on Arduino core 2.x use ledcSetup and ledcAttachPin with a channel instead\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #pwm #microcontroller #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 PWM on any pin 🤯 ledcAttach(pin, 5000, 8) then ledcWrite(pin, 128). Hardware PWM, duty 0 to 255. Core 2.x uses channels. #esp32 #arduino #pwm #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 49 },
+ "phrases": [
+  { "say": "Dimming an LED on your ESP32?", "caption": "Dimming an LED on your ESP32?" },
+  { "say": "Use hardware PWM. Call ledc attach, pin, five thousand, eight.", "caption": "Use hardware PWM. ledcAttach(pin, 5000, 8)." },
+  { "say": "Then call ledc write, pin, one twenty eight, for half brightness.", "caption": "Then ledcWrite(pin, 128) for half brightness." },
+  { "say": "At eight bits, duty goes from zero to two fifty five.", "caption": "At 8 bits, duty goes from 0 to 255." },
+  { "say": "Bonus: on Arduino core two, use ledc setup and a channel instead.", "caption": "Bonus: on Arduino core 2, use ledcSetup and a channel instead." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[delay()]] fake dimming", "codeAt": "Dimming", "strikeAt": "LED" },
+  { "type": "code", "chip": "SETUP",
+    "lines": [ { "t": "[[ledcAttach]](pin, 5000, 8);", "at": "ledcAttach" } ],
+    "output": { "at": "PWM", "lines": [ { "t": "[[5000 Hz, 8 bit]]", "at": "PWM" } ] } },
+  { "type": "code", "chip": "DUTY",
+    "lines": [ { "t": "[[ledcWrite]](pin, 128);", "at": "ledcWrite" } ],
+    "output": { "at": "half", "lines": [ { "t": "[[half brightness]]", "at": "half" } ] } },
+  { "type": "code", "chip": "RANGE",
+    "lines": [ { "t": "ledcWrite(pin, [[0]]);", "at": "0" }, { "t": "ledcWrite(pin, [[255]]);", "at": "255" } ],
+    "output": { "at": "255", "lines": [ { "t": "[[0 = off, 255 = full]]", "at": "255" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "core 2: [[ledcSetup]]", "at": "ledcSetup" } ],
+    "text": "CORE 2", "at": "core", "tags": ["CHANNEL", "BASED"], "tagsAt": "channel" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["ledcAttach", "ledcWrite(pin, duty)", "0 to 255", "Core 2 uses channels"] }
+}
