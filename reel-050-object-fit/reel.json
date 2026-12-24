@@ -1,0 +1,37 @@
+{
+ "title": "CSS object-fit",
+ "youtube": {
+  "title": "Stop stretching images in CSS 🙈 #Shorts",
+  "description": "Set a fixed width and height on an image and it gets squished. CSS has object-fit.\n\n1. The problem: width 300px and height 200px stretches the picture\n2. The fix: object-fit: cover fills the box and keeps the ratio\n3. The extra edges are cropped, nothing is distorted\nBonus: object-position: top picks which part stays visible\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop stretching images in CSS 🙈 Give the image a fixed size, then add object-fit: cover. It fills the box, keeps the ratio and crops the extra. object-position: top picks the visible part. #css #webdev #frontend #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 50 },
+ "phrases": [
+  { "say": "Images looking stretched?", "caption": "Images looking stretched?" },
+  { "say": "Give an image a fixed width and height, and the browser squishes it to fit.", "caption": "Give an image a fixed width and height, and the browser squishes it to fit." },
+  { "say": "Fix it with object fit: cover.", "caption": "Fix it with object-fit: cover." },
+  { "say": "It fills the box, keeps the ratio, and crops the extra edges.", "caption": "It fills the box, keeps the ratio, and crops the extra edges." },
+  { "say": "Bonus: object position top chooses which part stays visible.", "caption": "Bonus: object-position: top chooses which part stays visible." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "width: [[300px]]", "codeAt": "stretched", "strikeAt": "stretched" },
+  { "type": "code", "chip": "THE PROBLEM",
+    "lines": [ { "t": "width: [[300px]];", "at": "width" }, { "t": "height: [[200px]];", "at": "height" } ],
+    "output": { "at": "squishes", "lines": [ { "t": "{{image gets distorted}}", "at": "squishes" } ] } },
+  { "type": "code", "chip": "THE FIX",
+    "lines": [ { "t": "width: 300px;", "at": "fix" }, { "t": "[[object-fit]]: cover;", "at": "object-fit" } ],
+    "output": { "at": "cover", "lines": [ { "t": "[[done]]", "at": "cover" } ] } },
+  { "type": "code", "chip": "RESULT",
+    "lines": [ { "t": "object-fit: [[cover]];", "at": "fills" }, { "t": "{{ratio kept}}", "at": "keeps" } ],
+    "output": { "at": "crops", "lines": [ { "t": "[[edges cropped]]", "at": "crops" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "object-position: [[top]];", "at": "object-position" } ],
+    "text": "TOP", "at": "object-position", "tags": ["CHOOSE", "THE CROP"], "tagsAt": "chooses" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["No stretching", "object-fit: cover", "Ratio kept", "object-position"] }
+}
