@@ -1,0 +1,37 @@
+{
+ "title": "Arduino PROGMEM",
+ "youtube": {
+  "title": "Big Arduino table eating your RAM? Use PROGMEM #Shorts",
+  "description": "An Arduino Uno has only 2 KB of RAM, and a big constant table can eat most of it.\n\n1. A normal const array on an Uno is copied into RAM at startup\n2. Add PROGMEM after the name and it stays in flash\n3. Read items with pgm_read_word(&table[i])\nBonus: strings work too, copy them with strcpy_P.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #arduinouno #progmem #electronics #microcontroller #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "Big Arduino table eating your RAM? Add PROGMEM and keep it in flash. #arduino #arduinouno #electronics #maker #diy"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 51 },
+ "phrases": [
+  { "say": "Big lookup table eating your RAM?", "caption": "Big lookup table eating your RAM?" },
+  { "say": "On an Uno, a normal const array is copied into RAM at startup.", "caption": "On an Uno, a const array is copied into RAM." },
+  { "say": "Add PROGMEM after the name, and the table stays in flash.", "caption": "Add PROGMEM after the name and it stays in flash." },
+  { "say": "Then read each item with pgm read word, using its address.", "caption": "Read items with pgm_read_word and the address." },
+  { "say": "Bonus: strings work too. Copy them out with strcpy P.", "caption": "Bonus: strings work too. Use strcpy_P." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "const int t[] = {...};", "codeAt": "lookup", "strikeAt": "RAM" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "const int t[] = {", "at": "Uno" }, { "t": "  1, 2, 3, ... };", "at": "const" } ],
+    "output": { "at": "copied", "lines": [ { "t": "[[copied into RAM]]", "at": "copied" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "const int t[]", "at": "Add" }, { "t": "  [[PROGMEM]] = {1, 2, 3};", "at": "Add" } ],
+    "output": { "at": "flash", "lines": [ { "t": "[[stays in flash]]", "at": "flash" } ] } },
+  { "type": "code", "chip": "TIP 3",
+    "lines": [ { "t": "int v = [[pgm_read_word]](", "at": "Read" }, { "t": "  &t[i]);", "at": "address" } ],
+    "output": { "at": "address", "lines": [ { "t": "[[value from flash]]", "at": "address" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "strings work too", "at": "strings" } ],
+    "text": "PROGMEM", "at": "Bonus", "tags": ["tables", "strings", "strcpy_P"], "tagsAt": "Use" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Uno: 2 KB RAM", "const = RAM copy", "PROGMEM = flash", "pgm_read_word"] }
+}

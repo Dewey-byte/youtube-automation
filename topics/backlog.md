@@ -58,9 +58,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `Array.prototype.flatMap()` — map and flatten in one step · 2026-12-23 · reel-048-flatmap · Kcgzt4FWSu8 · TikTok ✓ · public
 - [x] ESP32 `ledcWrite` — hardware PWM on any GPIO · 2026-12-23 · reel-049-esp32-ledc · mGc8mI1_BwY · TikTok ✓ · public
 - [x] CSS `object-fit: cover` — images that fill a box without stretching · 2026-12-24 · reel-050-object-fit · z90Nc5N30_M · TikTok: pending · public
+- [x] Arduino `PROGMEM` — keep big constant tables in flash, not RAM · 2026-12-24 · reel-051-progmem · FM1py4_cSto · TikTok: pending · public
 
 ## Up next
-- [ ] Arduino `PROGMEM` — keep big constant tables in flash, not RAM
 - [ ] `git restore --staged` — unstage a file without losing changes
 - [ ] ESP32 `WiFi.setSleep(false)` is not the default fix — use the `esp_sleep` deep sleep timer wakeup (`esp_sleep_enable_timer_wakeup`, microseconds)
 - [ ] `Intl.NumberFormat` — format currency and big numbers with no library
