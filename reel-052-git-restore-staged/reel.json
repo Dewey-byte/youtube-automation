@@ -1,0 +1,37 @@
+{
+ "title": "Git restore staged",
+ "youtube": {
+  "title": "Staged the wrong file? Unstage it safely #Shorts",
+  "description": "Staged the wrong file with git add? You can unstage it without losing your changes.\n\n1. git restore --staged file.txt moves it out of the staging area\n2. Your edits stay in the working folder\n3. Older Git used git reset HEAD file.txt for the same job\nBonus: git restore file.txt without staged throws away your edits, so be careful.\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Staged the wrong file? Unstage it without losing changes. #git #github #coding #devtips #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 52 },
+ "phrases": [
+  { "say": "Staged the wrong file?", "caption": "Staged the wrong file?" },
+  { "say": "Run git restore, dash dash staged, then the file name.", "caption": "Run git restore --staged file." },
+  { "say": "It leaves the staging area, but your edits stay safe.", "caption": "It leaves staging. Your edits stay safe." },
+  { "say": "Older Git used git reset HEAD for the same job.", "caption": "Older Git: git reset HEAD file." },
+  { "say": "Bonus: git restore without staged throws your edits away.", "caption": "Bonus: without --staged it discards your edits." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "OOPS", "code": "git add .env", "codeAt": "Staged", "strikeAt": "wrong" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "git restore", "at": "Run" }, { "t": "  --staged [[app.js]]", "at": "staged" } ],
+    "output": { "at": "file", "lines": [ { "t": "[[unstaged]]", "at": "file" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "git status", "at": "leaves" } ],
+    "output": { "at": "edits", "lines": [ { "t": "[[modified: app.js]]", "at": "edits" }, { "t": "{{not staged, still there}}", "at": "safe" } ] } },
+  { "type": "code", "chip": "OLD WAY",
+    "lines": [ { "t": "git reset HEAD app.js", "at": "reset" } ],
+    "output": { "at": "file", "lines": [ { "t": "[[same result]]", "at": "file" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "no --staged = edits gone", "at": "Bonus" } ],
+    "text": "CAREFUL", "at": "without", "tags": ["git restore", "discards", "edits"], "tagsAt": "discards" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["git restore --staged", "edits stay safe", "old: reset HEAD", "no flag = discard"] }
+}
