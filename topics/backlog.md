@@ -60,9 +60,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] CSS `object-fit: cover` — images that fill a box without stretching · 2026-12-24 · reel-050-object-fit · z90Nc5N30_M · TikTok ✓ · public
 - [x] Arduino `PROGMEM` — keep big constant tables in flash, not RAM · 2026-12-24 · reel-051-progmem · FM1py4_cSto · TikTok ✓ · public
 - [x] `git restore --staged` — unstage a file without losing changes · 2026-12-24 · reel-052-git-restore-staged · B0iowcn99ng · TikTok: pending · public
+- [x] ESP32 deep sleep with a timer: `esp_sleep_enable_timer_wakeup` (microseconds) + `esp_deep_sleep_start()` · 2026-12-25 · reel-053-esp32-timer-wakeup · QOtw5BRoxfw · TikTok: pending · public
 
 ## Up next
-- [ ] ESP32 `WiFi.setSleep(false)` is not the default fix — use the `esp_sleep` deep sleep timer wakeup (`esp_sleep_enable_timer_wakeup`, microseconds)
 - [ ] `Intl.NumberFormat` — format currency and big numbers with no library
 - [ ] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython
 - [ ] `Array.prototype.findLast()` — search an array from the end

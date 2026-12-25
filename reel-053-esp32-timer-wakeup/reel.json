@@ -1,0 +1,37 @@
+{
+ "title": "ESP32 timer wakeup",
+ "youtube": {
+  "title": "ESP32 battery dying fast? Deep sleep timer 😴 #Shorts",
+  "description": "Don't keep the ESP32 awake just to wait: put it into deep sleep and let a timer wake it up.\n\n1. esp_sleep_enable_timer_wakeup(10000000) sets the wake time in microseconds, so this is 10 seconds\n2. esp_deep_sleep_start() goes to sleep\n3. Bonus: it wakes by restarting, so setup() runs again\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #deepsleep #microcontroller #electronics #maker #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 battery dying fast? 😴 esp_sleep_enable_timer_wakeup(10000000) then esp_deep_sleep_start(). Time is in microseconds. It wakes by restarting. #esp32 #arduino #deepsleep #electronics #maker"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 53 },
+ "phrases": [
+  { "say": "ESP32 battery dying fast?", "caption": "ESP32 battery dying fast?" },
+  { "say": "Don't wait awake. Call E S P sleep enable timer wakeup.", "caption": "Don't wait awake. Call esp_sleep_enable_timer_wakeup." },
+  { "say": "The time is in microseconds, so ten million is ten seconds.", "caption": "The time is in microseconds, so 10 million is 10 seconds." },
+  { "say": "Then call E S P deep sleep start, and the chip sleeps.", "caption": "Then call esp_deep_sleep_start, and the chip sleeps." },
+  { "say": "Bonus: it wakes by restarting, so setup runs again.", "caption": "Bonus: it wakes by restarting, so setup runs again." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[delay(10000)]] awake", "codeAt": "battery", "strikeAt": "dying" },
+  { "type": "code", "chip": "TIMER",
+    "lines": [ { "t": "esp_sleep_enable_", "at": "Don't" }, { "t": "[[timer_wakeup]](10000000);", "at": "esp_sleep_enable_timer_wakeup" } ],
+    "output": { "at": "Call", "lines": [ { "t": "[[wake in 10 s]]", "at": "Call" } ] } },
+  { "type": "code", "chip": "UNITS",
+    "lines": [ { "t": "10 * 1000000ULL", "at": "10" } ],
+    "output": { "at": "seconds", "lines": [ { "t": "[[microseconds]]", "at": "microseconds" }, { "t": "[[10 million = 10 s]]", "at": "seconds" } ] } },
+  { "type": "code", "chip": "SLEEP",
+    "lines": [ { "t": "[[esp_deep_sleep_start]]();", "at": "esp_deep_sleep_start" } ],
+    "output": { "at": "chip", "lines": [ { "t": "[[chip sleeps]]", "at": "chip" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "wakes = [[restart]]", "at": "restarting" } ],
+    "text": "SETUP", "at": "setup", "tags": ["RUNS", "AGAIN"], "tagsAt": "again" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["timer_wakeup(us)", "10000000 = 10 s", "deep_sleep_start()", "Wake = restart"] }
+}
