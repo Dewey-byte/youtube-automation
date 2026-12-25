@@ -1,0 +1,37 @@
+{
+ "title": "Intl.NumberFormat",
+ "youtube": {
+  "title": "Stop formatting numbers by hand in JavaScript 💲 #Shorts",
+  "description": "Format currency and big numbers with no library: Intl.NumberFormat.\n\n1. new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }) adds the dollar sign and commas\n2. notation: 'compact' turns 1234567 into 1.2M\n3. Change the locale to de-DE and the separators flip automatically\nBonus: create the formatter once and reuse it with .format().\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #devtips #intl #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop formatting numbers by hand 💲 Intl.NumberFormat does currency, compact numbers and locales with no library. #javascript #webdev #coding #devtips #intl"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 54 },
+ "phrases": [
+  { "say": "Stop formatting numbers by hand.", "caption": "Stop formatting numbers by hand." },
+  { "say": "Intl dot Number Format adds the dollar sign and the commas for you.", "caption": "Intl.NumberFormat adds the dollar sign and the commas for you." },
+  { "say": "Compact notation turns a big number into one point two M.", "caption": "Compact notation turns a big number into 1.2M." },
+  { "say": "Change the locale to German, and the separators flip automatically.", "caption": "Change the locale to German, and the separators flip automatically." },
+  { "say": "Bonus: build the formatter once, then reuse it.", "caption": "Bonus: build the formatter once, then reuse it." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "\"$\" + n.[[toFixed(2)]]", "codeAt": "formatting", "strikeAt": "hand" },
+  { "type": "code", "chip": "CURRENCY",
+    "lines": [ { "t": "new [[Intl.NumberFormat]](", "at": "Intl.NumberFormat" }, { "t": "  \"en-US\", {style:", "at": "dollar" }, { "t": "  \"currency\", currency:", "at": "dollar" }, { "t": "  \"USD\"})", "at": "dollar" } ],
+    "output": { "at": "commas", "lines": [ { "t": "[[$1,234,567.89]]", "at": "commas" } ] } },
+  { "type": "code", "chip": "COMPACT",
+    "lines": [ { "t": "{ notation:", "at": "Compact" }, { "t": "  [[\"compact\"]] }", "at": "Compact" } ],
+    "output": { "at": "1.2M", "lines": [ { "t": "1234567 -> [[1.2M]]", "at": "1.2M" } ] } },
+  { "type": "code", "chip": "LOCALE",
+    "lines": [ { "t": "new Intl.NumberFormat(", "at": "Change" }, { "t": "  [[\"de-DE\"]], ...)", "at": "German" } ],
+    "output": { "at": "separators", "lines": [ { "t": "[[1.234.567,89]]", "at": "separators" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "const [[fmt]] =", "at": "Bonus" }, { "t": "{{fmt.format(n)}}", "at": "reuse" } ],
+    "text": "ONCE", "at": "once", "tags": ["build", "reuse"], "tagsAt": "reuse" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["currency", "compact", "locale", "reuse it"] }
+}
