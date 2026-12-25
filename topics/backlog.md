@@ -59,10 +59,10 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 `ledcWrite` — hardware PWM on any GPIO · 2026-12-23 · reel-049-esp32-ledc · mGc8mI1_BwY · TikTok ✓ · public
 - [x] CSS `object-fit: cover` — images that fill a box without stretching · 2026-12-24 · reel-050-object-fit · z90Nc5N30_M · TikTok ✓ · public
 - [x] Arduino `PROGMEM` — keep big constant tables in flash, not RAM · 2026-12-24 · reel-051-progmem · FM1py4_cSto · TikTok ✓ · public
-- [x] `git restore --staged` — unstage a file without losing changes · 2026-12-24 · reel-052-git-restore-staged · B0iowcn99ng · TikTok: pending · public
-- [x] ESP32 deep sleep with a timer: `esp_sleep_enable_timer_wakeup` (microseconds) + `esp_deep_sleep_start()` · 2026-12-25 · reel-053-esp32-timer-wakeup · QOtw5BRoxfw · TikTok: pending · public
-- [x] `Intl.NumberFormat` — format currency and big numbers with no library · 2026-12-25 · reel-054-intl-numberformat · S5Sg3gc-dxo · TikTok: pending · public
-- [x] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython · 2026-12-25 · reel-055-pico-ticks-ms · _vRqCBRgcTc · TikTok: pending · public
+- [x] `git restore --staged` — unstage a file without losing changes · 2026-12-24 · reel-052-git-restore-staged · B0iowcn99ng · TikTok ✓ · public
+- [x] ESP32 deep sleep with a timer: `esp_sleep_enable_timer_wakeup` (microseconds) + `esp_deep_sleep_start()` · 2026-12-25 · reel-053-esp32-timer-wakeup · QOtw5BRoxfw · TikTok ✓ · public
+- [x] `Intl.NumberFormat` — format currency and big numbers with no library · 2026-12-25 · reel-054-intl-numberformat · S5Sg3gc-dxo · TikTok ✓ · public
+- [x] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython · 2026-12-25 · reel-055-pico-ticks-ms · _vRqCBRgcTc · TikTok ✓ · public
 
 ## Up next
 - [ ] `Array.prototype.findLast()` — search an array from the end
