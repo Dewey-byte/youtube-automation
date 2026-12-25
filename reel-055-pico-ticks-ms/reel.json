@@ -1,0 +1,37 @@
+{
+ "title": "Pico ticks_ms",
+ "youtube": {
+  "title": "Stop freezing your Pico with sleep_ms 🕐 #Shorts",
+  "description": "Non-blocking timing in MicroPython on the Raspberry Pi Pico.\n\n1. time.sleep_ms(500) freezes the whole program\n2. now = time.ticks_ms() reads a millisecond counter\n3. if time.ticks_diff(now, last) is at least 500, do the task and set last = now\nBonus: always use ticks_diff, because the counter wraps around.\n\nSave this before you need it and follow for one dev tip a day.\n\n#micropython #raspberrypipico #pico #microcontroller #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop freezing your Pico with sleep_ms 🕐 Use time.ticks_ms() and time.ticks_diff() for non-blocking timing. #micropython #raspberrypipico #pico #microcontroller #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 55 },
+ "phrases": [
+  { "say": "Stop freezing your Pico with sleep M S.", "caption": "Stop freezing your Pico with sleep_ms." },
+  { "say": "Sleep M S blocks everything, so buttons and sensors get ignored.", "caption": "sleep_ms blocks everything, so buttons and sensors get ignored." },
+  { "say": "Instead, read the clock with time dot ticks M S.", "caption": "Instead, read the clock with time.ticks_ms()." },
+  { "say": "Then check ticks diff, and run your task only when enough time has passed.", "caption": "Then check ticks_diff, and run your task only when enough time has passed." },
+  { "say": "Bonus: always use ticks diff, because the counter wraps around.", "caption": "Bonus: always use ticks_diff, because the counter wraps around." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "time.[[sleep_ms(500)]]", "codeAt": "freezing", "strikeAt": "sleep_ms" },
+  { "type": "code", "chip": "BLOCKING",
+    "lines": [ { "t": "while True:", "at": "blocks" }, { "t": "  led.toggle()", "at": "blocks" }, { "t": "  [[sleep_ms(500)]]", "at": "buttons", "strike": "everything" } ],
+    "output": { "at": "ignored", "label": "RESULT", "lines": [ { "t": "[[button missed]]", "at": "ignored" } ] } },
+  { "type": "code", "chip": "CLOCK",
+    "lines": [ { "t": "now = time.[[ticks_ms]]()", "at": "time.ticks_ms()" } ],
+    "output": { "at": "time.ticks_ms()", "lines": [ { "t": "ms since boot: [[84213]]", "at": "time.ticks_ms()" } ] } },
+  { "type": "code", "chip": "NON-BLOCKING",
+    "lines": [ { "t": "if time.[[ticks_diff]](now,", "at": "ticks_diff" }, { "t": "   last) >= 500:", "at": "enough" }, { "t": "  led.toggle()", "at": "enough" }, { "t": "  last = now", "at": "passed" } ],
+    "output": { "at": "passed", "lines": [ { "t": "[[loop never stops]]", "at": "passed" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "counter [[wraps]] around", "at": "wraps" }, { "t": "{{use time.ticks_diff}}", "at": "ticks_diff" } ],
+    "text": "WRAPS", "at": "wraps", "tags": ["ticks_diff", "safe"], "tagsAt": "around" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["no sleep_ms", "ticks_ms", "ticks_diff", "wrap-safe"] }
+}
