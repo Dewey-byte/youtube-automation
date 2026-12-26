@@ -1,0 +1,37 @@
+{
+ "title": "scroll-behavior",
+ "youtube": {
+  "title": "Stop using JavaScript for smooth scrolling 🧈 #Shorts",
+  "description": "Smooth anchor scrolling in one line of CSS.\n\n1. Anchor links jump instantly by default\n2. html { scroll-behavior: smooth } makes them glide\n3. scroll-padding-top stops a sticky header from covering the target\n4. Wrap it in a prefers-reduced-motion: no-preference media query for users who turn animation off\nBonus: it works with scrollIntoView() and location hash links too.\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #coding #devtips #frontend #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using JavaScript for smooth scrolling 🧈 One line of CSS: scroll-behavior: smooth. #css #webdev #coding #devtips #frontend"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 58 },
+ "phrases": [
+  { "say": "Stop using JavaScript for smooth scrolling.", "caption": "Stop using JavaScript for smooth scrolling." },
+  { "say": "Anchor links jump instantly. One line of C S S fixes that.", "caption": "Anchor links jump instantly. One line of CSS fixes that." },
+  { "say": "On the html element, set scroll behavior to smooth.", "caption": "On html, set scroll-behavior to smooth." },
+  { "say": "Sticky header hiding the target? Add scroll padding top.", "caption": "Sticky header hiding the target? Add scroll-padding-top." },
+  { "say": "Bonus: wrap it in a prefers reduced motion check, for people who turn animation off.", "caption": "Bonus: wrap it in a prefers-reduced-motion check for people who turn animation off." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[animateScroll(y)]]", "codeAt": "using", "strikeAt": "smooth" },
+  { "type": "code", "chip": "DEFAULT",
+    "lines": [ { "t": "<a href=\"#pricing\">", "at": "Anchor" }, { "t": "{{// jumps, no animation}}", "at": "jump" } ],
+    "output": { "at": "One", "lines": [ { "t": "[[1 line of CSS]]", "at": "One" } ] } },
+  { "type": "code", "chip": "SMOOTH",
+    "lines": [ { "t": "html {", "at": "On" }, { "t": "  [[scroll-behavior]]:", "at": "set" }, { "t": "    [[smooth]];", "at": "smooth" }, { "t": "}", "at": "smooth" } ],
+    "output": { "at": "smooth", "lines": [ { "t": "links [[glide]] to the target", "at": "smooth" } ] } },
+  { "type": "code", "chip": "STICKY HEADER",
+    "lines": [ { "t": "html {", "at": "Sticky" }, { "t": "  [[scroll-padding-top]]:", "at": "Add" }, { "t": "    80px;", "at": "Add" }, { "t": "}", "at": "Add" } ],
+    "output": { "at": "hiding", "lines": [ { "t": "target stays [[visible]]", "at": "hiding" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[reduced motion]]", "at": "Bonus" }, { "t": "{{respect the}} [[setting]]", "at": "check" } ],
+    "text": "A11Y", "at": "people", "tags": ["no-preference", "media query"], "tagsAt": "animation" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["no JS scroll", "scroll-behavior", "scroll-padding", "reduced motion"] }
+}
