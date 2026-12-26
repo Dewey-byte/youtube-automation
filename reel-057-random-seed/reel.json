@@ -1,0 +1,37 @@
+{
+ "title": "Arduino randomSeed",
+ "youtube": {
+  "title": "Arduino random() isn't random until you do this 🎲 #Shorts",
+  "description": "Make Arduino random() give different numbers on every reset.\n\n1. Without a seed, random() repeats the same sequence after every reset\n2. Call randomSeed() once in setup()\n3. Seed it with analogRead(A0) on an unconnected pin, because the floating noise changes each time\nBonus: random(1, 7) rolls a dice, since the max value is excluded.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #randomSeed #microcontroller #electronics #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Arduino random() isn't random until you do this 🎲 Use randomSeed(analogRead(A0)) in setup(). #arduino #microcontroller #electronics #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 57 },
+ "phrases": [
+  { "say": "Arduino random isn't really random.", "caption": "Arduino random() isn't really random." },
+  { "say": "After every reset, random gives you the exact same sequence.", "caption": "After every reset, random() gives you the exact same sequence." },
+  { "say": "Fix it by calling random seed once, inside setup.", "caption": "Fix it by calling randomSeed() once, inside setup()." },
+  { "say": "Feed it analog read of an unconnected pin, because that floating noise changes every time.", "caption": "Feed it analogRead of an unconnected pin, because that floating noise changes every time." },
+  { "say": "Bonus: random one comma seven rolls a dice, because the max is excluded.", "caption": "Bonus: random(1, 7) rolls a dice, because the max is excluded." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[random(1, 7)]]", "codeAt": "Arduino", "strikeAt": "really" },
+  { "type": "code", "chip": "NO SEED",
+    "lines": [ { "t": "void loop() {", "at": "reset" }, { "t": "  [[random(1, 7)]];", "at": "reset" } ],
+    "output": { "at": "exact", "label": "EVERY RESET", "lines": [ { "t": "[[4, 2, 6, 1, 3...]]", "at": "exact" } ] } },
+  { "type": "code", "chip": "SEED",
+    "lines": [ { "t": "void setup() {", "at": "randomSeed()" }, { "t": "  [[randomSeed]](...);", "at": "randomSeed()" } ],
+    "output": { "at": "setup()", "lines": [ { "t": "[[new sequence]]", "at": "setup()" } ] } },
+  { "type": "code", "chip": "NOISE",
+    "lines": [ { "t": "[[randomSeed]](", "at": "analogRead" }, { "t": "  analogRead(A0));", "at": "analogRead" } ],
+    "output": { "at": "floating", "label": "A0 NOT WIRED", "lines": [ { "t": "[[noise: 341, 87...]]", "at": "floating" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[random(1, 7)]]", "at": "random(1," }, { "t": "{{max is excluded}}", "at": "excluded" } ],
+    "text": "1 TO 6", "at": "dice", "tags": ["dice", "max excluded"], "tagsAt": "excluded" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["randomSeed", "setup()", "analogRead(A0)", "random(1, 7)"] }
+}
