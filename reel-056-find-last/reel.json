@@ -1,0 +1,37 @@
+{
+ "title": "findLast",
+ "youtube": {
+  "title": "Stop reversing arrays to find the last match 🔎 #Shorts",
+  "description": "Search an array from the end: findLast().\n\n1. arr.reverse().find(f) flips your original array in place\n2. arr.findLast(f) searches from the end and changes nothing\n3. findLastIndex(f) gives the position of the last match\n4. No match? findLast gives undefined, findLastIndex gives minus 1\nBonus: both are ES2023, so Node 18 and modern browsers have them.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #devtips #es2023 #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop reversing arrays to find the last match 🔎 findLast() searches from the end and never mutates. #javascript #webdev #coding #devtips #es2023"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 56 },
+ "phrases": [
+  { "say": "Stop reversing arrays to find the last match.", "caption": "Stop reversing arrays to find the last match." },
+  { "say": "Reverse flips your original array in place. That is a bug waiting to happen.", "caption": "reverse() flips your original array in place. A bug waiting to happen." },
+  { "say": "Array dot find Last searches from the end and changes nothing.", "caption": "arr.findLast() searches from the end and changes nothing." },
+  { "say": "Find Last Index gives you the position. No match gives minus one.", "caption": "findLastIndex() gives the position. No match gives -1." },
+  { "say": "Bonus: both are E S twenty twenty three, so Node eighteen has them.", "caption": "Bonus: both are ES2023, so Node 18 has them." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "arr.reverse().[[find(f)]]", "codeAt": "reversing", "strikeAt": "last" },
+  { "type": "code", "chip": "MUTATES",
+    "lines": [ { "t": "arr.reverse()", "at": "reverse" }, { "t": "{{// arr is now flipped}}", "at": "place" } ],
+    "output": { "at": "bug", "lines": [ { "t": "[[original array changed]]", "at": "bug" } ] } },
+  { "type": "code", "chip": "FIND LAST",
+    "lines": [ { "t": "arr.[[findLast]](n =>", "at": "searches" }, { "t": "  n % 2 === 0)", "at": "changes" } ],
+    "output": { "at": "changes#2", "lines": [ { "t": "last match, [[arr untouched]]", "at": "changes#2" } ] } },
+  { "type": "code", "chip": "INDEX",
+    "lines": [ { "t": "arr.[[findLastIndex]](f)", "at": "position" } ],
+    "output": { "at": 3.2, "lines": [ { "t": "no match: [[-1]]", "at": 3.2 } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[findLast]]", "at": "Bonus" }, { "t": "{{since}} [[ES2023]]", "at": "both" } ],
+    "text": "ES2023", "at": "ES2023", "tags": ["Node 18", "Chrome 97"], "tagsAt": "Node" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["no reverse()", "findLast()", "findLastIndex", "ES2023"] }
+}

@@ -63,9 +63,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 deep sleep with a timer: `esp_sleep_enable_timer_wakeup` (microseconds) + `esp_deep_sleep_start()` · 2026-12-25 · reel-053-esp32-timer-wakeup · QOtw5BRoxfw · TikTok ✓ · public
 - [x] `Intl.NumberFormat` — format currency and big numbers with no library · 2026-12-25 · reel-054-intl-numberformat · S5Sg3gc-dxo · TikTok ✓ · public
 - [x] Pico `time.sleep_ms()` vs `time.ticks_ms()` — non-blocking timing in MicroPython · 2026-12-25 · reel-055-pico-ticks-ms · _vRqCBRgcTc · TikTok ✓ · public
+- [x] `Array.prototype.findLast()` — search an array from the end · 2026-12-26 · reel-056-find-last · x-F6YsCSjTw · TikTok: pending · public
 
 ## Up next
-- [ ] `Array.prototype.findLast()` — search an array from the end
 - [ ] Arduino `randomSeed(analogRead(A0))` — random() gives the same numbers every reset otherwise
 - [ ] CSS `scroll-behavior: smooth` — smooth anchor scrolling in one line
 - [ ] ESP32 `ESP.getFreeHeap()` — watch your free RAM while the sketch runs
