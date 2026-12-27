@@ -1,0 +1,37 @@
+{
+ "title": "esp32-free-heap",
+ "youtube": {
+  "title": "ESP32 crashing randomly? Watch your free RAM 🔍 #Shorts",
+  "description": "Find ESP32 memory leaks with one function call.\n\n1. Serial.println(ESP.getFreeHeap()) prints your free RAM in bytes\n2. If the number keeps shrinking, your sketch has a memory leak\n3. ESP.getMinFreeHeap() shows the lowest the heap has ever dropped\nBonus: ESP.getMaxAllocHeap() is the biggest block you can still allocate.\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #iot #coding #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 crashing randomly? Watch your free RAM 🔍 Print ESP.getFreeHeap() and see if it keeps shrinking. #esp32 #arduino #microcontroller #iot #coding"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 59 },
+ "phrases": [
+  { "say": "ESP32 crashing at random?", "caption": "ESP32 crashing at random?" },
+  { "say": "Print E S P dot get free heap in your loop. It shows free RAM in bytes.", "caption": "Print ESP.getFreeHeap() in your loop. It shows free RAM in bytes." },
+  { "say": "If that number keeps shrinking, you have a memory leak.", "caption": "If that number keeps shrinking, you have a memory leak." },
+  { "say": "Often the cause is building String objects again and again in loop.", "caption": "Often the cause: building String objects again and again in loop()." },
+  { "say": "Bonus: get min free heap shows the lowest it has ever dropped.", "caption": "Bonus: getMinFreeHeap() shows the lowest it has ever dropped." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[random reboots?]]", "codeAt": "crashing", "strikeAt": "random" },
+  { "type": "code", "chip": "FREE RAM",
+    "lines": [ { "t": "Serial.println(", "at": "Print" }, { "t": "  [[ESP.getFreeHeap()]]);", "at": "free" } ],
+    "output": { "at": "bytes", "label": "SERIAL", "lines": [ { "t": "[[213480]]", "at": "bytes" } ] } },
+  { "type": "code", "chip": "LEAK",
+    "lines": [ { "t": "{{// each loop:}}", "at": "number" }, { "t": "[[213480]]", "at": "number" } ],
+    "output": { "at": "shrinking", "label": "SERIAL", "lines": [ { "t": "213480", "at": "shrinking" }, { "t": "213112", "at": "shrinking" }, { "t": "[[212744 ...]]", "at": "leak" } ] } },
+  { "type": "code", "chip": "THE CAUSE",
+    "lines": [ { "t": "void loop() {", "at": "Often" }, { "t": "  String s = [[a + b]];", "at": "String" }, { "t": "}", "at": "again" } ],
+    "output": { "at": "again", "lines": [ { "t": "heap [[fragments]] over time", "at": "again" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[getMinFreeHeap()]]", "at": "Bonus" }, { "t": "{{lowest point ever}}", "at": "lowest" } ],
+    "text": "MIN", "at": "lowest", "tags": ["free heap", "min free heap"], "tagsAt": "dropped" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["getFreeHeap", "watch it shrink", "leak = crash", "getMinFreeHeap"] }
+}
