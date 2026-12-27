@@ -1,0 +1,37 @@
+{
+ "title": "git-log-graph",
+ "youtube": {
+  "title": "Stop reading git log like this 🌳 #Shorts",
+  "description": "Read your whole git history at a glance.\n\n1. Plain git log is a wall of text\n2. --oneline shows one short line per commit\n3. --graph draws branches and merges\n4. --all includes every branch, not just the one you are on\nBonus: save it as an alias with git config --global alias.lg \"log --oneline --graph --all\" and run git lg.\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #webdev #coding #devtips #terminal #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop reading git log like this 🌳 git log --oneline --graph --all. #git #webdev #coding #devtips #terminal"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 60 },
+ "phrases": [
+  { "say": "Stop reading git log like this.", "caption": "Stop reading git log like this." },
+  { "say": "Wall of text? Add dash dash oneline.", "caption": "Wall of text? Add --oneline." },
+  { "say": "Then add dash dash graph, to see branches and merges.", "caption": "Then add --graph, to see branches and merges." },
+  { "say": "Add dash dash all, to include every branch.", "caption": "Add --all, to include every branch." },
+  { "say": "Bonus: save it as a git alias, called l g.", "caption": "Bonus: save it as a git alias, called lg." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[git log]]", "codeAt": "reading", "strikeAt": "like" },
+  { "type": "code", "chip": "ONELINE",
+    "lines": [ { "t": "git log", "at": "Wall" }, { "t": "  [[--oneline]]", "at": "Add" } ],
+    "output": { "at": "Add", "lines": [ { "t": "a1b2c3d fix login", "at": "Add" }, { "t": "e4f5a6b add tests", "at": "Add" } ] } },
+  { "type": "code", "chip": "GRAPH",
+    "lines": [ { "t": "git log --oneline", "at": "Then" }, { "t": "  [[--graph]]", "at": "add" } ],
+    "output": { "at": "see", "lines": [ { "t": "* a1b2c3d Merge feature", "at": "see" }, { "t": "| * e4f5a6b add form", "at": "branches" }, { "t": "* 9c8d7e6 fix nav", "at": "merges." } ] } },
+  { "type": "code", "chip": "ALL BRANCHES",
+    "lines": [ { "t": "git log --oneline --graph", "at": "Add" }, { "t": "  [[--all]]", "at": "Add" } ],
+    "output": { "at": "include", "lines": [ { "t": "[[every]] branch, one view", "at": "every" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[git alias]]", "at": "Bonus" }, { "t": "{{set it up}} [[once]]", "at": "save" } ],
+    "text": "LG", "at": "called", "tags": ["git lg", "one command"], "tagsAt": "called" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["--oneline", "--graph", "--all", "git lg"] }
+}

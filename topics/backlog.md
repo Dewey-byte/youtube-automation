@@ -67,9 +67,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Arduino `randomSeed(analogRead(A0))` — random() gives the same numbers every reset otherwise · 2026-12-26 · reel-057-random-seed · QgKV8h0DgOg · TikTok: pending · public
 - [x] CSS `scroll-behavior: smooth` — smooth anchor scrolling in one line · 2026-12-26 · reel-058-scroll-smooth · Zgn8JcfYvNE · TikTok: pending · public
 - [x] ESP32 `ESP.getFreeHeap()` — watch your free RAM while the sketch runs · 2026-12-27 · reel-059-esp32-free-heap · H8-YJ7di6G4 · TikTok: pending · public
+- [x] `git log --oneline --graph` — read your history at a glance · 2026-12-27 · reel-060-git-log-graph · hs39wT7jXl8 · TikTok: pending · public
 
 ## Up next
-- [ ] `git log --oneline --graph` — read your history at a glance
 - [ ] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535
 - [ ] `Promise.allSettled` — wait for all, even when some fail
 - [ ] Arduino `const uint8_t` instead of `#define` for pin numbers
@@ -80,3 +80,18 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [ ] `String.prototype.replaceAll()` — no more regex just to replace everything
 - [ ] Arduino `Serial.available()` — read input without freezing the loop
 - [ ] CSS `text-wrap: balance` — headlines without a lonely last word
+- [ ] ESP32 `Preferences.h` — save settings that survive a reboot (flash storage)
+- [ ] `Array.prototype.with()` — replace one item without mutating the array
+- [ ] Arduino `EEPROM.update()` — write only when the value changed, save EEPROM wear
+- [ ] `git diff --staged` — see exactly what you're about to commit
+- [ ] Pico MicroPython `machine.Timer` — run a function every N ms in the background
+- [ ] CSS `:focus-visible` — focus rings for keyboard users only
+- [ ] ESP32 `xTaskCreatePinnedToCore` — run a second loop on the other core
+- [ ] `Object.fromEntries()` — turn entries or a Map back into an object
+- [ ] Arduino floating pins — an unconnected input reads random values, use a pull-up
+- [ ] `crypto.randomUUID()` — real unique IDs with no library
+- [ ] Pico MicroPython `machine.WDT` — watchdog reboots a frozen program
+- [ ] CSS `100dvh` — full-height sections that behave on mobile browsers
+- [ ] Arduino `sizeof(arr) / sizeof(arr[0])` — count the items in an array
+- [ ] `git blame -L 10,20 file` — who changed these lines and when
+- [ ] ESP32 `WiFi.macAddress()` — read your board's unique MAC address
