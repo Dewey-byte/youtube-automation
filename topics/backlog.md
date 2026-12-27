@@ -68,9 +68,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] CSS `scroll-behavior: smooth` — smooth anchor scrolling in one line · 2026-12-26 · reel-058-scroll-smooth · Zgn8JcfYvNE · TikTok: pending · public
 - [x] ESP32 `ESP.getFreeHeap()` — watch your free RAM while the sketch runs · 2026-12-27 · reel-059-esp32-free-heap · H8-YJ7di6G4 · TikTok: pending · public
 - [x] `git log --oneline --graph` — read your history at a glance · 2026-12-27 · reel-060-git-log-graph · hs39wT7jXl8 · TikTok: pending · public
+- [x] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535 · 2026-12-27 · reel-061-pico-adc · YouTube: queued · TikTok: pending · public
 
 ## Up next
-- [ ] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535
 - [ ] `Promise.allSettled` — wait for all, even when some fail
 - [ ] Arduino `const uint8_t` instead of `#define` for pin numbers
 - [ ] CSS `inset: 0` — top, right, bottom, left in one line

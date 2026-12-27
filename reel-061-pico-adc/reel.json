@@ -1,0 +1,37 @@
+{
+ "title": "Pico ADC read_u16",
+ "youtube": {
+  "title": "Pico analog isn't 0 to 4095 📟 #Shorts",
+  "description": "Read analog sensors on the Raspberry Pi Pico in MicroPython.\n\n1. adc = ADC(26) uses pin GP26\n2. adc.read_u16() returns 0 to 65535, even though the hardware is 12 bit\n3. 65535 means 3.3 volts: volts = adc.read_u16() / 65535 * 3.3\nBonus: ADC(4) reads the chip temperature sensor.\n\nSave this before you need it and follow for one dev tip a day.\n\n#micropython #raspberrypipico #pico #microcontroller #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Pico analog isn't 0 to 4095 📟 ADC(26).read_u16() gives 0 to 65535. #micropython #raspberrypipico #pico #microcontroller #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 61 },
+ "phrases": [
+  { "say": "Pico analog isn't zero to four thousand ninety five.", "caption": "Pico analog isn't 0 to 4095." },
+  { "say": "Make an ADC on pin twenty six, that's G P twenty six.", "caption": "Make an ADC on pin 26, that's GP26." },
+  { "say": "Call read u sixteen, and you get zero to sixty five thousand.", "caption": "Call read_u16(), and you get 0 to 65535." },
+  { "say": "Full scale means three point three volts, so divide and multiply.", "caption": "Full scale means 3.3 volts, so divide and multiply." },
+  { "say": "Bonus: A D C four reads the chip's own temperature.", "caption": "Bonus: ADC(4) reads the chip's own temperature." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[0 - 4095]]", "codeAt": "analog", "strikeAt": "4095" },
+  { "type": "code", "chip": "ADC PIN",
+    "lines": [ { "t": "from machine import ADC", "at": "Make" }, { "t": "adc = [[ADC(26)]]", "at": "pin" } ],
+    "output": { "at": "GP26", "lines": [ { "t": "GP26 = [[ADC0]]", "at": "GP26" } ] } },
+  { "type": "code", "chip": "READ",
+    "lines": [ { "t": "raw = adc.[[read_u16]]()", "at": "Call" } ],
+    "output": { "at": "you", "label": "RANGE", "lines": [ { "t": "[[0]] to [[65535]]", "at": "you" } ] } },
+  { "type": "code", "chip": "VOLTS",
+    "lines": [ { "t": "v = raw / 65535 * 3.3", "at": "Full" } ],
+    "output": { "at": "volts,", "lines": [ { "t": "65535 = [[3.3 V]]", "at": "volts," } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[chip]] temperature", "at": "chip's" }, { "t": "{{built-in sensor}}", "at": "own" } ],
+    "text": "ADC4", "at": "ADC(4)", "tags": ["ADC(4)", "no wiring"], "tagsAt": "chip's" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["ADC(26)", "read_u16", "0-65535", "3.3 V"] }
+}
