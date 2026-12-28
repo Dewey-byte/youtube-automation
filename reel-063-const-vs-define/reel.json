@@ -1,0 +1,37 @@
+{
+ "title": "Arduino const vs define",
+ "youtube": {
+  "title": "Stop using #define for Arduino pins 📌 #Shorts",
+  "description": "Use const uint8_t instead of #define for pin numbers in Arduino.\n\n1. #define is plain text replacement, with no type and no compiler checking\n2. const uint8_t LED_PIN = 13; has a real type and a scope\n3. It uses no extra RAM, because the compiler inlines the value\nBonus: uint8_t holds 0 to 255, plenty for any pin.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #cpp #microcontroller #electronics #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using #define for Arduino pins 📌 Write const uint8_t LED_PIN = 13; instead. #arduino #microcontroller #electronics #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "E", "seed": 63 },
+ "phrases": [
+  { "say": "Stop using define for pin numbers.", "caption": "Stop using #define for pin numbers." },
+  { "say": "Define is just text replacement. It has no type, and the compiler can't check it.", "caption": "#define is just text replacement. It has no type, and the compiler can't check it." },
+  { "say": "Write const u int eight t, LED pin, equals thirteen. Now it has a type and a scope.", "caption": "Write const uint8_t LED_PIN = 13; Now it has a type and a scope." },
+  { "say": "It still uses no extra RAM, the compiler just inlines it.", "caption": "It still uses no extra RAM, the compiler just inlines it." },
+  { "say": "Bonus: u int eight t holds zero to two fifty five, plenty for any pin.", "caption": "Bonus: uint8_t holds 0 to 255, plenty for any pin." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[#define LED 13]]", "codeAt": "Stop", "strikeAt": "pin" },
+  { "type": "code", "chip": "#DEFINE",
+    "lines": [ { "t": "[[#define]] LED 13", "at": "text" }, { "t": "{{just text swapped in}}", "at": "type" } ],
+    "output": { "at": "check", "label": "COMPILER", "lines": [ { "t": "[[no type, no check]]", "at": "check" } ] } },
+  { "type": "code", "chip": "CONST",
+    "lines": [ { "t": "[[const uint8_t]]", "at": "Write" }, { "t": "  LED_PIN = 13;", "at": "Write" } ],
+    "output": { "at": "type", "label": "TYPED + SCOPED", "lines": [ { "t": "[[checked by compiler]]", "at": "scope" } ] } },
+  { "type": "code", "chip": "RAM",
+    "lines": [ { "t": "[[const uint8_t]] LED_PIN", "at": "RAM" } ],
+    "output": { "at": "inlines", "label": "RAM", "lines": [ { "t": "[[no extra RAM]]", "at": "inlines" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[uint8_t]]", "at": "uint8_t" }, { "t": "{{0 to 255}}", "at": "0" } ],
+    "text": "0-255", "at": "255", "tags": ["8 bits", "plenty for pins"], "tagsAt": "plenty" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["#define", "const uint8_t", "LED_PIN", "0-255"] }
+}

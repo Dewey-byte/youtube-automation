@@ -70,9 +70,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git log --oneline --graph` — read your history at a glance · 2026-12-27 · reel-060-git-log-graph · hs39wT7jXl8 · TikTok: pending · public
 - [x] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535 · 2026-12-27 · reel-061-pico-adc · TWAfQ2Zfpt8 · TikTok: pending · public
 - [x] `Promise.allSettled` — wait for all, even when some fail · 2026-12-28 · reel-062-promise-allsettled · VhM3ndhmqAg · TikTok: pending · public
+- [x] Arduino `const uint8_t` instead of `#define` for pin numbers · 2026-12-28 · reel-063-const-vs-define · rriz7Q_25b4 · TikTok: pending · public
 
 ## Up next
-- [ ] Arduino `const uint8_t` instead of `#define` for pin numbers
 - [ ] CSS `inset: 0` — top, right, bottom, left in one line
 - [ ] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095
 - [ ] `git cherry-pick` — copy one commit onto your branch
