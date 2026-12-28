@@ -71,9 +71,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Pico MicroPython `ADC(26).read_u16()` — analog reading scaled 0–65535 · 2026-12-27 · reel-061-pico-adc · TWAfQ2Zfpt8 · TikTok: pending · public
 - [x] `Promise.allSettled` — wait for all, even when some fail · 2026-12-28 · reel-062-promise-allsettled · VhM3ndhmqAg · TikTok: pending · public
 - [x] Arduino `const uint8_t` instead of `#define` for pin numbers · 2026-12-28 · reel-063-const-vs-define · rriz7Q_25b4 · TikTok: pending · public
+- [x] CSS `inset: 0` — top, right, bottom, left in one line · 2026-12-28 · reel-064-css-inset · YouTube: queued · TikTok: pending · public
 
 ## Up next
-- [ ] CSS `inset: 0` — top, right, bottom, left in one line
 - [ ] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095
 - [ ] `git cherry-pick` — copy one commit onto your branch
 - [ ] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED

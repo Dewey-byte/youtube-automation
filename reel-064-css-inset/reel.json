@@ -1,0 +1,37 @@
+{
+ "title": "css-inset",
+ "youtube": {
+  "title": "Stop writing top right bottom left in CSS 📐 #Shorts",
+  "description": "One CSS property replaces four.\n\n1. top: 0; right: 0; bottom: 0; left: 0 is four lines\n2. inset: 0 does the same in one\n3. With position absolute, it makes an element fill its positioned parent\n4. inset takes one to four values, like margin\nBonus: inset-inline and inset-block set just one axis.\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #coding #devtips #frontend #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop writing top right bottom left in CSS 📐 inset: 0 does it in one line. #css #webdev #coding #devtips #frontend"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 64 },
+ "phrases": [
+  { "say": "Stop writing top, right, bottom, left.", "caption": "Stop writing top, right, bottom, left." },
+  { "say": "Four lines just to cover a box. There's a shorter way.", "caption": "Four lines just to cover a box. There's a shorter way." },
+  { "say": "Set inset to zero. Same result, one line.", "caption": "Set inset: 0. Same result, one line." },
+  { "say": "With position absolute, it fills the whole positioned parent.", "caption": "With position: absolute, it fills the whole positioned parent." },
+  { "say": "Bonus: it takes one to four values, just like margin.", "caption": "Bonus: it takes one to four values, just like margin." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "[[top:0; right:0;]]", "codeAt": "writing", "strikeAt": "left" },
+  { "type": "code", "chip": "THE LONG WAY",
+    "lines": [ { "t": "top: 0;", "at": "Four" }, { "t": "right: 0;", "at": "Four" }, { "t": "bottom: 0;", "at": "lines" }, { "t": "left: 0;", "at": "lines" } ],
+    "output": { "at": "shorter", "lines": [ { "t": "[[1 line]] is enough", "at": "shorter" } ] } },
+  { "type": "code", "chip": "INSET",
+    "lines": [ { "t": "[[inset]]: [[0]];", "at": "inset" } ],
+    "output": { "at": "Same", "lines": [ { "t": "all [[4 sides]] set", "at": "Same" } ] } },
+  { "type": "code", "chip": "OVERLAY",
+    "lines": [ { "t": ".overlay {", "at": "With" }, { "t": "  position: [[absolute]];", "at": "absolute" }, { "t": "  [[inset]]: 0;", "at": "fills" }, { "t": "}", "at": "fills" } ],
+    "output": { "at": "fills", "lines": [ { "t": "covers the [[parent]]", "at": "fills" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[1 to 4]] values", "at": "Bonus" }, { "t": "{{just like}} [[margin]]", "at": "margin" } ],
+    "text": "INSET", "at": "margin", "tags": ["inset: 10px 20px", "inset-inline"], "tagsAt": "margin" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["inset: 0", "4 sides", "absolute fill", "1 to 4 values"] }
+}
