@@ -1,0 +1,36 @@
+{
+ "title": "Promise.allSettled",
+ "youtube": {
+  "title": "One failed request ruins Promise.all 💥 #Shorts",
+  "description": "Promise.all rejects as soon as one promise fails. Promise.allSettled waits for every promise and tells you what happened to each.\n\n1. Promise.all rejects when any one promise fails\n2. Promise.allSettled waits for every promise to finish\n3. Each result has a status: fulfilled or rejected\n4. fulfilled results have a value, rejected ones have a reason\nBonus: allSettled does not reject, so you do not need a try catch around it.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #coding #programming #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "One failed request ruins Promise.all 💥 Use Promise.allSettled. #javascript #webdev #coding #programming #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "A", "seed": 62 },
+ "phrases": [
+  { "say": "One failed request ruins them all?", "caption": "One failed request ruins them all?" },
+  { "say": "Promise dot all rejects as soon as any one promise fails.", "caption": "Promise.all rejects as soon as any one fails." },
+  { "say": "Use Promise dot all settled. It waits for every promise.", "caption": "Use Promise.allSettled. It waits for every promise." },
+  { "say": "Each result has a status: fulfilled, or rejected.", "caption": "Each result has a status: fulfilled, or rejected." },
+  { "say": "Bonus: it never rejects, so no try catch is needed.", "caption": "Bonus: it never rejects, so no try/catch needed." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[Promise.all]]([a, b, c])", "codeAt": "One", "strikeAt": "ruins" },
+  { "type": "code", "chip": "REJECTS FAST",
+    "lines": [ { "t": "await Promise.all([", "at": "Promise.all" }, { "t": "  ok(), [[fail()]], ok()", "at": "any" }, { "t": "])", "at": "any" } ],
+    "output": { "at": "fails.", "lines": [ { "t": "[[Error]]: fail", "at": "fails." }, { "t": "{{other results lost}}", "at": "fails." } ] } },
+  { "type": "code", "chip": "ALL SETTLED",
+    "lines": [ { "t": "await Promise.[[allSettled]]([", "at": "Use" }, { "t": "  ok(), fail(), ok()", "at": "waits" }, { "t": "])", "at": "waits" } ],
+    "output": { "at": "every", "lines": [ { "t": "3 results, none lost", "at": "every" } ] } },
+  { "type": "code", "chip": "STATUS",
+    "lines": [ { "t": "{ status: [['fulfilled']],", "at": "status:" }, { "t": "  value: 42 }", "at": "fulfilled," }, { "t": "{ status: [['rejected']],", "at": "rejected." }, { "t": "  reason: err }", "at": "rejected." } ] },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[never]] rejects", "at": "never" }, { "t": "{{no}} try/catch", "at": "try/catch" } ],
+    "text": "OK", "at": "needed.", "tags": ["allSettled", "ES2020"], "tagsAt": "needed." },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["Promise.all", "allSettled", "status", "no try/catch"] }
+}
