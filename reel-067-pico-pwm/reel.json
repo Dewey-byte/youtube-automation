@@ -1,0 +1,37 @@
+{
+ "title": "Pico PWM dim an LED",
+ "youtube": {
+  "title": "Dim an LED on Pico in 3 lines 💡 #Shorts",
+  "description": "Dim an LED with PWM on the Raspberry Pi Pico in MicroPython.\n\n1. led = PWM(Pin(15)) makes a PWM output on GP15\n2. led.freq(1000) sets the speed to 1000 Hz\n3. led.duty_u16(32768) sets brightness, 0 is off and 65535 is full\nBonus: every GPIO pin on the Pico can do PWM.\n\nSave this before you need it and follow for one dev tip a day.\n\n#micropython #raspberrypipico #pico #pwm #microcontroller #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Dim an LED on Pico in 3 lines 💡 PWM(Pin(15)), freq(), duty_u16(). #micropython #raspberrypipico #pico #pwm #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 67 },
+ "phrases": [
+  { "say": "Your Pico LED is only on or off?", "caption": "Your Pico LED is only on or off?" },
+  { "say": "Wrap the pin in P W M, on pin fifteen.", "caption": "Wrap the pin in PWM, on pin 15." },
+  { "say": "Set freq to one thousand hertz.", "caption": "Set freq() to 1000 hertz." },
+  { "say": "Then duty u sixteen sets brightness, zero to sixty five thousand.", "caption": "Then duty_u16() sets brightness, 0 to 65535." },
+  { "say": "Bonus: every G P I O pin on the Pico can do P W M.", "caption": "Bonus: every GPIO pin on the Pico can do PWM." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[led.value(1)]]", "codeAt": "LED", "strikeAt": "off" },
+  { "type": "code", "chip": "PWM PIN",
+    "lines": [ { "t": "from machine import Pin, PWM", "at": "Wrap" }, { "t": "led = [[PWM(Pin(15))]]", "at": "pin" } ],
+    "output": { "at": "15.", "lines": [ { "t": "GP15 = [[PWM]]", "at": "15." } ] } },
+  { "type": "code", "chip": "SPEED",
+    "lines": [ { "t": "led.[[freq]](1000)", "at": "Set" } ],
+    "output": { "at": "1000", "label": "RATE", "lines": [ { "t": "[[1000]] Hz", "at": "1000" } ] } },
+  { "type": "code", "chip": "BRIGHTNESS",
+    "lines": [ { "t": "led.[[duty_u16]](32768)", "at": "Then" } ],
+    "output": { "at": "0", "label": "RANGE", "lines": [ { "t": "[[0]] to [[65535]]", "at": "0" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[every]] GPIO pin", "at": "every" }, { "t": "{{can do PWM}}", "at": "can" } ],
+    "text": "PWM", "at": "PWM", "tags": ["any pin", "16 channels"], "tagsAt": "every" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["PWM(Pin)", "freq", "duty_u16", "0-65535"] }
+}
