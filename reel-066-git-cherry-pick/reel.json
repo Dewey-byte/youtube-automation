@@ -1,0 +1,37 @@
+{
+ "title": "Git cherry-pick",
+ "youtube": {
+  "title": "Need one commit from another branch? #Shorts",
+  "description": "Need just one commit from another branch? Copy it with git cherry-pick.\n\n1. git cherry-pick abc1234 applies that commit to your current branch\n2. It makes a new commit with a new hash\n3. On a conflict: fix the files, git add them, then git cherry-pick --continue\nBonus: git cherry-pick -x adds the original hash to the commit message.\n\nSave this before you need it and follow for one dev tip a day.\n\n#git #github #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Need one commit from another branch? Use git cherry-pick. #git #github #coding #devtips #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 66 },
+ "phrases": [
+  { "say": "Need one commit from another branch?", "caption": "Need one commit from another branch?" },
+  { "say": "Run git cherry-pick, then the commit hash.", "caption": "Run git cherry-pick, then the hash." },
+  { "say": "It copies just that commit onto your current branch, with a new hash.", "caption": "It copies that commit here, with a new hash." },
+  { "say": "Conflict? Fix the files, git add, then cherry-pick dash dash continue.", "caption": "Conflict? Fix, git add, then --continue." },
+  { "say": "Bonus: dash x records the original hash in the message.", "caption": "Bonus: -x records the original hash." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "git merge feature", "codeAt": "Need", "strikeAt": "commit" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "git cherry-pick", "at": "Run" }, { "t": "  [[a1b2c3d]]", "at": "hash" } ],
+    "output": { "at": "hash", "lines": [ { "t": "[[1 commit copied]]", "at": "hash" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "git log --oneline", "at": "copies" } ],
+    "output": { "at": "new", "lines": [ { "t": "[[f4e5d6c]] same change", "at": "commit" }, { "t": "{{new hash}}", "at": "new" } ] } },
+  { "type": "code", "chip": "CONFLICT",
+    "lines": [ { "t": "git add .", "at": "add" }, { "t": "git cherry-pick", "at": "then" }, { "t": "  --continue", "at": "continue" } ],
+    "output": { "at": "continue", "lines": [ { "t": "[[done]]", "at": "continue" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "cherry-pick -x", "at": "Bonus" } ],
+    "text": "-x", "at": "records", "tags": ["adds", "original", "hash"], "tagsAt": "hash" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["git cherry-pick", "new hash", "--continue", "-x saves the hash"] }
+}
