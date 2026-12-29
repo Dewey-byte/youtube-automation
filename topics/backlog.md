@@ -72,9 +72,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `Promise.allSettled` — wait for all, even when some fail · 2026-12-28 · reel-062-promise-allsettled · VhM3ndhmqAg · TikTok: pending · public
 - [x] Arduino `const uint8_t` instead of `#define` for pin numbers · 2026-12-28 · reel-063-const-vs-define · rriz7Q_25b4 · TikTok: pending · public
 - [x] CSS `inset: 0` — top, right, bottom, left in one line · 2026-12-28 · reel-064-css-inset · pCXegRp4jTw · TikTok: pending · public
+- [x] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095 · 2026-12-29 · reel-065-esp32-analog-res · QgvzMsTsTEY · TikTok: pending · public
 
 ## Up next
-- [ ] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095
 - [ ] `git cherry-pick` — copy one commit onto your branch
 - [ ] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED
 - [ ] `String.prototype.replaceAll()` — no more regex just to replace everything

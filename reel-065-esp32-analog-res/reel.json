@@ -1,0 +1,37 @@
+{
+ "title": "esp32-analog-res",
+ "youtube": {
+  "title": "ESP32 analogRead gives 0 to 4095, not 1023 🔢 #Shorts",
+  "description": "The ESP32 ADC is 12 bits, not 10 like an Arduino Uno.\n\n1. analogRead() on an ESP32 returns 0 to 4095\n2. analogReadResolution(10) makes it 0 to 1023, like an Uno\n3. Call it once in setup() and every analogRead() follows\nBonus: the ESP32 accepts 9 to 12 bits.\n\nSave this before you need it and follow for one dev tip a day.\n\n#esp32 #arduino #microcontroller #iot #electronics #Shorts"
+ },
+ "tiktok": {
+  "caption": "ESP32 analogRead gives 0 to 4095, not 1023 🔢 analogReadResolution(10) fixes your old Uno code. #esp32 #arduino #microcontroller #iot #electronics"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 65 },
+ "phrases": [
+  { "say": "Your ESP32 analog values look wrong?", "caption": "Your ESP32 analog values look wrong?" },
+  { "say": "Unlike an Uno, analog read returns zero to four thousand ninety five.", "caption": "Unlike an Uno, analogRead returns 0 to 4095." },
+  { "say": "That's twelve bits, not ten.", "caption": "That's 12 bits, not 10." },
+  { "say": "Call analog read resolution ten in setup, and you get zero to one thousand twenty three.", "caption": "Call analogReadResolution(10) in setup: 0 to 1023." },
+  { "say": "Bonus: it accepts anything from nine to twelve bits.", "caption": "Bonus: it accepts anything from 9 to 12 bits." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "WAIT", "code": "[[analogRead(34)]]", "codeAt": "ESP32", "strikeAt": "wrong" },
+  { "type": "code", "chip": "ESP32 ADC",
+    "lines": [ { "t": "int v = [[analogRead]](34);", "at": "analogRead" } ],
+    "output": { "at": "0", "lines": [ { "t": "v = [[0]] to [[4095]]", "at": "0" } ] } },
+  { "type": "big", "chip": "RESOLUTION",
+    "lines": [ { "t": "[[12 bits]]", "at": "12" }, { "t": "{{not}} 10", "at": "not" } ],
+    "text": "12 BIT", "at": "12", "tags": ["Uno: 10 bit", "ESP32: 12 bit"], "tagsAt": "not" },
+  { "type": "code", "chip": "FIX",
+    "lines": [ { "t": "void setup() {", "at": "Call" }, { "t": "  [[analogReadResolution]](10);", "at": "analogReadResolution" }, { "t": "}", "at": "setup" } ],
+    "output": { "at": "1023", "lines": [ { "t": "v = [[0]] to [[1023]]", "at": "1023" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "[[9 to 12]] bits", "at": "Bonus" }, { "t": "{{your choice}}", "at": "anything" } ],
+    "text": "9-12", "at": "9", "tags": ["9 bits: 0-511", "12 bits: 0-4095"], "tagsAt": "9" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["12-bit ADC", "0 to 4095", "analogReadResolution", "9 to 12 bits"] }
+}
