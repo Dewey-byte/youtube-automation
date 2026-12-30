@@ -1,0 +1,37 @@
+{
+ "title": "String replaceAll",
+ "youtube": {
+  "title": "Stop using regex just to replace everything #Shorts",
+  "description": "Stop writing a regex just to replace every match in a string. Use replaceAll.\n\n1. replace only changes the first match\n2. replaceAll changes every match, no regex needed\n3. Pass a regex and it must have the g flag, or it throws a TypeError\nBonus: the second argument can be a function that builds each replacement.\n\nSave this before you need it and follow for one dev tip a day.\n\n#javascript #webdev #programming #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Stop using regex just to replace everything. Use replaceAll. #javascript #webdev #coding #devtips #programming"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "D", "seed": 68 },
+ "phrases": [
+  { "say": "Stop using regex just to replace everything.", "caption": "Stop using regex just to replace everything." },
+  { "say": "Plain replace only changes the first match.", "caption": "Plain replace only changes the first match." },
+  { "say": "Use replaceAll, and every match changes. No regex needed.", "caption": "Use replaceAll. Every match changes." },
+  { "say": "Pass a regex, and it must have the g flag, or it throws a type error.", "caption": "Regex needs the g flag, or TypeError." },
+  { "say": "Bonus: the second argument can be a function.", "caption": "Bonus: the 2nd argument can be a function." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "s.replace(/-/g, ' ')", "codeAt": "Stop", "strikeAt": "regex" },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "'a-b-c'.replace('-', ' ')", "at": "replace" } ],
+    "output": { "at": "first", "lines": [ { "t": "[[a b-c]]", "at": "changes" }, { "t": "{{1st match only}}", "at": "first" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "'a-b-c'.replaceAll('-', ' ')", "at": "replaceAll" } ],
+    "output": { "at": "every", "lines": [ { "t": "[[a b c]]", "at": "every" } ] } },
+  { "type": "code", "chip": "REGEX",
+    "lines": [ { "t": "s.replaceAll(/-/, ' ')", "at": "regex", "strike": "type" }, { "t": "s.replaceAll(/-/[[g]], ' ')", "at": "g" } ],
+    "output": { "at": "type", "lines": [ { "t": "[[TypeError]]", "at": "type" }, { "t": "{{without the g flag}}", "at": "type" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "replaceAll(x, fn)", "at": "Bonus" } ],
+    "text": "fn", "at": "function", "tags": ["builds", "each", "replacement"], "tagsAt": "function" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["replace = first", "replaceAll = all", "regex needs g", "fn replacer"] }
+}

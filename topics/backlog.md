@@ -75,9 +75,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095 · 2026-12-29 · reel-065-esp32-analog-res · QgvzMsTsTEY · TikTok: pending · public
 - [x] `git cherry-pick` — copy one commit onto your branch · 2026-12-29 · reel-066-git-cherry-pick · cam4UdzDuKM · TikTok: pending · public
 - [x] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED · 2026-12-29 · reel-067-pico-pwm · _vnzi2fV0nU · TikTok: pending · public
+- [x] `String.prototype.replaceAll()` — no more regex just to replace everything · 2026-12-30 · reel-068-replace-all · kZ1CekCOwoM · TikTok: pending · public
 
 ## Up next
-- [ ] `String.prototype.replaceAll()` — no more regex just to replace everything
 - [ ] Arduino `Serial.available()` — read input without freezing the loop
 - [ ] CSS `text-wrap: balance` — headlines without a lonely last word
 - [ ] ESP32 `Preferences.h` — save settings that survive a reboot (flash storage)
@@ -95,3 +95,18 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [ ] Arduino `sizeof(arr) / sizeof(arr[0])` — count the items in an array
 - [ ] `git blame -L 10,20 file` — who changed these lines and when
 - [ ] ESP32 `WiFi.macAddress()` — read your board's unique MAC address
+- [ ] Arduino `tone(pin, freq, duration)` — play a note on a piezo buzzer
+- [ ] `git add -p` — stage only part of a file, hunk by hunk
+- [ ] ESP32 `ESP.restart()` — reboot the board from code
+- [ ] CSS `place-items: center` — center anything in a grid in one line
+- [ ] Pico MicroPython `machine.WDT` — a watchdog that resets a frozen program
+- [ ] `[...new Set(arr)]` — remove duplicates from an array in one line
+- [ ] Arduino `Serial.parseInt()` — read a number typed in the Serial Monitor
+- [ ] CSS `prefers-color-scheme` — dark mode with one media query
+- [ ] ESP32 `WiFi.macAddress()` — print your board's MAC address
+- [ ] `npm ci` vs `npm install` — clean, reproducible installs from the lockfile
+- [ ] Pico W MicroPython `Pin("LED")` — blink the onboard LED
+- [ ] `Array.prototype.some()` and `every()` — check a condition without a loop
+- [ ] Arduino toggle an LED with `digitalWrite(pin, !digitalRead(pin))`
+- [ ] `String.prototype.padStart()` — pad numbers with leading zeros
+- [ ] ESP32 `WiFi.status()` — wait for `WL_CONNECTED` before you send anything
