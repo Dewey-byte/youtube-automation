@@ -74,7 +74,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] CSS `inset: 0` — top, right, bottom, left in one line · 2026-12-28 · reel-064-css-inset · pCXegRp4jTw · TikTok: pending · public
 - [x] ESP32 `analogReadResolution()` — default 12 bits, readings 0–4095 · 2026-12-29 · reel-065-esp32-analog-res · QgvzMsTsTEY · TikTok: pending · public
 - [x] `git cherry-pick` — copy one commit onto your branch · 2026-12-29 · reel-066-git-cherry-pick · cam4UdzDuKM · TikTok: pending · public
-- [x] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED · 2026-12-29 · reel-067-pico-pwm · YouTube: queued · TikTok: pending · public
+- [x] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED · 2026-12-29 · reel-067-pico-pwm · _vnzi2fV0nU · TikTok: pending · public
 
 ## Up next
 - [ ] `String.prototype.replaceAll()` — no more regex just to replace everything
