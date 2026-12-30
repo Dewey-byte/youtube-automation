@@ -1,0 +1,37 @@
+{
+ "title": "CSS text-wrap balance",
+ "youtube": {
+  "title": "Fix lonely last words in headlines with one CSS line #Shorts",
+  "description": "Stop headlines that end with one lonely word. One line of CSS fixes it.\n\n1. Long headings often wrap and leave a single word on the last line\n2. Add text-wrap: balance and the lines even out\n3. It works best on short text like headings, and browsers limit how many lines they balance\nBonus: text-wrap: pretty for paragraphs avoids a lonely last word too.\n\nSave this before you need it and follow for one dev tip a day.\n\n#css #webdev #frontend #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Fix lonely last words in headlines with one CSS line: text-wrap: balance. #css #webdev #frontend #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 70 },
+ "phrases": [
+  { "say": "Stop leaving one lonely word on the last line.", "caption": "Stop leaving one lonely word on the last line." },
+  { "say": "Long headings wrap, and the last line gets a single word.", "caption": "Long headings wrap. One word is left alone." },
+  { "say": "Add text wrap balance, and the lines even out.", "caption": "Add text-wrap: balance. Lines even out." },
+  { "say": "It works best on short text, like headings. Browsers limit how many lines they balance.", "caption": "Best on short text. Browsers limit lines." },
+  { "say": "Bonus: text wrap pretty does the same job for paragraphs.", "caption": "Bonus: text-wrap: pretty for paragraphs." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "h1 { text-wrap: wrap }", "codeAt": "Stop", "strikeAt": "lonely" },
+  { "type": "code", "chip": "PROBLEM",
+    "lines": [ { "t": "h1 { width: 20ch }", "at": "Long" } ],
+    "output": { "at": "One", "lines": [ { "t": "A very long heading", "at": "One" }, { "t": "that wraps to [[one]]", "at": "One" }, { "t": "{{word alone}}", "at": "alone" } ] } },
+  { "type": "code", "chip": "TIP 1",
+    "lines": [ { "t": "h1 {", "at": "Add" }, { "t": "  text-wrap: [[balance]];", "at": "balance" }, { "t": "}", "at": "balance" } ],
+    "output": { "at": "even", "lines": [ { "t": "[[A very long]]", "at": "even" }, { "t": "[[heading that wraps]]", "at": "even" } ] } },
+  { "type": "code", "chip": "TIP 2",
+    "lines": [ { "t": "h1, h2, h3 {", "at": "short" }, { "t": "  text-wrap: balance;", "at": "short" }, { "t": "}", "at": "short" } ],
+    "output": { "at": "short", "lines": [ { "t": "[[short text]]", "at": "short" }, { "t": "{{line limit applies}}", "at": "limit" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "text-wrap: pretty", "at": "Bonus" } ],
+    "text": "pretty", "at": "pretty", "tags": ["for", "paragraphs"], "tagsAt": "paragraphs" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["text-wrap: balance", "best for headings", "line limit", "pretty = paragraphs"] }
+}
