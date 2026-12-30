@@ -1,0 +1,37 @@
+{
+ "title": "Serial available",
+ "youtube": {
+  "title": "Read Arduino Serial input the safe way #Shorts",
+  "description": "Check Serial.available() before you read, so you never read an empty buffer.\n\n1. Serial.available() returns how many bytes are waiting\n2. If it is above zero, Serial.read() gives you one byte\n3. With nothing waiting, Serial.read() returns minus one\nBonus: the Uno receive buffer holds only 64 bytes.\n\nSave this before you need it and follow for one dev tip a day.\n\n#arduino #esp32 #microcontroller #electronics #coding #devtips #Shorts"
+ },
+ "tiktok": {
+  "caption": "Read Arduino Serial input the safe way. Check Serial.available() before Serial.read(). #arduino #esp32 #electronics #coding #devtips"
+ },
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "music": { "flavor": "house", "mode": "minor", "tonic": "G", "seed": 69 },
+ "phrases": [
+  { "say": "Stop reading Serial without checking.", "caption": "Stop reading Serial without checking." },
+  { "say": "Check Serial dot available first. It counts the bytes waiting.", "caption": "Check Serial.available() first. It counts waiting bytes." },
+  { "say": "Above zero? Serial dot read gives you one byte.", "caption": "Above zero? Serial.read() gives one byte." },
+  { "say": "Skip the check, and read returns minus one.", "caption": "Skip the check, and read() returns -1." },
+  { "say": "Bonus: the Uno receive buffer holds just sixty four bytes.", "caption": "Bonus: the Uno buffer holds just 64 bytes." },
+  { "say": "Save this before you need it. Follow for one dev tip a day.", "caption": "Save this before you need it. Follow for one dev tip a day." }
+ ],
+ "scenes": [
+  { "type": "hook", "stamp": "STOP", "code": "char c = Serial.read();", "codeAt": "reading", "strikeAt": "without" },
+  { "type": "code", "chip": "CHECK",
+    "lines": [ { "t": "if (Serial.[[available]]() > 0)", "at": "Check" } ],
+    "output": { "at": "counts", "lines": [ { "t": "[[3]]", "at": "counts" }, { "t": "{{bytes waiting}}", "at": "waiting" } ] } },
+  { "type": "code", "chip": "READ",
+    "lines": [ { "t": "char c = Serial.[[read]]();", "at": "Above" } ],
+    "output": { "at": "gives", "lines": [ { "t": "[[c = 'A']]", "at": "gives" }, { "t": "{{one byte at a time}}", "at": "byte" } ] } },
+  { "type": "code", "chip": "EMPTY",
+    "lines": [ { "t": "Serial.read();", "at": "Skip" } ],
+    "output": { "at": "returns", "lines": [ { "t": "[[-1]]", "at": "returns" }, { "t": "{{nothing to read}}", "at": "returns" } ] } },
+  { "type": "big", "chip": "BONUS",
+    "lines": [ { "t": "{{Uno RX buffer}}", "at": "Bonus" } ],
+    "text": "64", "at": "64", "tags": ["BYTES", "RX BUFFER"], "tagsAt": "bytes" },
+  { "type": "cta", "top": "SAVE THIS", "at": "save", "bottom": ["1 DEV TIP", "A DAY"], "bottomAt": "one" }
+ ],
+ "end": { "chips": ["available() first", "read() = 1 byte", "No data = -1", "Uno buffer: 64"] }
+}

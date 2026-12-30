@@ -76,9 +76,9 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] `git cherry-pick` — copy one commit onto your branch · 2026-12-29 · reel-066-git-cherry-pick · cam4UdzDuKM · TikTok: pending · public
 - [x] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED · 2026-12-29 · reel-067-pico-pwm · _vnzi2fV0nU · TikTok: pending · public
 - [x] `String.prototype.replaceAll()` — no more regex just to replace everything · 2026-12-30 · reel-068-replace-all · kZ1CekCOwoM · TikTok: pending · public
+- [x] Arduino `Serial.available()` — check before `Serial.read()` (no data returns -1, Uno buffer 64 bytes) · 2026-12-30 · reel-069-serial-available · kbfnH1GrHcI · TikTok: pending · public
 
 ## Up next
-- [ ] Arduino `Serial.available()` — read input without freezing the loop
 - [ ] CSS `text-wrap: balance` — headlines without a lonely last word
 - [ ] ESP32 `Preferences.h` — save settings that survive a reboot (flash storage)
 - [ ] `Array.prototype.with()` — replace one item without mutating the array
