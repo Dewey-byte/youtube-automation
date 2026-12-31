@@ -77,7 +77,7 @@ ESP32, Pico). Up next alternates web/dev and microcontroller topics; keep that r
 - [x] Pico MicroPython `PWM(Pin(15))` with `freq()` and `duty_u16()` — dim an LED · 2026-12-29 · reel-067-pico-pwm · _vnzi2fV0nU · TikTok: pending · public
 - [x] `String.prototype.replaceAll()` — no more regex just to replace everything · 2026-12-30 · reel-068-replace-all · kZ1CekCOwoM · TikTok: pending · public
 - [x] Arduino `Serial.available()` — check before `Serial.read()` (no data returns -1, Uno buffer 64 bytes) · 2026-12-30 · reel-069-serial-available · kbfnH1GrHcI · TikTok: pending · public
-- [x] CSS `text-wrap: balance` — headlines without a lonely last word · 2026-12-30 · reel-070-text-wrap-balance · YouTube: queued · TikTok: pending · public
+- [x] CSS `text-wrap: balance` — headlines without a lonely last word · 2026-12-30 · reel-070-text-wrap-balance · ZKpJ_jajtLQ · TikTok: pending · public
 
 ## Up next
 - [ ] ESP32 `Preferences.h` — save settings that survive a reboot (flash storage)
